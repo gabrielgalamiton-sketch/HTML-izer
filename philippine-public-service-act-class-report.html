@@ -749,6 +749,164 @@
     }
     .case-digest-label.is-ruling { color: #166534; background: #DCFCE7; }
     @media print { .art-popover { display: none !important; } .art-ref, .case-ref { border-bottom: none; } }
+
+    /* Floating "Ask Gemini" Zero-API-Key Context Launcher */
+    .gemini-fab {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 2000;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      padding: 0.62rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+      color: #FFFFFF;
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      box-shadow: 0 8px 22px rgba(30, 58, 138, 0.34);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .gemini-fab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(30, 58, 138, 0.42);
+    }
+    .gemini-drawer {
+      position: fixed;
+      right: 20px;
+      bottom: 72px;
+      z-index: 2001;
+      width: min(370px, calc(100vw - 28px));
+      background: #FFFFFF;
+      border: 1.5px solid #1E3A8A;
+      border-radius: 12px;
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.22);
+      overflow: hidden;
+      display: none;
+      flex-direction: column;
+      font-size: 0.86rem;
+      color: #1F2937;
+    }
+    .gemini-drawer.open { display: flex; }
+    .gemini-hdr {
+      background: linear-gradient(90deg, #1E3A8A 0%, #2563EB 100%);
+      color: #FFFFFF;
+      padding: 0.65rem 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 800;
+      font-size: 0.84rem;
+      letter-spacing: 0.02em;
+    }
+    .gemini-close {
+      background: rgba(255, 255, 255, 0.18);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 4px;
+      padding: 0.1rem 0.48rem;
+      font-size: 0.95rem;
+      cursor: pointer;
+      line-height: 1.2;
+    }
+    .gemini-close:hover { background: rgba(255, 255, 255, 0.3); }
+    .gemini-body { padding: 0.85rem 0.95rem; display: flex; flex-direction: column; gap: 0.65rem; }
+    .gemini-ctx-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 6px;
+      padding: 0.42rem 0.6rem;
+      font-size: 0.77rem;
+    }
+    .gemini-ctx-label {
+      color: #1E3A8A;
+      font-weight: 700;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1 1 auto;
+    }
+    .gemini-scope {
+      border: 1px solid #CBD5E1;
+      border-radius: 4px;
+      padding: 0.2rem 0.38rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #334155;
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+    .gemini-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+    }
+    .gemini-preset {
+      background: #EFF6FF;
+      color: #1E3A8A;
+      border: 1px solid #BFDBFE;
+      border-radius: 999px;
+      padding: 0.24rem 0.62rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .gemini-preset:hover { background: #DBEAFE; border-color: #60A5FA; }
+    .gemini-input {
+      width: 100%;
+      box-sizing: border-box;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      padding: 0.55rem 0.65rem;
+      font-family: inherit;
+      font-size: 0.84rem;
+      line-height: 1.45;
+      resize: vertical;
+      color: #1F2937;
+    }
+    .gemini-input:focus { outline: 2px solid #93C5FD; border-color: #2563EB; }
+    .gemini-actions {
+      display: flex;
+      gap: 0.45rem;
+    }
+    .gemini-launch-btn {
+      flex: 1 1 auto;
+      background: #1E3A8A;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 6px;
+      padding: 0.52rem 0.75rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .gemini-launch-btn:hover { background: #1D4ED8; }
+    .gemini-copy-btn {
+      background: #F1F5F9;
+      color: #334155;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      padding: 0.52rem 0.72rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .gemini-copy-btn:hover { background: #E2E8F0; }
+    .gemini-status {
+      font-size: 0.75rem;
+      color: #0F766E;
+      font-weight: 600;
+      min-height: 1.05em;
+    }
+    @media print { .gemini-fab, .gemini-drawer { display: none !important; } }
   </style>
 </head>
 <body class="hl-mode-med">
@@ -2834,6 +2992,35 @@
 
   </div>
 
+  <button type="button" class="gemini-fab" id="geminiFab" aria-expanded="false" aria-controls="geminiDrawer">&#10022; Ask Gemini</button>
+  <div class="gemini-drawer" id="geminiDrawer" role="dialog" aria-label="Ask Gemini Study Tutor" aria-hidden="true">
+    <div class="gemini-hdr">
+      <span>&#10022; Ask Gemini &middot; Topic Tutor</span>
+      <button type="button" class="gemini-close" id="geminiClose" aria-label="Close">&times;</button>
+    </div>
+    <div class="gemini-body">
+      <div class="gemini-ctx-row">
+        <span class="gemini-ctx-label" id="geminiActiveSec">Section: Loading...</span>
+        <select class="gemini-scope" id="geminiScope" aria-label="Context Scope">
+          <option value="section" selected>Current Section</option>
+          <option value="document">Entire Document</option>
+        </select>
+      </div>
+      <div class="gemini-presets">
+        <button type="button" class="gemini-preset" data-prompt="Explain this section in plain, practical Philippine law terms with a concrete example.">Explain Simply</button>
+        <button type="button" class="gemini-preset" data-prompt="Give me a Philippine Bar-style hypothetical testing the rules and exceptions in this section, and wait for my answer before giving the solution.">Bar Hypo</button>
+        <button type="button" class="gemini-preset" data-prompt="Quiz me with 3 short recitation/Bar trap questions based strictly on this section, one question at a time.">Quiz Me (3 Qs)</button>
+        <button type="button" class="gemini-preset" data-prompt="List the top exam traps and look-alike distinctions in this section and how to avoid them.">Spot Traps</button>
+      </div>
+      <textarea class="gemini-input" id="geminiQuestion" rows="3" placeholder="Ask a question about this section (or pick a preset above)..."></textarea>
+      <div class="gemini-actions">
+        <button type="button" class="gemini-launch-btn" id="geminiLaunchBtn">Copy Prompt &amp; Open Gemini &#8599;</button>
+        <button type="button" class="gemini-copy-btn" id="geminiCopyBtn">Copy Only</button>
+      </div>
+      <div class="gemini-status" id="geminiStatus" role="status"></div>
+    </div>
+  </div>
+
   <div class="art-popover" id="artPopover" role="tooltip" aria-hidden="true">
     <div class="art-popover-hdr">
       <span id="artPopoverTitle"></span>
@@ -3085,6 +3272,173 @@
       } else if (activeAnchor) {
         positionPopover(activeAnchor);
       }
+    }, { passive: true });
+  })();
+
+  /* Floating "Ask Gemini" Zero-API-Key Context Launcher */
+  (function () {
+    const fab = document.getElementById('geminiFab');
+    const drawer = document.getElementById('geminiDrawer');
+    const closeBtn = document.getElementById('geminiClose');
+    const activeSecEl = document.getElementById('geminiActiveSec');
+    const scopeEl = document.getElementById('geminiScope');
+    const questionEl = document.getElementById('geminiQuestion');
+    const launchBtn = document.getElementById('geminiLaunchBtn');
+    const copyBtn = document.getElementById('geminiCopyBtn');
+    const statusEl = document.getElementById('geminiStatus');
+    if (!fab || !drawer || !activeSecEl || !scopeEl || !questionEl || !launchBtn || !copyBtn) return;
+
+    const headings = Array.from(document.querySelectorAll('.document-container h3'));
+
+    function getActiveHeading() {
+      if (!headings.length) return null;
+      let active = headings[0];
+      for (const h of headings) {
+        if (h.getBoundingClientRect().top <= 140) active = h;
+      }
+      return active;
+    }
+
+    function updateContextLabel() {
+      const h = getActiveHeading();
+      const title = h ? h.textContent.trim() : 'Full Notes';
+      activeSecEl.textContent = scopeEl.value === 'document' ? 'Scope: Entire Document' : 'Topic: ' + title;
+      activeSecEl.title = title;
+    }
+
+    function cleanText(raw) {
+      return String(raw || '').replace(/\u00a0/g, ' ').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+    }
+
+    function extractSectionText(h) {
+      if (!h) return '';
+      const parts = [];
+      const prev = h.previousElementSibling;
+      if (prev && prev.classList && prev.classList.contains('context-compass')) {
+        parts.push(prev.innerText);
+      }
+      let cur = h;
+      while (cur) {
+        if (cur !== h && (cur.tagName === 'H3' || cur.tagName === 'HR')) break;
+        if (cur.classList && cur.classList.contains('part-banner')) break;
+        parts.push(cur.innerText);
+        cur = cur.nextElementSibling;
+      }
+      return cleanText(parts.join('\n\n'));
+    }
+
+    function extractDocumentText() {
+      const container = document.querySelector('.document-container');
+      if (!container) return '';
+      const clone = container.cloneNode(true);
+      clone.querySelectorAll('.cram-banner, script, style').forEach(el => el.remove());
+      return cleanText(clone.innerText);
+    }
+
+    function buildPrompt() {
+      const docTitle = (document.querySelector('.document-container h1')?.textContent || document.title).trim();
+      const h = getActiveHeading();
+      const isDoc = scopeEl.value === 'document';
+      const topicTitle = isDoc ? 'Entire Document' : (h ? h.textContent.trim() : 'Study Notes');
+      const contextText = isDoc ? extractDocumentText() : extractSectionText(h);
+      const userQ = questionEl.value.trim() || 'Explain the core rules, elements, and exam traps in this section.';
+
+      return [
+        'You are my Philippine law tutor. Using the study notes below, answer my question concisely with exact statutory provisions and cases.',
+        '',
+        'Document: ' + docTitle,
+        'Topic: ' + topicTitle,
+        '',
+        'Question: ' + userQ,
+        '',
+        '--- STUDY NOTES ---',
+        contextText
+      ].join('\n');
+    }
+
+    async function copyToClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (_) {}
+      }
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (_) {}
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function toggleDrawer(forceOpen) {
+      const open = typeof forceOpen === 'boolean' ? forceOpen : !drawer.classList.contains('open');
+      drawer.classList.toggle('open', open);
+      drawer.setAttribute('aria-hidden', String(!open));
+      fab.setAttribute('aria-expanded', String(open));
+      if (open) {
+        updateContextLabel();
+        statusEl.textContent = '';
+      }
+    }
+
+    fab.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleDrawer();
+    });
+    if (closeBtn) closeBtn.addEventListener('click', () => toggleDrawer(false));
+    scopeEl.addEventListener('change', updateContextLabel);
+
+    drawer.querySelectorAll('.gemini-preset').forEach(btn => {
+      btn.addEventListener('click', () => {
+        questionEl.value = btn.getAttribute('data-prompt') || '';
+        questionEl.focus();
+      });
+    });
+
+    async function handleAction(openGemini) {
+      updateContextLabel();
+      const prompt = buildPrompt();
+      const copied = await copyToClipboard(prompt);
+      if (openGemini) {
+        statusEl.textContent = copied
+          ? '✓ Prompt copied! Paste (Ctrl+V / ⌘V) in Gemini.'
+          : '⚠ Copy manually if blocked, then paste in Gemini.';
+        window.open('https://gemini.google.com/app', '_blank', 'noopener,noreferrer');
+      } else {
+        statusEl.textContent = copied ? '✓ Prompt copied to clipboard!' : '⚠ Clipboard copy unavailable in this browser.';
+      }
+    }
+
+    launchBtn.addEventListener('click', () => handleAction(true));
+    copyBtn.addEventListener('click', () => handleAction(false));
+
+    questionEl.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+        e.preventDefault();
+        handleAction(true);
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (drawer.classList.contains('open') && !drawer.contains(e.target) && e.target !== fab) {
+        toggleDrawer(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer.classList.contains('open')) {
+        toggleDrawer(false);
+      }
+    });
+
+    window.addEventListener('scroll', () => {
+      if (drawer.classList.contains('open')) updateContextLabel();
     }, { passive: true });
   })();
   </script>

@@ -1018,6 +1018,152 @@ blockquote {
 }
 .case-digest-label.is-ruling { color: #166534; background: #DCFCE7; }
 @media print { .art-popover { display: none !important; } .art-ref, .case-ref { border-bottom: none; } }
+
+/* Floating "Ask Gemini" Zero-API-Key Context Launcher */
+.gemini-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2000;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.62rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+  color: #FFFFFF;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 22px rgba(30, 58, 138, 0.34);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.gemini-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(30, 58, 138, 0.42);
+}
+.gemini-drawer {
+  position: fixed;
+  right: 20px;
+  bottom: 72px;
+  z-index: 2001;
+  width: min(370px, calc(100vw - 28px));
+  background: #FFFFFF;
+  border: 1.5px solid #1E3A8A;
+  border-radius: 12px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.22);
+  overflow: hidden;
+  display: none;
+  flex-direction: column;
+  font-size: 0.86rem;
+  color: #1F2937;
+}
+.gemini-drawer.open { display: flex; }
+.gemini-hdr {
+  background: linear-gradient(90deg, #1E3A8A 0%, #2563EB 100%);
+  color: #FFFFFF;
+  padding: 0.65rem 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 800;
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
+}
+.gemini-close {
+  background: rgba(255, 255, 255, 0.18);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  padding: 0.1rem 0.48rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.gemini-close:hover { background: rgba(255, 255, 255, 0.3); }
+.gemini-body { padding: 0.85rem 0.95rem; display: flex; flex-direction: column; gap: 0.65rem; }
+.gemini-ctx-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  padding: 0.42rem 0.6rem;
+  font-size: 0.77rem;
+}
+.gemini-ctx-label {
+  color: #1E3A8A;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1 1 auto;
+}
+.gemini-scope {
+  border: 1px solid #CBD5E1;
+  border-radius: 4px;
+  padding: 0.2rem 0.38rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #334155;
+  background: #FFFFFF;
+  flex-shrink: 0;
+}
+.gemini-presets { display: flex; flex-wrap: wrap; gap: 0.38rem; }
+.gemini-preset {
+  background: #EFF6FF;
+  color: #1E3A8A;
+  border: 1px solid #BFDBFE;
+  border-radius: 999px;
+  padding: 0.24rem 0.62rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gemini-preset:hover { background: #DBEAFE; border-color: #60A5FA; }
+.gemini-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  padding: 0.55rem 0.65rem;
+  font-family: inherit;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  resize: vertical;
+  color: #1F2937;
+}
+.gemini-input:focus { outline: 2px solid #93C5FD; border-color: #2563EB; }
+.gemini-actions { display: flex; gap: 0.45rem; }
+.gemini-launch-btn {
+  flex: 1 1 auto;
+  background: #1E3A8A;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 0.52rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gemini-launch-btn:hover { background: #1D4ED8; }
+.gemini-copy-btn {
+  background: #F1F5F9;
+  color: #334155;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  padding: 0.52rem 0.72rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gemini-copy-btn:hover { background: #E2E8F0; }
+.gemini-status { font-size: 0.75rem; color: #0F766E; font-weight: 600; min-height: 1.05em; }
+@media print { .gemini-fab, .gemini-drawer { display: none !important; } }
 ```
 
 ---
@@ -1043,3 +1189,24 @@ By default on all HTML-izer documents (unless the user explicitly opts out), imp
    - **Viewport Flip & Clamp:** Position below the citation by default, automatically flipping above when overflowing the bottom edge and clamping horizontally within `min(460px, calc(100vw - 24px))` inside a scrollable `max-height: 340px` body. Highlight `data-para` hits with `.art-para-hit` (`#FEF9C3` tint) and scroll the first hit into view.
    - **Print Rule:** Always hide the floating popover in `@media print`:
      `.art-popover { display: none !important; }` and `.art-ref, .case-ref { border-bottom: none; }`.
+
+---
+
+### MANDATORY BY DEFAULT: FLOATING "ASK GEMINI" CONTEXT LAUNCHER (ZERO API KEY)
+
+By default on all HTML-izer documents (unless explicitly opted out), include a self-contained bottom-right floating **Ask Gemini** launcher (`.gemini-fab` + `.gemini-drawer`) that requires **zero API keys** and never embeds secrets in GitHub Pages HTML:
+
+1. **HTML Markup (placed immediately before `<div class="art-popover" ...>`):**
+   - `<button type="button" class="gemini-fab" id="geminiFab" aria-expanded="false" aria-controls="geminiDrawer">&#10022; Ask Gemini</button>`
+   - `<div class="gemini-drawer" id="geminiDrawer" role="dialog" aria-label="Ask Gemini Study Tutor" aria-hidden="true">` with:
+     - Header (`✦ Ask Gemini · Topic Tutor` + `#geminiClose`)
+     - Live section context pill (`#geminiActiveSec`) + scope selector (`#geminiScope`: `Current Section` vs. `Entire Document`)
+     - 4 quick preset chips (`.gemini-preset` with `data-prompt`): `Explain Simply`, `Bar Hypo`, `Quiz Me (3 Qs)`, `Spot Traps`
+     - `<textarea class="gemini-input" id="geminiQuestion" rows="3">`
+     - Action buttons: `#geminiLaunchBtn` (`Copy Prompt & Open Gemini ↗`) and `#geminiCopyBtn` (`Copy Only`), plus `#geminiStatus` feedback line.
+2. **JavaScript Controller (self-contained IIFE before `</body>`):**
+   - **Live Section Detection:** Tracks the currently visible `<h3>` (`getBoundingClientRect().top <= 140`) on scroll and drawer open.
+   - **Context Extraction:** Extracts clean text from the active `<h3>` (plus its immediately preceding `.context-compass`) up to the next `<h3>` or `<hr>` (or the entire `.document-container` minus `.cram-banner`/`script`/`style` when `Entire Document` is selected).
+   - **Clipboard Copy + `file:///` Fallback:** Copies the structured prompt (`Document`, `Topic`, `Question`, `--- STUDY NOTES ---`) using `navigator.clipboard.writeText` with a hidden `<textarea>` + `document.execCommand('copy')` fallback so it works offline via `file:///` as well as on GitHub Pages.
+   - **Gemini Launch:** Opens `https://gemini.google.com/app` in a new tab (`noopener,noreferrer`) while showing `"✓ Prompt copied! Paste (Ctrl+V / ⌘V) in Gemini."`; supports `Ctrl/Cmd+Enter` to launch and `Escape` / outside-click to close.
+   - **Print Rule:** Always hidden in `@media print` via `.gemini-fab, .gemini-drawer { display: none !important; }`.
