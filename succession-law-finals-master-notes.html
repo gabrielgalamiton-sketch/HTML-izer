@@ -913,6 +913,433 @@ p { margin: 0 0 0.85rem 0; }
 ul, ol { margin: 0 0 0.95rem 0; padding-left: 1.4rem; }
 li { margin-bottom: 0.38rem; }
 
+
+/* === INTERACTIVE SUCCESSION SHARES EXPLORER (#share-explorer) === */
+.se-wrap {
+  margin: 0.9rem 0 1.25rem 0;
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.se-hdr-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.se-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1E3A8A;
+  letter-spacing: -0.01em;
+}
+.se-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 7px 10px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #334155;
+}
+.se-leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.se-swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.se-swatch.fp {
+  background: #F1F5F9;
+  border: 1.5px dashed #64748B;
+  box-sizing: border-box;
+}
+.se-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+}
+.se-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.se-pill {
+  padding: 4px 10px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: 1px solid #CBD5E1;
+  border-radius: 999px;
+  background: #F8FAFC;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.se-pill:hover {
+  background: #EFF6FF;
+  border-color: #93C5FD;
+  color: #1E3A8A;
+}
+.se-pill.active {
+  background: #1E3A8A;
+  border-color: #1E3A8A;
+  color: #FFFFFF;
+}
+.se-pill-shift {
+  border-color: #FDBA74;
+  background: #FFF7ED;
+  color: #9A3412;
+}
+.se-pill-shift:hover {
+  background: #FFEDD5;
+  border-color: #FB923C;
+  color: #9A3412;
+}
+.se-pill-shift.active {
+  background: #C2410C;
+  border-color: #C2410C;
+  color: #FFFFFF;
+}
+.se-ctrl-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #F1F5F9;
+}
+.se-ctrl-left, .se-ctrl-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.se-mode-group {
+  display: inline-flex;
+  border: 1px solid #CBD5E1;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #F8FAFC;
+}
+.se-mode-btn {
+  border: none;
+  border-right: 1px solid #CBD5E1;
+  background: transparent;
+  padding: 4px 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-family: inherit;
+  color: #475569;
+  cursor: pointer;
+}
+.se-mode-btn:last-child { border-right: none; }
+.se-mode-btn:hover { background: #EFF6FF; color: #1E3A8A; }
+.se-mode-btn.active { background: #1E3A8A; color: #FFFFFF; }
+
+.se-quiz-btn, .se-view-btn {
+  padding: 4px 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-family: inherit;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.se-quiz-btn {
+  border: 1px solid #FDBA74;
+  background: #FFF7ED;
+  color: #C2410C;
+}
+.se-quiz-btn:hover { background: #FFEDD5; }
+.se-quiz-btn[aria-pressed="true"] {
+  background: #C2410C;
+  border-color: #9A3412;
+  color: #FFFFFF;
+}
+.se-view-btn {
+  border: 1px solid #99F6E4;
+  background: #F0FDFA;
+  color: #0F766E;
+}
+.se-view-btn:hover { background: #CCFBF1; }
+.se-view-btn[aria-pressed="true"] {
+  background: #0F766E;
+  border-color: #115E59;
+  color: #FFFFFF;
+}
+.se-count {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #64748B;
+}
+
+/* Card Explorer Layout */
+.se-view-cards .se-cards { display: flex; flex-direction: column; gap: 10px; }
+.se-view-cards .se-classic-wrap { display: none; }
+.se-view-table .se-cards { display: none; }
+.se-view-table .se-classic-wrap { display: block; }
+
+.se-card {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #1E3A8A;
+  border-radius: 7px;
+  padding: 12px 15px;
+  position: relative;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.se-card[data-cat="lp"] { border-left-color: #0F766E; }
+.se-card[data-cat="ic"] { border-left-color: #D97706; }
+.se-card[data-cat="ip"] { border-left-color: #991B1B; }
+.se-card[data-cat="ss"] { border-left-color: #2563EB; }
+.se-card.se-hidden { display: none !important; }
+
+.se-card-hdr {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  margin-bottom: 8px;
+}
+.se-card-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+.se-card-title {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #0F172A;
+}
+.se-cat-chip {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #475569;
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  padding: 1px 7px;
+  border-radius: 4px;
+}
+.se-shift-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.se-shift-badge.shift-double {
+  background: #FFF7ED; color: #C2410C; border: 1px solid #FDBA74;
+}
+.se-shift-badge.shift-solo {
+  background: #F0FDFA; color: #0F766E; border: 1px solid #99F6E4;
+}
+.se-shift-badge.shift-rule {
+  background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE;
+}
+.se-shift-badge.shift-none {
+  background: #F1F5F9; color: #475569; border: 1px solid #CBD5E1;
+}
+
+.se-lanes-box {
+  position: relative;
+}
+.se-lanes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.se-lane {
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+}
+.se-lane-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px;
+  font-size: 0.86rem;
+  color: #1E293B;
+}
+.se-lane-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 1px 6px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.se-lane-testate .se-lane-tag { background: #1E3A8A; color: #FFFFFF; }
+.se-lane-intestate .se-lane-tag { background: #0F766E; color: #FFFFFF; }
+.se-lane-intestate { background: #F0FDFA; border-color: #CCFBF1; }
+
+.se-bar {
+  display: flex;
+  width: 100%;
+  height: 25px;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid #CBD5E1;
+  margin-top: 6px;
+  background: #FFFFFF;
+}
+.se-seg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.71rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 5px;
+  box-sizing: border-box;
+  border-right: 1px solid rgba(255, 255, 255, 0.35);
+}
+.se-seg:last-child { border-right: none; }
+.se-seg-lc { background: #1E3A8A; }
+.se-seg-lp { background: #0F766E; }
+.se-seg-ic { background: #D97706; }
+.se-seg-ip { background: #991B1B; }
+.se-seg-ss { background: #2563EB; }
+.se-seg-sib { background: #166534; }
+.se-seg-fp {
+  background: repeating-linear-gradient(
+    -45deg,
+    #F1F5F9,
+    #F1F5F9 6px,
+    #E2E8F0 6px,
+    #E2E8F0 12px
+  );
+  color: #334155;
+  border-left: 1.5px dashed #94A3B8;
+}
+.se-seg-excl {
+  background: #FEF2F2;
+  color: #C2410C;
+  border: 1px dashed #F87171;
+}
+
+.se-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid #F1F5F9;
+  font-size: 0.8rem;
+  color: #475569;
+}
+
+/* Mode visibility */
+.se-mode-testate .se-lane-intestate,
+.se-mode-testate .se-col-intestate { display: none !important; }
+.se-mode-intestate .se-lane-testate,
+.se-mode-intestate .se-col-testate { display: none !important; }
+
+/* Quiz Mode Veiling */
+.se-reveal-prompt {
+  display: none;
+}
+.se-quiz-on .se-card:not(.se-revealed) {
+  cursor: pointer;
+  border-style: dashed;
+  border-color: #94A3B8;
+}
+.se-quiz-on .se-card:not(.se-revealed):hover {
+  border-color: #1E3A8A;
+  box-shadow: 0 2px 6px rgba(30, 58, 138, 0.08);
+}
+.se-quiz-on .se-card:not(.se-revealed) .se-quiz-mask {
+  filter: blur(7px);
+  opacity: 0.18;
+  pointer-events: none;
+  user-select: none;
+}
+.se-quiz-on .se-card:not(.se-revealed) .se-reveal-prompt {
+  display: flex;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.se-reveal-pill {
+  background: #FFFFFF;
+  color: #C2410C;
+  border: 1.5px solid #FDBA74;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+.se-quiz-hint { display: none; font-size: 0.74rem; font-weight: 700; color: #C2410C; }
+.se-quiz-on .se-card:not(.se-revealed) .se-quiz-hint { display: inline; }
+.se-quiz-on .se-card.se-revealed .se-quiz-hint-done { display: inline; font-size: 0.74rem; color: #166534; font-weight: 700; }
+.se-quiz-hint-done { display: none; }
+
+/* Upgraded Grouped Classic Table */
+.se-classic-wrap .ui-table { margin: 0; }
+.se-grp-row th {
+  background: #EFF6FF !important;
+  color: #1E3A8A !important;
+  font-size: 0.78rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 6px 10px !important;
+  border-top: 2px solid #BFDBFE;
+}
+.se-classic-wrap tr.se-hidden { display: none !important; }
+.se-quiz-on .se-classic-wrap tr[data-cat]:not(.se-revealed) { cursor: pointer; }
+.se-quiz-on .se-classic-wrap tr[data-cat]:not(.se-revealed) td.se-tbl-mask {
+  color: transparent !important;
+  text-shadow: 0 0 8px rgba(30, 41, 59, 0.35);
+  user-select: none;
+}
+.se-quiz-on .se-classic-wrap tr[data-cat]:not(.se-revealed) td.se-tbl-mask * {
+  opacity: 0.08;
+}
+
+@media (max-width: 640px) {
+  .se-wrap { padding: 10px 10px; }
+  .se-card { padding: 10px 11px; }
+  .se-seg { font-size: 0.65rem; padding: 0 3px; }
+  .se-ctrl-row { flex-direction: column; align-items: flex-start; }
+}
+@media print {
+  .se-toolbar, .se-reveal-prompt, .se-quiz-hint, .se-quiz-hint-done { display: none !important; }
+  .se-quiz-on .se-card:not(.se-revealed) .se-quiz-mask { filter: none !important; opacity: 1 !important; }
+  .se-card { break-inside: avoid; }
+}
+
 </style>
 </head>
 <body class="hl-mode-med">
@@ -1039,125 +1466,565 @@ li { margin-bottom: 0.38rem; }
       <p style="font-size:0.86rem; margin-bottom:0;"><strong>Top 6 Shifts to Memorize:</strong> (1) <strong>1 LC + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="996" tabindex="0">Art. 996</span>); (2) <strong>LP + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="997" tabindex="0">Art. 997</span> &mdash; <em>Spouses Cruz</em>); (3) <strong>LP + IC:</strong> IC doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="991" tabindex="0">Art. 991</span>); (4) <strong>LP + IC + SS:</strong> SS doubles <span class="c-rust">1/8 &rarr; <strong>1/4</strong></span> (<span class="art-ref" data-art="1000" tabindex="0">Art. 1000</span> &mdash; <em>Sarah</em> hypo); (5) <strong>IC + SS:</strong> both expand <span class="c-rust">1/3 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="998" tabindex="0">Art. 998</span>); (6) <strong>Solo Heir (LC, LP, IC, IP, or SS):</strong> expands <span class="c-rust">1/2 &rarr; <strong>100%</strong></span> (and <span class="art-ref" data-art="900" tabindex="0">Art. 900</span>&rsquo;s 1/3 <em>articulo mortis</em> cut applies ONLY in testacy, never intestacy!).</p>
     </div>
 
-    <div class="table-scroll">
-      <table class="ui-table">
-        <thead>
-          <tr>
-            <th>Surviving Heirs</th>
-            <th>Testate Legitime (<span class="art-ref" data-art="888,889,890,892,893,894,895,896,897,898,899,900,901,903" tabindex="0">Arts. 888&ndash;903</span>)</th>
-            <th>Testate Free Portion</th>
-            <th style="background:#EFF6FF;">Intestate Share (100% &mdash; No FP)</th>
-            <th>Codal Basis</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>LC Alone</strong></td>
-            <td><mark class="hl hl-min hl-prof">1/2 of estate</mark> (divided equally)</td>
-            <td>1/2</td>
-            <td style="background:#F8FAFC;"><strong>100%</strong> (divided equally)</td>
-            <td><span class="art-ref" data-art="888,980" tabindex="0">Arts. 888, 980</span></td>
-          </tr>
-          <tr>
-            <td><strong>1 LC + Surviving Spouse (SS)</strong></td>
-            <td>LC = 1/2; SS = <strong>1/4</strong> (from FP)</td>
-            <td>1/4</td>
-            <td style="background:#F8FAFC;">LC = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<span class="case-ref" data-case="CASE-SANTILLON" tabindex="0"><em>Santillon</em></span>)</td>
-            <td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td>
-          </tr>
-          <tr>
-            <td><strong>2+ LCs + SS</strong></td>
-            <td>LCs = 1/2 (collectively); SS = <strong>equal to 1 LC</strong> (from FP)</td>
-            <td>Remainder after SS</td>
-            <td style="background:#F8FAFC;"><mark class="hl hl-min hl-prof">100% divided equally</mark> (SS counted as 1 LC)</td>
-            <td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td>
-          </tr>
-          <tr>
-            <td><strong>LCs + ICs (+ SS)</strong></td>
-            <td>LCs = 1/2; <mark class="hl hl-min hl-prof">SS = 1 LC</mark>; <mark class="hl hl-min hl-prof">IC = 1/2 of 1 LC each</mark> (SS preferred)</td>
-            <td>Remainder (if any)</td>
-            <td style="background:#F8FAFC;">Satisfy legitimes first (never impair LCs&rsquo; 1/2); surplus via <strong>Concurrence (2:2:1)</strong> or <strong>Exclusion</strong></td>
-            <td><span class="art-ref" data-art="888,895,897,898,983,999,FC-176" tabindex="0">Arts. 888, 895, 897&ndash;898, 983, 999; FC 176</span></td>
-          </tr>
-          <tr>
-            <td><strong>Legitimate Parents (LP) Alone</strong></td>
-            <td>1/2 of estate</td>
-            <td>1/2</td>
-            <td style="background:#F8FAFC;"><strong>100%</strong></td>
-            <td><span class="art-ref" data-art="889,890,985" tabindex="0">Arts. 889&ndash;890, 985</span></td>
-          </tr>
-          <tr>
-            <td><strong>LP + SS</strong></td>
-            <td>LP = 1/2; SS = <strong>1/4</strong></td>
-            <td>1/4</td>
-            <td style="background:#F8FAFC;">LP = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<em>Spouses Cruz</em>)</td>
-            <td><span class="art-ref" data-art="889,893,997" tabindex="0">Arts. 889, 893, 997</span></td>
-          </tr>
-          <tr>
-            <td><strong>LP + IC</strong></td>
-            <td>LP = 1/2; IC = <strong>1/4</strong></td>
-            <td>1/4</td>
-            <td style="background:#F8FAFC;">LP = 1/2; <mark class="hl hl-min">IC = <strong>1/2</strong></mark></td>
-            <td><span class="art-ref" data-art="889,896,991" tabindex="0">Arts. 889, 896, 991</span></td>
-          </tr>
-          <tr>
-            <td><strong>LP + IC + SS</strong></td>
-            <td>LP = 1/2; IC = 1/4; SS = <strong>1/8</strong></td>
-            <td>1/8</td>
-            <td style="background:#F8FAFC;">LP = 1/2; IC = 1/4; <mark class="hl hl-min hl-prof">SS = <strong>1/4</strong></mark> (<em>Sarah</em> hypo)</td>
-            <td><span class="art-ref" data-art="889,896,899,1000" tabindex="0">Arts. 889, 896, 899, 1000</span></td>
-          </tr>
-          <tr>
-            <td><strong>Illegitimate Children (IC) Alone</strong></td>
-            <td>1/2 of estate</td>
-            <td>1/2</td>
-            <td style="background:#F8FAFC;"><strong>100%</strong></td>
-            <td><span class="art-ref" data-art="901,988" tabindex="0">Arts. 901, 988</span></td>
-          </tr>
-          <tr>
-            <td><strong>IC + SS</strong></td>
-            <td>IC = <strong>1/3</strong>; SS = <strong>1/3</strong></td>
-            <td>1/3</td>
-            <td style="background:#F8FAFC;"><mark class="hl hl-min">IC = <strong>1/2</strong>; SS = <strong>1/2</strong></mark></td>
-            <td><span class="art-ref" data-art="894,998" tabindex="0">Arts. 894, 998</span></td>
-          </tr>
-          <tr>
-            <td><strong>Illegitimate Parents (IP) Alone</strong></td>
-            <td>1/2 of estate</td>
-            <td>1/2</td>
-            <td style="background:#F8FAFC;"><strong>100%</strong> (<em>no grandparents!</em>)</td>
-            <td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td>
-          </tr>
-          <tr>
-            <td><strong>IP + SS</strong></td>
-            <td>IP = 1/4; SS = 1/4</td>
-            <td>1/2</td>
-            <td style="background:#F8FAFC;">IP = <strong>1/2</strong>; SS = <strong>1/2</strong></td>
-            <td><span class="art-ref" data-art="903,997" tabindex="0">Arts. 903, 997</span> (analogy)</td>
-          </tr>
-          <tr>
-            <td><strong>IP + Any Children (LC or IC)</strong></td>
-            <td>IP = <strong>&#8369;0</strong> (excluded)</td>
-            <td>Depends on LC/IC</td>
-            <td style="background:#F8FAFC;">IP = <strong>&#8369;0</strong> (excluded)</td>
-            <td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td>
-          </tr>
-          <tr>
-            <td><strong>SS Alone</strong></td>
-            <td><mark class="hl hl-min">1/2</mark> (or <span class="c-rust"><strong><u>1/3</u></strong></span> if marriage in <em>articulo mortis</em> &amp; dies &le; 3 mos, unless cohabiting &gt; 5 yrs)</td>
-            <td>1/2 (or 2/3)</td>
-            <td style="background:#F8FAFC;"><strong>100%</strong> (no 1/3 <em>articulo mortis</em> cut!)</td>
-            <td><span class="art-ref" data-art="900,995" tabindex="0">Arts. 900, 995</span></td>
-          </tr>
-          <tr>
-            <td><strong>SS + Siblings / Nephews / Nieces</strong></td>
-            <td>SS = 1/2 (siblings are <em>not</em> compulsory heirs)</td>
-            <td>1/2</td>
-            <td style="background:#F8FAFC;">SS = <strong>1/2</strong>; Siblings / Nephews = <strong>1/2</strong></td>
-            <td><span class="art-ref" data-art="900,994,1001" tabindex="0">Arts. 900, 994, 1001</span></td>
-          </tr>
-        </tbody>
-      </table>
+        <div class="se-wrap se-mode-compare se-view-cards" id="share-explorer">
+      <div class="se-hdr-row">
+        <div class="se-title">Interactive Succession Shares Explorer &mdash; Testate Legitimes (<span class="art-ref" data-art="888,889,890,892,893,894,895,896,897,898,899,900,901,903" tabindex="0">Arts. 888&ndash;903</span>) vs. Intestate Shares</div>
+        <span class="se-count" id="seCount">Showing 15 of 15</span>
+      </div>
+
+      <div class="se-legend" aria-label="Color Legend">
+        <span class="se-leg-item"><span class="se-swatch" style="background:#1E3A8A;"></span>LC (Legit Child)</span>
+        <span class="se-leg-item"><span class="se-swatch" style="background:#0F766E;"></span>LP (Legit Parent)</span>
+        <span class="se-leg-item"><span class="se-swatch" style="background:#D97706;"></span>IC (Illegit Child)</span>
+        <span class="se-leg-item"><span class="se-swatch" style="background:#991B1B;"></span>IP (Illegit Parent)</span>
+        <span class="se-leg-item"><span class="se-swatch" style="background:#2563EB;"></span>SS (Spouse)</span>
+        <span class="se-leg-item"><span class="se-swatch" style="background:#166534;"></span>Siblings/Nephews</span>
+        <span class="se-leg-item"><span class="se-swatch fp"></span>Free Portion (Testate Only)</span>
+      </div>
+
+      <div class="se-toolbar">
+        <div class="se-filter-row" role="group" aria-label="Filter Heir Combinations">
+          <button type="button" class="se-pill active" data-filter="all">All (15)</button>
+          <button type="button" class="se-pill se-pill-shift" data-filter="shifts">&#9733; Top Shifts (11)</button>
+          <button type="button" class="se-pill" data-filter="lc">Legit Children (4)</button>
+          <button type="button" class="se-pill" data-filter="lp">Legit Parents (4)</button>
+          <button type="button" class="se-pill" data-filter="ic">Illegit Children (2)</button>
+          <button type="button" class="se-pill" data-filter="ip">Illegit Parents (3)</button>
+          <button type="button" class="se-pill" data-filter="ss">Spouse &amp; Collaterals (2)</button>
+        </div>
+        <div class="se-ctrl-row">
+          <div class="se-ctrl-left">
+            <div class="se-mode-group" role="group" aria-label="View Mode">
+              <button type="button" class="se-mode-btn active" data-mode="compare">Compare Both</button>
+              <button type="button" class="se-mode-btn" data-mode="testate">Testate Only</button>
+              <button type="button" class="se-mode-btn" data-mode="intestate">Intestate Only</button>
+            </div>
+          </div>
+          <div class="se-ctrl-right">
+            <button type="button" class="se-quiz-btn" id="seQuizBtn" aria-pressed="false">Quiz Me: OFF</button>
+            <button type="button" class="se-view-btn" id="seViewBtn" aria-pressed="false">Classic Table View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="se-cards">
+        
+        <div class="se-card" data-cat="lc" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">LC Alone</span>
+              <span class="se-cat-chip">Legit Children</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span><mark class="hl hl-min hl-prof">1/2 of estate</mark> (divided equally) &middot; Free Portion: <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:50%;" title="LC: 1/2 (50%)">LC: 1/2 (50%)</div><div class="se-seg se-seg-fp" style="width:50%;" title="Free Portion: 1/2 (50%)">Free Portion: 1/2 (50%)</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span><strong>100%</strong> (divided equally)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:100%;" title="LC: 100% (Equal Shares)">LC: 100% (Equal Shares)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="888,980" tabindex="0">Arts. 888, 980</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="lc" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">1 LC + Surviving Spouse (SS)</span>
+              <span class="se-cat-chip">Legit Children</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-double">&uarr; SS Doubles: 1/4 &rarr; 1/2</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>LC = 1/2; SS = <strong>1/4</strong> (from FP) &middot; Free Portion: <strong>1/4</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:50%;" title="LC: 1/2">LC: 1/2</div><div class="se-seg se-seg-ss" style="width:25%;" title="SS: 1/4">SS: 1/4</div><div class="se-seg se-seg-fp" style="width:25%;" title="FP: 1/4">FP: 1/4</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>LC = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<span class="case-ref" data-case="CASE-SANTILLON" tabindex="0"><em>Santillon</em></span>)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:50%;" title="LC: 1/2 (50%)">LC: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="lc" data-shift="0">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">2+ LCs + SS</span>
+              <span class="se-cat-chip">Legit Children</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-rule">&uarr; Equal Split: 100% &divide; (n+1)</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>LCs = 1/2 (collectively); SS = <strong>equal to 1 LC</strong> (from FP) &middot; FP: <strong>Remainder after SS</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:50%;" title="2 LCs: 1/2 (1/4 ea)">2 LCs: 1/2 (1/4 ea)</div><div class="se-seg se-seg-ss" style="width:25%;" title="SS = 1 LC (1/4)">SS = 1 LC (1/4)</div><div class="se-seg se-seg-fp" style="width:25%;" title="FP: 1/4">FP: 1/4</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span><mark class="hl hl-min hl-prof">100% divided equally</mark> (SS counted as 1 LC; e.g., 2 LCs + SS = 1/3 each)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:33.33%;" title="LC 1: 1/3">LC 1: 1/3</div><div class="se-seg se-seg-lc" style="width:33.33%;" title="LC 2: 1/3">LC 2: 1/3</div><div class="se-seg se-seg-ss" style="width:33.34%;" title="SS: 1/3">SS: 1/3</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="lc" data-shift="0">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">LCs + ICs (+ SS)</span>
+              <span class="se-cat-chip">Legit Children</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-rule">&uarr; Legitime Floor &rarr; 2:2:1 Ratio</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>LCs = 1/2; <mark class="hl hl-min hl-prof">SS = 1 LC</mark>; <mark class="hl hl-min hl-prof">IC = 1/2 of 1 LC each</mark> (SS preferred) &middot; FP: <strong>Remainder (if any)</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:50%;" title="2 LCs: 1/2">2 LCs: 1/2</div><div class="se-seg se-seg-ss" style="width:25%;" title="SS: 1/4">SS: 1/4</div><div class="se-seg se-seg-ic" style="width:12.5%;" title="1 IC: 1/8">1 IC: 1/8</div><div class="se-seg se-seg-fp" style="width:12.5%;" title="FP: 1/8">FP: 1/8</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>Satisfy legitimes first (never impair LCs&rsquo; 1/2); surplus via <strong>Concurrence (2:2:1)</strong> or <strong>Exclusion</strong> (sample bar: 2 LCs + 1 IC + SS)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lc" style="width:57.14%;" title="2 LCs: 4/7">2 LCs: 4/7</div><div class="se-seg se-seg-ss" style="width:28.57%;" title="SS: 2/7">SS: 2/7</div><div class="se-seg se-seg-ic" style="width:14.29%;" title="IC: 1/7">IC: 1/7</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="888,895,897,898,983,999,FC-176" tabindex="0">Arts. 888, 895, 897&ndash;898, 983, 999; FC 176</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="lp" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">Legitimate Parents (LP) Alone</span>
+              <span class="se-cat-chip">Legit Parents</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>1/2 of estate &middot; Free Portion: <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2 (50%)">LP: 1/2 (50%)</div><div class="se-seg se-seg-fp" style="width:50%;" title="Free Portion: 1/2 (50%)">Free Portion: 1/2 (50%)</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span><strong>100%</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:100%;" title="LP: 100%">LP: 100%</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="889,890,985" tabindex="0">Arts. 889&ndash;890, 985</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="lp" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">LP + SS</span>
+              <span class="se-cat-chip">Legit Parents</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-double">&uarr; SS Doubles: 1/4 &rarr; 1/2</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>LP = 1/2; SS = <strong>1/4</strong> &middot; Free Portion: <strong>1/4</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2">LP: 1/2</div><div class="se-seg se-seg-ss" style="width:25%;" title="SS: 1/4">SS: 1/4</div><div class="se-seg se-seg-fp" style="width:25%;" title="FP: 1/4">FP: 1/4</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>LP = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<em>Spouses Cruz</em>)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2 (50%)">LP: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="889,893,997" tabindex="0">Arts. 889, 893, 997</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="lp" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">LP + IC</span>
+              <span class="se-cat-chip">Legit Parents</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-double">&uarr; IC Doubles: 1/4 &rarr; 1/2</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>LP = 1/2; IC = <strong>1/4</strong> &middot; Free Portion: <strong>1/4</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2">LP: 1/2</div><div class="se-seg se-seg-ic" style="width:25%;" title="IC: 1/4">IC: 1/4</div><div class="se-seg se-seg-fp" style="width:25%;" title="FP: 1/4">FP: 1/4</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>LP = 1/2; <mark class="hl hl-min">IC = <strong>1/2</strong></mark></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2 (50%)">LP: 1/2 (50%)</div><div class="se-seg se-seg-ic" style="width:50%;" title="IC: 1/2 (50%)">IC: 1/2 (50%)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="889,896,991" tabindex="0">Arts. 889, 896, 991</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="lp" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">LP + IC + SS</span>
+              <span class="se-cat-chip">Legit Parents</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-double">&uarr; SS Doubles: 1/8 &rarr; 1/4</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>LP = 1/2; IC = 1/4; SS = <strong>1/8</strong> &middot; Free Portion: <strong>1/8</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2">LP: 1/2</div><div class="se-seg se-seg-ic" style="width:25%;" title="IC: 1/4">IC: 1/4</div><div class="se-seg se-seg-ss" style="width:12.5%;" title="SS: 1/8">SS: 1/8</div><div class="se-seg se-seg-fp" style="width:12.5%;" title="FP: 1/8">FP: 1/8</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>LP = 1/2; IC = 1/4; <mark class="hl hl-min hl-prof">SS = <strong>1/4</strong></mark> (<em>Sarah</em> hypo)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2 (50%)">LP: 1/2 (50%)</div><div class="se-seg se-seg-ic" style="width:25%;" title="IC: 1/4">IC: 1/4</div><div class="se-seg se-seg-ss" style="width:25%;" title="SS: 1/4">SS: 1/4</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="889,896,899,1000" tabindex="0">Arts. 889, 896, 899, 1000</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="ic" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">Illegitimate Children (IC) Alone</span>
+              <span class="se-cat-chip">Illegit Children</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>1/2 of estate &middot; Free Portion: <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ic" style="width:50%;" title="IC: 1/2 (50%)">IC: 1/2 (50%)</div><div class="se-seg se-seg-fp" style="width:50%;" title="Free Portion: 1/2 (50%)">Free Portion: 1/2 (50%)</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span><strong>100%</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ic" style="width:100%;" title="IC: 100%">IC: 100%</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="901,988" tabindex="0">Arts. 901, 988</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="ic" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">IC + SS</span>
+              <span class="se-cat-chip">Illegit Children</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-double">&uarr; Both Expand: 1/3 &rarr; 1/2</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>IC = <strong>1/3</strong>; SS = <strong>1/3</strong> &middot; Free Portion: <strong>1/3</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ic" style="width:33.33%;" title="IC: 1/3">IC: 1/3</div><div class="se-seg se-seg-ss" style="width:33.33%;" title="SS: 1/3">SS: 1/3</div><div class="se-seg se-seg-fp" style="width:33.34%;" title="FP: 1/3">FP: 1/3</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span><mark class="hl hl-min">IC = <strong>1/2</strong>; SS = <strong>1/2</strong></mark></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ic" style="width:50%;" title="IC: 1/2 (50%)">IC: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="894,998" tabindex="0">Arts. 894, 998</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="ip" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">Illegitimate Parents (IP) Alone</span>
+              <span class="se-cat-chip">Illegit Parents</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>1/2 of estate &middot; Free Portion: <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ip" style="width:50%;" title="IP: 1/2 (50%)">IP: 1/2 (50%)</div><div class="se-seg se-seg-fp" style="width:50%;" title="Free Portion: 1/2 (50%)">Free Portion: 1/2 (50%)</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span><strong>100%</strong> (<em>no grandparents!</em>)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ip" style="width:100%;" title="IP: 100% (No Grandparents!)">IP: 100% (No Grandparents!)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="ip" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">IP + SS</span>
+              <span class="se-cat-chip">Illegit Parents</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-double">&uarr; Both Double: 1/4 &rarr; 1/2</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>IP = 1/4; SS = 1/4 &middot; Free Portion: <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ip" style="width:25%;" title="IP: 1/4">IP: 1/4</div><div class="se-seg se-seg-ss" style="width:25%;" title="SS: 1/4">SS: 1/4</div><div class="se-seg se-seg-fp" style="width:50%;" title="Free Portion: 1/2">Free Portion: 1/2</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>IP = <strong>1/2</strong>; SS = <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ip" style="width:50%;" title="IP: 1/2 (50%)">IP: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="903,997" tabindex="0">Arts. 903, 997</span> (analogy)</span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="ip" data-shift="0">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">IP + Any Children (LC or IC)</span>
+              <span class="se-cat-chip">Illegit Parents</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-none">&times; IP Excluded in Both</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>IP = <strong>&#8369;0</strong> (excluded) &middot; Free Portion: <strong>Depends on LC/IC</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-excl" style="width:100%;" title="IP = ₱0 (Excluded by LC / IC — Follow LC/IC Rules)">IP = ₱0 (Excluded by LC / IC — Follow LC/IC Rules)</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>IP = <strong>&#8369;0</strong> (excluded)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-excl" style="width:100%;" title="IP = ₱0 (Excluded by LC / IC — 100% to Children)">IP = ₱0 (Excluded by LC / IC — 100% to Children)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="ss" data-shift="1">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">SS Alone</span>
+              <span class="se-cat-chip">Spouse & Collaterals</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-solo">&uarr; Solo Expands: 1/2 (or 1/3) &rarr; 100%</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span><mark class="hl hl-min">1/2</mark> (or <span class="c-rust"><strong><u>1/3</u></strong></span> if marriage in <em>articulo mortis</em> &amp; dies &le; 3 mos, unless cohabiting &gt; 5 yrs) &middot; FP: <strong>1/2 (or 2/3)</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (or 1/3 Articulo Mortis)">SS: 1/2 (or 1/3 Articulo Mortis)</div><div class="se-seg se-seg-fp" style="width:50%;" title="Free Portion: 1/2 (or 2/3)">Free Portion: 1/2 (or 2/3)</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span><strong>100%</strong> (no 1/3 <em>articulo mortis</em> cut!)</span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ss" style="width:100%;" title="SS: 100% (No 1/3 Articulo Mortis Cut)">SS: 100% (No 1/3 Articulo Mortis Cut)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="900,995" tabindex="0">Arts. 900, 995</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+        <div class="se-card" data-cat="ss" data-shift="0">
+          <div class="se-card-hdr">
+            <div class="se-card-title-wrap">
+              <span class="se-card-title">SS + Siblings / Nephews / Nieces</span>
+              <span class="se-cat-chip">Spouse & Collaterals</span>
+            </div>
+            <span class="se-shift-badge se-quiz-mask shift-rule">&uarr; Collaterals Take 1/2 FP</span>
+          </div>
+          <div class="se-lanes-box">
+            <div class="se-lanes se-quiz-mask">
+              <div class="se-lane se-lane-testate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">TESTATE</span>
+                  <span>SS = 1/2 (siblings are <em>not</em> compulsory heirs) &middot; Free Portion: <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div><div class="se-seg se-seg-fp" style="width:50%;" title="FP: 1/2 (Siblings Not Compulsory)">FP: 1/2 (Siblings Not Compulsory)</div></div>
+              </div>
+              <div class="se-lane se-lane-intestate">
+                <div class="se-lane-top">
+                  <span class="se-lane-tag">INTESTATE</span>
+                  <span>SS = <strong>1/2</strong>; Siblings / Nephews = <strong>1/2</strong></span>
+                </div>
+                <div class="se-bar"><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div><div class="se-seg se-seg-sib" style="width:50%;" title="Siblings / Nephews: 1/2 (50%)">Siblings / Nephews: 1/2 (50%)</div></div>
+              </div>
+            </div>
+            <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
+          </div>
+          <div class="se-card-foot">
+            <span><strong>Codal Basis:</strong> <span class="art-ref" data-art="900,994,1001" tabindex="0">Arts. 900, 994, 1001</span></span>
+            <span class="se-quiz-hint">Hidden &mdash; click card to reveal</span>
+            <span class="se-quiz-hint-done">Revealed &mdash; click card to hide</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="se-classic-wrap">
+        <div class="table-scroll">
+          <table class="ui-table">
+            <thead>
+              <tr>
+                <th>Surviving Heirs</th>
+                <th>Key Shift</th>
+                <th class="se-col-testate">Testate Legitime (<span class="art-ref" data-art="888,889,890,892,893,894,895,896,897,898,899,900,901,903" tabindex="0">Arts. 888&ndash;903</span>)</th>
+                <th class="se-col-testate">Testate Free Portion</th>
+                <th class="se-col-intestate" style="background:#F0FDFA;">Intestate Share (100% &mdash; No FP)</th>
+                <th>Codal Basis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="se-grp-row" data-grp="lc"><th colspan="6">Group 1: Legitimate Children &amp; Descendants</th></tr><tr data-cat="lc" data-shift="1"><td><strong>LC Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask"><mark class="hl hl-min hl-prof">1/2 of estate</mark> (divided equally)</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (divided equally)</td><td><span class="art-ref" data-art="888,980" tabindex="0">Arts. 888, 980</span></td></tr><tr data-cat="lc" data-shift="1"><td><strong>1 LC + Surviving Spouse (SS)</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; SS Doubles: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">LC = 1/2; SS = <strong>1/4</strong> (from FP)</td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LC = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<span class="case-ref" data-case="CASE-SANTILLON" tabindex="0"><em>Santillon</em></span>)</td><td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td></tr><tr data-cat="lc" data-shift="0"><td><strong>2+ LCs + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-rule">&uarr; Equal Split: 100% &divide; (n+1)</span></td><td class="se-col-testate se-tbl-mask">LCs = 1/2 (collectively); SS = <strong>equal to 1 LC</strong> (from FP)</td><td class="se-col-testate se-tbl-mask">Remainder after SS</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><mark class="hl hl-min hl-prof">100% divided equally</mark> (SS counted as 1 LC; e.g., 2 LCs + SS = 1/3 each)</td><td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td></tr><tr data-cat="lc" data-shift="0"><td><strong>LCs + ICs (+ SS)</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-rule">&uarr; Legitime Floor &rarr; 2:2:1 Ratio</span></td><td class="se-col-testate se-tbl-mask">LCs = 1/2; <mark class="hl hl-min hl-prof">SS = 1 LC</mark>; <mark class="hl hl-min hl-prof">IC = 1/2 of 1 LC each</mark> (SS preferred)</td><td class="se-col-testate se-tbl-mask">Remainder (if any)</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">Satisfy legitimes first (never impair LCs&rsquo; 1/2); surplus via <strong>Concurrence (2:2:1)</strong> or <strong>Exclusion</strong> (sample bar: 2 LCs + 1 IC + SS)</td><td><span class="art-ref" data-art="888,895,897,898,983,999,FC-176" tabindex="0">Arts. 888, 895, 897&ndash;898, 983, 999; FC 176</span></td></tr><tr class="se-grp-row" data-grp="lp"><th colspan="6">Group 2: Legitimate Parents &amp; Ascendants</th></tr><tr data-cat="lp" data-shift="1"><td><strong>Legitimate Parents (LP) Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong></td><td><span class="art-ref" data-art="889,890,985" tabindex="0">Arts. 889&ndash;890, 985</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; SS Doubles: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">LP = 1/2; SS = <strong>1/4</strong></td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<em>Spouses Cruz</em>)</td><td><span class="art-ref" data-art="889,893,997" tabindex="0">Arts. 889, 893, 997</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + IC</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; IC Doubles: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">LP = 1/2; IC = <strong>1/4</strong></td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; <mark class="hl hl-min">IC = <strong>1/2</strong></mark></td><td><span class="art-ref" data-art="889,896,991" tabindex="0">Arts. 889, 896, 991</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + IC + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; SS Doubles: 1/8 &rarr; 1/4</span></td><td class="se-col-testate se-tbl-mask">LP = 1/2; IC = 1/4; SS = <strong>1/8</strong></td><td class="se-col-testate se-tbl-mask">1/8</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; IC = 1/4; <mark class="hl hl-min hl-prof">SS = <strong>1/4</strong></mark> (<em>Sarah</em> hypo)</td><td><span class="art-ref" data-art="889,896,899,1000" tabindex="0">Arts. 889, 896, 899, 1000</span></td></tr><tr class="se-grp-row" data-grp="ic"><th colspan="6">Group 3: Illegitimate Children</th></tr><tr data-cat="ic" data-shift="1"><td><strong>Illegitimate Children (IC) Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong></td><td><span class="art-ref" data-art="901,988" tabindex="0">Arts. 901, 988</span></td></tr><tr data-cat="ic" data-shift="1"><td><strong>IC + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; Both Expand: 1/3 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">IC = <strong>1/3</strong>; SS = <strong>1/3</strong></td><td class="se-col-testate se-tbl-mask">1/3</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><mark class="hl hl-min">IC = <strong>1/2</strong>; SS = <strong>1/2</strong></mark></td><td><span class="art-ref" data-art="894,998" tabindex="0">Arts. 894, 998</span></td></tr><tr class="se-grp-row" data-grp="ip"><th colspan="6">Group 4: Illegitimate Parents</th></tr><tr data-cat="ip" data-shift="1"><td><strong>Illegitimate Parents (IP) Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (<em>no grandparents!</em>)</td><td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td></tr><tr data-cat="ip" data-shift="1"><td><strong>IP + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; Both Double: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">IP = 1/4; SS = 1/4</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">IP = <strong>1/2</strong>; SS = <strong>1/2</strong></td><td><span class="art-ref" data-art="903,997" tabindex="0">Arts. 903, 997</span> (analogy)</td></tr><tr data-cat="ip" data-shift="0"><td><strong>IP + Any Children (LC or IC)</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-none">&times; IP Excluded in Both</span></td><td class="se-col-testate se-tbl-mask">IP = <strong>&#8369;0</strong> (excluded)</td><td class="se-col-testate se-tbl-mask">Depends on LC/IC</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">IP = <strong>&#8369;0</strong> (excluded)</td><td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td></tr><tr class="se-grp-row" data-grp="ss"><th colspan="6">Group 5: Surviving Spouse &amp; Collateral Relatives</th></tr><tr data-cat="ss" data-shift="1"><td><strong>SS Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 (or 1/3) &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask"><mark class="hl hl-min">1/2</mark> (or <span class="c-rust"><strong><u>1/3</u></strong></span> if marriage in <em>articulo mortis</em> &amp; dies &le; 3 mos, unless cohabiting &gt; 5 yrs)</td><td class="se-col-testate se-tbl-mask">1/2 (or 2/3)</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (no 1/3 <em>articulo mortis</em> cut!)</td><td><span class="art-ref" data-art="900,995" tabindex="0">Arts. 900, 995</span></td></tr><tr data-cat="ss" data-shift="0"><td><strong>SS + Siblings / Nephews / Nieces</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-rule">&uarr; Collaterals Take 1/2 FP</span></td><td class="se-col-testate se-tbl-mask">SS = 1/2 (siblings are <em>not</em> compulsory heirs)</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">SS = <strong>1/2</strong>; Siblings / Nephews = <strong>1/2</strong></td><td><span class="art-ref" data-art="900,994,1001" tabindex="0">Arts. 900, 994, 1001</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </div>
     <figure class="img-figure">
       <img src="images/succession-law-finals-master-notes/09-testate-vs-intestate-fraction-bars.jpg" alt="Six paired bars compare testate and intestate shares on a 100% scale. The spouse moves from one-fourth to one-half with one legitimate child or with legitimate parents, and from one-eighth to one-fourth with legitimate parents and illegitimate children." />
@@ -3275,5 +4142,93 @@ li { margin-bottom: 0.38rem; }
     }, { passive: true });
   })();
   </script>
+<script>
+
+  (function initShareExplorer() {
+    const root = document.getElementById('share-explorer');
+    if (!root) return;
+    const cards = Array.from(root.querySelectorAll('.se-card'));
+    const tblRows = Array.from(root.querySelectorAll('.se-classic-wrap tr[data-cat]'));
+    const grpRows = Array.from(root.querySelectorAll('.se-classic-wrap tr.se-grp-row'));
+    const filterBtns = Array.from(root.querySelectorAll('.se-pill[data-filter]'));
+    const modeBtns = Array.from(root.querySelectorAll('.se-mode-btn[data-mode]'));
+    const quizBtn = document.getElementById('seQuizBtn');
+    const viewBtn = document.getElementById('seViewBtn');
+    const countEl = document.getElementById('seCount');
+
+    let activeFilter = 'all';
+
+    function matches(el, filter) {
+      if (filter === 'all') return true;
+      if (filter === 'shifts') return el.dataset.shift === '1';
+      return el.dataset.cat === filter;
+    }
+
+    function applyFilter(filter) {
+      activeFilter = filter;
+      let visibleCount = 0;
+      cards.forEach(c => {
+        const show = matches(c, filter);
+        c.classList.toggle('se-hidden', !show);
+        if (show) visibleCount++;
+      });
+      tblRows.forEach(r => {
+        r.classList.toggle('se-hidden', !matches(r, filter));
+      });
+      grpRows.forEach(gr => {
+        const grp = gr.dataset.grp;
+        const anyChild = tblRows.some(r => r.dataset.cat === grp && !r.classList.contains('se-hidden'));
+        gr.classList.toggle('se-hidden', !anyChild);
+      });
+      if (countEl) countEl.textContent = 'Showing ' + visibleCount + ' of ' + cards.length;
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyFilter(btn.dataset.filter);
+      });
+    });
+
+    modeBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        modeBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        root.classList.remove('se-mode-compare', 'se-mode-testate', 'se-mode-intestate');
+        root.classList.add('se-mode-' + btn.dataset.mode);
+      });
+    });
+
+    if (quizBtn) {
+      quizBtn.addEventListener('click', () => {
+        const on = root.classList.toggle('se-quiz-on');
+        quizBtn.setAttribute('aria-pressed', String(on));
+        quizBtn.textContent = on ? 'Quiz Me: ON (Click Card)' : 'Quiz Me: OFF';
+        cards.forEach(c => c.classList.remove('se-revealed'));
+        tblRows.forEach(r => r.classList.remove('se-revealed'));
+      });
+    }
+
+    if (viewBtn) {
+      viewBtn.addEventListener('click', () => {
+        const isTable = root.classList.toggle('se-view-table');
+        root.classList.toggle('se-view-cards', !isTable);
+        viewBtn.setAttribute('aria-pressed', String(isTable));
+        viewBtn.textContent = isTable ? 'Card Explorer View' : 'Classic Table View';
+      });
+    }
+
+    function handleQuizReveal(el, e) {
+      if (!root.classList.contains('se-quiz-on')) return;
+      if (e.target.closest('.art-ref, .case-ref')) return;
+      el.classList.toggle('se-revealed');
+    }
+
+    cards.forEach(c => c.addEventListener('click', (e) => handleQuizReveal(c, e)));
+    tblRows.forEach(r => r.addEventListener('click', (e) => handleQuizReveal(r, e)));
+  })();
+
+</script>
 </body>
 </html>
