@@ -1340,6 +1340,376 @@ li { margin-bottom: 0.38rem; }
   .se-card { break-inside: avoid; }
 }
 
+
+/* === SHARE EXPLORER PESO BAR & REAL-WORLD EXAMPLES === */
+.se-estate-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #F1F5F9;
+}
+.se-estate-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.se-estate-lbl {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #1E3A8A;
+}
+.se-estate-pill {
+  padding: 3px 9px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: 1px solid #BFDBFE;
+  border-radius: 999px;
+  background: #EFF6FF;
+  color: #1E3A8A;
+  cursor: pointer;
+}
+.se-estate-pill:hover { background: #DBEAFE; }
+.se-estate-pill.active {
+  background: #1E3A8A;
+  border-color: #1E3A8A;
+  color: #FFFFFF;
+}
+.se-estate-input {
+  width: 112px;
+  padding: 3px 7px;
+  font-size: 0.76rem;
+  font-family: inherit;
+  font-weight: 700;
+  border: 1px solid #CBD5E1;
+  border-radius: 5px;
+  color: #0F172A;
+}
+.se-ex-toggle {
+  padding: 4px 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: 1px solid #CBD5E1;
+  border-radius: 5px;
+  background: #F8FAFC;
+  color: #334155;
+  cursor: pointer;
+}
+.se-ex-toggle:hover { background: #EFF6FF; color: #1E3A8A; border-color: #93C5FD; }
+
+details.se-example-box {
+  margin-top: 8px;
+  border: 1px dashed #BFDBFE;
+  border-radius: 5px;
+  background: #F8FAFC;
+}
+details.se-example-box > summary {
+  cursor: pointer;
+  padding: 5px 10px;
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: #1E3A8A;
+  list-style: none;
+  user-select: none;
+}
+details.se-example-box > summary::-webkit-details-marker { display: none; }
+details.se-example-box > summary::before { content: "\25B8  "; color: #2563EB; }
+details.se-example-box[open] > summary::before { content: "\25BE  "; }
+.se-example-body {
+  padding: 7px 11px 9px 11px;
+  border-top: 1px dashed #DBEAFE;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: #1E293B;
+}
+.se-ex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 8px;
+  margin-top: 5px;
+}
+.se-ex-pane {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 5px;
+  padding: 6px 9px;
+}
+.se-ex-pane-hdr {
+  font-size: 0.71rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 3px;
+}
+.se-ex-pane-hdr.t { color: #1E3A8A; }
+.se-ex-pane-hdr.i { color: #0F766E; }
+.se-peso {
+  font-weight: 800;
+  color: #0F172A;
+}
+
+/* === MODULE III INTERACTIVE VACANCY ROUTER (#vacancy-router) === */
+.vr-box {
+  background: #F8FAFC;
+  border: 1px solid #BFDBFE;
+  border-radius: 7px;
+  padding: 12px 14px;
+  margin: 0.6rem 0 0.9rem 0;
+}
+.vr-hdr {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #1E3A8A;
+  margin-bottom: 8px;
+}
+.vr-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.vr-step {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.vr-step-lbl {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #475569;
+  min-width: 118px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.vr-pill {
+  padding: 4px 10px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: 1px solid #CBD5E1;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: #334155;
+  cursor: pointer;
+}
+.vr-pill:hover { background: #EFF6FF; border-color: #93C5FD; color: #1E3A8A; }
+.vr-pill.active { background: #1E3A8A; border-color: #1E3A8A; color: #FFFFFF; }
+.vr-pill.vr-cause.active { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+
+.vr-result {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #2563EB;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+.vr-route-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 7px;
+}
+.vr-chip {
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 4px;
+}
+.vr-chip-no { background: #FEF2F2; color: #C2410C; border: 1px solid #FCA5A5; text-decoration: line-through; }
+.vr-chip-yes { background: #F0FDF4; color: #166534; border: 1px solid #86EFAC; }
+.vr-chip-end { background: #EFF6FF; color: #1E3A8A; border: 1px solid #BFDBFE; }
+.vr-arrow { color: #64748B; font-weight: 800; font-size: 0.85rem; }
+.vr-rule { font-size: 0.86rem; color: #1E293B; margin-bottom: 5px; }
+.vr-ex { font-size: 0.82rem; color: #475569; background: #F8FAFC; border-radius: 4px; padding: 6px 9px; border: 1px solid #E2E8F0; }
+
+/* === MODULE VIII RECITATION PRACTICE MODE === */
+.rec-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-left: 4px solid #2563EB;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 0.4rem 0 0.9rem 0;
+  font-size: 0.85rem;
+}
+.rec-toggle-btn {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: 1px solid #2563EB;
+  border-radius: 5px;
+  background: #FFFFFF;
+  color: #1D4ED8;
+  cursor: pointer;
+}
+.rec-toggle-btn:hover { background: #DBEAFE; }
+.rec-toggle-btn[aria-pressed="true"] { background: #1D4ED8; color: #FFFFFF; }
+
+details.rec-ans-details {
+  margin-top: 7px;
+  border: 1px solid #BFDBFE;
+  border-radius: 5px;
+  background: #FFFFFF;
+}
+details.rec-ans-details > summary {
+  cursor: pointer;
+  padding: 6px 11px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: #166534;
+  background: #F0FDF4;
+  border-radius: 4px;
+  list-style: none;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+details.rec-ans-details[open] > summary {
+  border-bottom: 1px solid #BBF7D0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+details.rec-ans-details > summary::-webkit-details-marker { display: none; }
+details.rec-ans-details > summary::after { content: "Click to Hide"; font-size: 0.73rem; color: #15803D; }
+details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal"; color: #0F766E; }
+.rec-ans-body { padding: 8px 12px; }
+
+/* === GOLDEN NUMBERS INTERACTIVE FLIP-CARDS === */
+.gn-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.gn-quiz-btn {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: 1px solid #FDBA74;
+  border-radius: 5px;
+  background: #FFF7ED;
+  color: #C2410C;
+  cursor: pointer;
+}
+.gn-quiz-btn:hover { background: #FFEDD5; }
+.gn-quiz-btn[aria-pressed="true"] { background: #C2410C; border-color: #9A3412; color: #FFFFFF; }
+.gn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+}
+.gn-card {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-top: 3px solid #1E3A8A;
+  border-radius: 7px;
+  padding: 11px 13px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.gn-front {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.gn-num {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #1E3A8A;
+}
+.gn-art { font-size: 0.78rem; }
+.gn-back {
+  font-size: 0.85rem;
+  color: #334155;
+  line-height: 1.5;
+  padding-top: 6px;
+  border-top: 1px solid #F1F5F9;
+}
+.gn-prompt { display: none; font-size: 0.76rem; font-weight: 700; color: #C2410C; padding-top: 6px; border-top: 1px dashed #FED7AA; }
+.gn-quiz-on .gn-card:not(.gn-revealed) {
+  cursor: pointer;
+  border-style: dashed;
+  border-color: #94A3B8;
+}
+.gn-quiz-on .gn-card:not(.gn-revealed):hover { border-color: #1E3A8A; box-shadow: 0 2px 5px rgba(30,58,138,0.08); }
+.gn-quiz-on .gn-card:not(.gn-revealed) .gn-back { display: none; }
+.gn-quiz-on .gn-card:not(.gn-revealed) .gn-prompt { display: block; }
+.gn-quiz-on .gn-card.gn-revealed { cursor: pointer; }
+
+/* === TWO-WAY BAR Q&A BANK NAVIGATION === */
+.bar-companion-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #F0FDFA;
+  border: 1px solid #99F6E4;
+  border-left: 4px solid #0F766E;
+  border-radius: 6px;
+  padding: 8px 13px;
+  margin: 0 0 1rem 0;
+  font-size: 0.86rem;
+  color: #134E4A;
+}
+.bar-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: #FFFFFF;
+  background: #0F766E;
+  padding: 4px 11px;
+  border-radius: 5px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.bar-jump-btn:hover { background: #115E59; }
+.mod-bar-row {
+  display: flex;
+  justify-content: flex-end;
+  margin: -0.45rem 0 0.75rem 0;
+}
+.mod-bar-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: #0F766E;
+  background: #F0FDFA;
+  border: 1px solid #99F6E4;
+  padding: 2px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.mod-bar-pill:hover { background: #CCFBF1; text-decoration: underline; }
+
+@media print {
+  .se-estate-row, .vr-steps, .rec-toolbar, .gn-toolbar, .gn-prompt, .bar-companion-bar, .mod-bar-row { display: none !important; }
+  details.se-example-box, details.rec-ans-details { display: block !important; }
+  .gn-quiz-on .gn-card:not(.gn-revealed) .gn-back { display: block !important; }
+}
+
 </style>
 </head>
 <body class="hl-mode-med">
@@ -1414,6 +1784,10 @@ li { margin-bottom: 0.38rem; }
     <span><strong>Lectures Consolidated:</strong> Oct 12 &middot; Oct 19 &middot; Oct 26 &middot; Nov 9 (Dean Navarro) &middot; Nov 23 &amp; Graded Recitations</span>
     <span><strong>Highlight Legend:</strong> <mark class="hl hl-min" style="background:#FEF9C3;border-bottom:1.5px solid #FDE047;padding:0.04rem 0.25rem;">Yellow = Doctrine / Codal</mark> &nbsp;&middot;&nbsp; <mark class="hl-prof" style="background:#DBEAFE;border-bottom:1.5px solid #60A5FA;padding:0.04rem 0.25rem;">Sky-Blue = Professor Discussed</mark></span>
   </div>
+  <div class="bar-companion-bar">
+    <span><strong>Bar Exam Practice Companion:</strong> Drill 46 deduplicated Bar Exam questions (1990&ndash;2026) mapped directly to Modules I&ndash;VII, complete with Quiz Mode &amp; Legal Accuracy Audits.</span>
+    <a class="bar-jump-btn" href="succession-law-finals-bar-qa-bank.html">Open Bar Exam Q&amp;A Bank &rarr;</a>
+  </div>
 
   <div class="cram-banner" role="status">
     <strong>CRAM MODE ACTIVE:</strong> Long narrative prose is collapsed &mdash; displaying Context Compasses, Uniform Elements Cards, Visual Diagrams, Visual Cards, Prof Alerts, and 5-Block Quick Reviews only.
@@ -1465,8 +1839,7 @@ li { margin-bottom: 0.38rem; }
       <p style="font-size:0.89rem; margin-bottom:0.45rem;"><strong><mark class="hl hl-min hl-prof">Yes, the fractions change significantly between Testate and Intestate Succession!</mark></strong> In <strong>Testate Succession</strong> (<span class="art-ref" data-art="888-903" tabindex="0">Arts. 888&ndash;903</span>), the law reserves only a protected minimum floor (<strong>Legitime</strong>) and leaves a <strong>Disposable Free Portion</strong> for the testator&rsquo;s will. In <strong>Intestate Succession</strong> (<span class="art-ref" data-art="978-1014" tabindex="0">Arts. 978&ndash;1014</span>), there is <strong>NO Free Portion</strong>, so <mark class="hl hl-min hl-prof"><strong>100% of the estate</strong> must be exhausted</mark>&mdash;causing several heirs&rsquo; shares to expand automatically.</p>
       <p style="font-size:0.86rem; margin-bottom:0;"><strong>Top 6 Shifts to Memorize:</strong> (1) <strong>1 LC + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="996" tabindex="0">Art. 996</span>); (2) <strong>LP + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="997" tabindex="0">Art. 997</span> &mdash; <em>Spouses Cruz</em>); (3) <strong>LP + IC:</strong> IC doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="991" tabindex="0">Art. 991</span>); (4) <strong>LP + IC + SS:</strong> SS doubles <span class="c-rust">1/8 &rarr; <strong>1/4</strong></span> (<span class="art-ref" data-art="1000" tabindex="0">Art. 1000</span> &mdash; <em>Sarah</em> hypo); (5) <strong>IC + SS:</strong> both expand <span class="c-rust">1/3 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="998" tabindex="0">Art. 998</span>); (6) <strong>Solo Heir (LC, LP, IC, IP, or SS):</strong> expands <span class="c-rust">1/2 &rarr; <strong>100%</strong></span> (and <span class="art-ref" data-art="900" tabindex="0">Art. 900</span>&rsquo;s 1/3 <em>articulo mortis</em> cut applies ONLY in testacy, never intestacy!).</p>
     </div>
-
-        <div class="se-wrap se-mode-compare se-view-cards" id="share-explorer">
+    <div class="se-wrap se-mode-compare se-view-cards" id="share-explorer">
       <div class="se-hdr-row">
         <div class="se-title">Interactive Succession Shares Explorer &mdash; Testate Legitimes (<span class="art-ref" data-art="888,889,890,892,893,894,895,896,897,898,899,900,901,903" tabindex="0">Arts. 888&ndash;903</span>) vs. Intestate Shares</div>
         <span class="se-count" id="seCount">Showing 15 of 15</span>
@@ -1505,6 +1878,16 @@ li { margin-bottom: 0.38rem; }
             <button type="button" class="se-view-btn" id="seViewBtn" aria-pressed="false">Classic Table View</button>
           </div>
         </div>
+        <div class="se-estate-row">
+          <div class="se-estate-left">
+            <span class="se-estate-lbl">Example Estate:</span>
+            <button type="button" class="se-estate-pill" data-estate="1000000">&#8369;1M</button>
+            <button type="button" class="se-estate-pill active" data-estate="12000000">&#8369;12M</button>
+            <button type="button" class="se-estate-pill" data-estate="120000000">&#8369;120M</button>
+            <input type="number" class="se-estate-input" id="seEstateInput" value="12000000" min="1000" step="100000" aria-label="Custom Net Estate in Pesos" title="Enter any custom net estate in Pesos" />
+          </div>
+          <button type="button" class="se-ex-toggle" id="seExAllBtn" aria-pressed="false">Expand All Examples</button>
+        </div>
       </div>
 
       <div class="se-cards">
@@ -1533,6 +1916,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lc" style="width:100%;" title="LC: 100% (Equal Shares)">LC: 100% (Equal Shares)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Decedent dies leaving 2 legitimate children (Ana &amp; Ben) and a net estate of <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Ana &amp; Ben split the &frac12; legitime (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each); the other <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> Free Portion may be willed to anyone.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>No Free Portion exists; Ana &amp; Ben split the whole estate equally at <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> each.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1566,6 +1959,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lc" style="width:50%;" title="LC: 1/2 (50%)">LC: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Decedent leaves 1 legitimate child (Ana), surviving wife (Carla), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Ana takes &frac12; (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>); Carla takes &frac14; (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>); Free Portion = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Carla doubles from &frac14; to &frac12; (<em>Santillon</em>): Ana = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; Carla = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1599,6 +2002,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lc" style="width:33.33%;" title="LC 1: 1/3">LC 1: 1/3</div><div class="se-seg se-seg-lc" style="width:33.33%;" title="LC 2: 1/3">LC 2: 1/3</div><div class="se-seg se-seg-ss" style="width:33.34%;" title="SS: 1/3">SS: 1/3</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Decedent leaves 2 legitimate children (Ana &amp; Ben), wife (Carla), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Ana &amp; Ben share &frac12; (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each); Carla equals 1 LC (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>); Free Portion = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>All 3 divide equally (&divide; 3): Ana, Ben &amp; Carla each receive <span class="se-peso" data-num="1" data-den="3">&#8369;4,000,000</span>.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1632,6 +2045,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lc" style="width:57.14%;" title="2 LCs: 4/7">2 LCs: 4/7</div><div class="se-seg se-seg-ss" style="width:28.57%;" title="SS: 2/7">SS: 2/7</div><div class="se-seg se-seg-ic" style="width:14.29%;" title="IC: 1/7">IC: 1/7</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Decedent leaves 2 LCs (Ana &amp; Ben), wife (Carla), 1 IC (Dan), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Ana &amp; Ben = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each; Carla = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>; Dan = <span class="se-peso" data-num="1" data-den="8">&#8369;1,500,000</span>; FP = <span class="se-peso" data-num="1" data-den="8">&#8369;1,500,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Under Concurrence (2:2:2:1 = 7 parts): Ana, Ben &amp; Carla = <span class="se-peso" data-num="2" data-den="7">&#8369;3,428,571.43</span> each; Dan = <span class="se-peso" data-num="1" data-den="7">&#8369;1,714,285.71</span>.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1665,6 +2088,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lp" style="width:100%;" title="LP: 100%">LP: 100%</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Childless unmarried decedent leaves both parents (Mom &amp; Dad) and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Mom &amp; Dad split &frac12; legitime (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each); Free Portion = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Mom &amp; Dad inherit 100% (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> each).</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1698,6 +2131,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2 (50%)">LP: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Childless decedent leaves parents (Mom &amp; Dad), wife (Carla), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> (<em>Spouses Cruz</em> pattern).</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Parents = &frac12; (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>); Carla = &frac14; (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>); Free Portion = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Carla doubles from &frac14; to &frac12;: Parents = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; Carla = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1731,6 +2174,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2 (50%)">LP: 1/2 (50%)</div><div class="se-seg se-seg-ic" style="width:50%;" title="IC: 1/2 (50%)">IC: 1/2 (50%)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Unmarried OFW leaves widowed mother and 2 illegitimate twins (T &amp; S) with <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> (2019 Bar pattern).</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Mother = &frac12; (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>); Twins share &frac14; (<span class="se-peso" data-num="1" data-den="8">&#8369;1,500,000</span> each); FP = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Twins double from &frac14; to &frac12;: Mother = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; Twins = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1764,6 +2217,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-lp" style="width:50%;" title="LP: 1/2 (50%)">LP: 1/2 (50%)</div><div class="se-seg se-seg-ic" style="width:25%;" title="IC: 1/4">IC: 1/4</div><div class="se-seg se-seg-ss" style="width:25%;" title="SS: 1/4">SS: 1/4</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Decedent leaves parents, wife (Carla), 1 illegitimate child (Dan), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> (<em>Sarah</em> hypo).</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Parents = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; Dan = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>; Carla = <span class="se-peso" data-num="1" data-den="8">&#8369;1,500,000</span>; FP = <span class="se-peso" data-num="1" data-den="8">&#8369;1,500,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Carla doubles from 1/8 to 1/4: Parents = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; Dan = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>; Carla = <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1797,6 +2260,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-ic" style="width:100%;" title="IC: 100%">IC: 100%</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Unmarried decedent leaves 2 illegitimate children (Dan &amp; Ella) and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Dan &amp; Ella split &frac12; legitime (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each); Free Portion = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Dan &amp; Ella take 100% equally at <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> each.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1830,6 +2303,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-ic" style="width:50%;" title="IC: 1/2 (50%)">IC: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Decedent leaves wife (Carla), 1 illegitimate child (Dan), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Dan = 1/3 (<span class="se-peso" data-num="1" data-den="3">&#8369;4,000,000</span>); Carla = 1/3 (<span class="se-peso" data-num="1" data-den="3">&#8369;4,000,000</span>); FP = 1/3 (<span class="se-peso" data-num="1" data-den="3">&#8369;4,000,000</span>).</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Both expand from 1/3 to &frac12;: Dan = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; Carla = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1863,6 +2346,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-ip" style="width:100%;" title="IP: 100% (No Grandparents!)">IP: 100% (No Grandparents!)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Illegitimate child dies childless &amp; single, leaving biological mother &amp; father (plus living grandparents) and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Biological parents split &frac12; (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each); FP = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>. Grandparents get &#8369;0.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Biological parents take 100% (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> each). Grandparents never inherit in IP line!</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1896,6 +2389,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-ip" style="width:50%;" title="IP: 1/2 (50%)">IP: 1/2 (50%)</div><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Illegitimate decedent dies childless leaving biological mother, wife (Carla), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Mother = &frac14; (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>); Carla = &frac14; (<span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span>); FP = &frac12; (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>).</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Both double from &frac14; to &frac12;: Mother = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; Carla = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1929,6 +2432,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-excl" style="width:100%;" title="IP = ₱0 (Excluded by LC / IC — 100% to Children)">IP = ₱0 (Excluded by LC / IC — 100% to Children)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Illegitimate decedent leaves biological parents AND 1 child (legitimate or illegitimate) with <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Biological parents receive <strong>&#8369;0</strong> (excluded completely); child takes &frac12; (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>) + <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> FP.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Biological parents receive <strong>&#8369;0</strong>; child inherits 100% (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>).</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1962,6 +2475,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-ss" style="width:100%;" title="SS: 100% (No 1/3 Articulo Mortis Cut)">SS: 100% (No 1/3 Articulo Mortis Cut)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Childless decedent leaves only wife (Carla) and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> (test with normal marriage vs. deathbed marriage).</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Normal: Carla = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> (FP <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>). <em>Articulo mortis</em> &amp; dies &le;3 mos: Carla = <span class="se-peso" data-num="1" data-den="3">&#8369;4,000,000</span> (FP <span class="se-peso" data-num="2" data-den="3">&#8369;8,000,000</span>).</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Carla ALWAYS gets 100% (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>) &mdash; the 1/3 <em>articulo mortis</em> reduction never applies in intestacy!</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -1995,6 +2518,16 @@ li { margin-bottom: 0.38rem; }
                 </div>
                 <div class="se-bar"><div class="se-seg se-seg-ss" style="width:50%;" title="SS: 1/2 (50%)">SS: 1/2 (50%)</div><div class="se-seg se-seg-sib" style="width:50%;" title="Siblings / Nephews: 1/2 (50%)">Siblings / Nephews: 1/2 (50%)</div></div>
               </div>
+              <details class="se-example-box">
+                <summary>Real-World Scenario (<span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span> Estate Example)</summary>
+                <div class="se-example-body">
+                  <div><strong>Scenario:</strong> Childless decedent leaves wife (Carla), 2 full-blood brothers (Ben &amp; Carl), and <span class="se-peso" data-num="1" data-den="1">&#8369;12,000,000</span>.</div>
+                  <div class="se-ex-grid">
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr t">With a Will (Testate)</div>Carla&rsquo;s legitime = <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>; brothers have zero legitime, so the entire <span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span> FP can be willed to Carla or anyone.</div>
+                    <div class="se-ex-pane"><div class="se-ex-pane-hdr i">No Will (Intestate)</div>Carla gets &frac12; (<span class="se-peso" data-num="1" data-den="2">&#8369;6,000,000</span>); Ben &amp; Carl split the other &frac12; at <span class="se-peso" data-num="1" data-den="4">&#8369;3,000,000</span> each.</div>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="se-reveal-prompt"><span class="se-reveal-pill">Click card to reveal shares &amp; bars</span></div>
           </div>
@@ -2012,7 +2545,6 @@ li { margin-bottom: 0.38rem; }
             <thead>
               <tr>
                 <th>Surviving Heirs</th>
-                <th>Key Shift</th>
                 <th class="se-col-testate">Testate Legitime (<span class="art-ref" data-art="888,889,890,892,893,894,895,896,897,898,899,900,901,903" tabindex="0">Arts. 888&ndash;903</span>)</th>
                 <th class="se-col-testate">Testate Free Portion</th>
                 <th class="se-col-intestate" style="background:#F0FDFA;">Intestate Share (100% &mdash; No FP)</th>
@@ -2020,12 +2552,14 @@ li { margin-bottom: 0.38rem; }
               </tr>
             </thead>
             <tbody>
-              <tr class="se-grp-row" data-grp="lc"><th colspan="6">Group 1: Legitimate Children &amp; Descendants</th></tr><tr data-cat="lc" data-shift="1"><td><strong>LC Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask"><mark class="hl hl-min hl-prof">1/2 of estate</mark> (divided equally)</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (divided equally)</td><td><span class="art-ref" data-art="888,980" tabindex="0">Arts. 888, 980</span></td></tr><tr data-cat="lc" data-shift="1"><td><strong>1 LC + Surviving Spouse (SS)</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; SS Doubles: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">LC = 1/2; SS = <strong>1/4</strong> (from FP)</td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LC = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<span class="case-ref" data-case="CASE-SANTILLON" tabindex="0"><em>Santillon</em></span>)</td><td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td></tr><tr data-cat="lc" data-shift="0"><td><strong>2+ LCs + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-rule">&uarr; Equal Split: 100% &divide; (n+1)</span></td><td class="se-col-testate se-tbl-mask">LCs = 1/2 (collectively); SS = <strong>equal to 1 LC</strong> (from FP)</td><td class="se-col-testate se-tbl-mask">Remainder after SS</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><mark class="hl hl-min hl-prof">100% divided equally</mark> (SS counted as 1 LC; e.g., 2 LCs + SS = 1/3 each)</td><td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td></tr><tr data-cat="lc" data-shift="0"><td><strong>LCs + ICs (+ SS)</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-rule">&uarr; Legitime Floor &rarr; 2:2:1 Ratio</span></td><td class="se-col-testate se-tbl-mask">LCs = 1/2; <mark class="hl hl-min hl-prof">SS = 1 LC</mark>; <mark class="hl hl-min hl-prof">IC = 1/2 of 1 LC each</mark> (SS preferred)</td><td class="se-col-testate se-tbl-mask">Remainder (if any)</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">Satisfy legitimes first (never impair LCs&rsquo; 1/2); surplus via <strong>Concurrence (2:2:1)</strong> or <strong>Exclusion</strong> (sample bar: 2 LCs + 1 IC + SS)</td><td><span class="art-ref" data-art="888,895,897,898,983,999,FC-176" tabindex="0">Arts. 888, 895, 897&ndash;898, 983, 999; FC 176</span></td></tr><tr class="se-grp-row" data-grp="lp"><th colspan="6">Group 2: Legitimate Parents &amp; Ascendants</th></tr><tr data-cat="lp" data-shift="1"><td><strong>Legitimate Parents (LP) Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong></td><td><span class="art-ref" data-art="889,890,985" tabindex="0">Arts. 889&ndash;890, 985</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; SS Doubles: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">LP = 1/2; SS = <strong>1/4</strong></td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<em>Spouses Cruz</em>)</td><td><span class="art-ref" data-art="889,893,997" tabindex="0">Arts. 889, 893, 997</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + IC</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; IC Doubles: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">LP = 1/2; IC = <strong>1/4</strong></td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; <mark class="hl hl-min">IC = <strong>1/2</strong></mark></td><td><span class="art-ref" data-art="889,896,991" tabindex="0">Arts. 889, 896, 991</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + IC + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; SS Doubles: 1/8 &rarr; 1/4</span></td><td class="se-col-testate se-tbl-mask">LP = 1/2; IC = 1/4; SS = <strong>1/8</strong></td><td class="se-col-testate se-tbl-mask">1/8</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; IC = 1/4; <mark class="hl hl-min hl-prof">SS = <strong>1/4</strong></mark> (<em>Sarah</em> hypo)</td><td><span class="art-ref" data-art="889,896,899,1000" tabindex="0">Arts. 889, 896, 899, 1000</span></td></tr><tr class="se-grp-row" data-grp="ic"><th colspan="6">Group 3: Illegitimate Children</th></tr><tr data-cat="ic" data-shift="1"><td><strong>Illegitimate Children (IC) Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong></td><td><span class="art-ref" data-art="901,988" tabindex="0">Arts. 901, 988</span></td></tr><tr data-cat="ic" data-shift="1"><td><strong>IC + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; Both Expand: 1/3 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">IC = <strong>1/3</strong>; SS = <strong>1/3</strong></td><td class="se-col-testate se-tbl-mask">1/3</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><mark class="hl hl-min">IC = <strong>1/2</strong>; SS = <strong>1/2</strong></mark></td><td><span class="art-ref" data-art="894,998" tabindex="0">Arts. 894, 998</span></td></tr><tr class="se-grp-row" data-grp="ip"><th colspan="6">Group 4: Illegitimate Parents</th></tr><tr data-cat="ip" data-shift="1"><td><strong>Illegitimate Parents (IP) Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (<em>no grandparents!</em>)</td><td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td></tr><tr data-cat="ip" data-shift="1"><td><strong>IP + SS</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-double">&uarr; Both Double: 1/4 &rarr; 1/2</span></td><td class="se-col-testate se-tbl-mask">IP = 1/4; SS = 1/4</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">IP = <strong>1/2</strong>; SS = <strong>1/2</strong></td><td><span class="art-ref" data-art="903,997" tabindex="0">Arts. 903, 997</span> (analogy)</td></tr><tr data-cat="ip" data-shift="0"><td><strong>IP + Any Children (LC or IC)</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-none">&times; IP Excluded in Both</span></td><td class="se-col-testate se-tbl-mask">IP = <strong>&#8369;0</strong> (excluded)</td><td class="se-col-testate se-tbl-mask">Depends on LC/IC</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">IP = <strong>&#8369;0</strong> (excluded)</td><td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td></tr><tr class="se-grp-row" data-grp="ss"><th colspan="6">Group 5: Surviving Spouse &amp; Collateral Relatives</th></tr><tr data-cat="ss" data-shift="1"><td><strong>SS Alone</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-solo">&uarr; Solo Expands: 1/2 (or 1/3) &rarr; 100%</span></td><td class="se-col-testate se-tbl-mask"><mark class="hl hl-min">1/2</mark> (or <span class="c-rust"><strong><u>1/3</u></strong></span> if marriage in <em>articulo mortis</em> &amp; dies &le; 3 mos, unless cohabiting &gt; 5 yrs)</td><td class="se-col-testate se-tbl-mask">1/2 (or 2/3)</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (no 1/3 <em>articulo mortis</em> cut!)</td><td><span class="art-ref" data-art="900,995" tabindex="0">Arts. 900, 995</span></td></tr><tr data-cat="ss" data-shift="0"><td><strong>SS + Siblings / Nephews / Nieces</strong></td><td class="se-tbl-mask"><span class="se-shift-badge shift-rule">&uarr; Collaterals Take 1/2 FP</span></td><td class="se-col-testate se-tbl-mask">SS = 1/2 (siblings are <em>not</em> compulsory heirs)</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">SS = <strong>1/2</strong>; Siblings / Nephews = <strong>1/2</strong></td><td><span class="art-ref" data-art="900,994,1001" tabindex="0">Arts. 900, 994, 1001</span></td></tr>
+              <tr class="se-grp-row" data-grp="lc"><th colspan="5">Group 1: Legitimate Children &amp; Descendants</th></tr><tr data-cat="lc" data-shift="1"><td><strong>LC Alone</strong></td><td class="se-col-testate se-tbl-mask"><mark class="hl hl-min hl-prof">1/2 of estate</mark> (divided equally)</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (divided equally)</td><td><span class="art-ref" data-art="888,980" tabindex="0">Arts. 888, 980</span></td></tr><tr data-cat="lc" data-shift="1"><td><strong>1 LC + Surviving Spouse (SS)</strong></td><td class="se-col-testate se-tbl-mask">LC = 1/2; SS = <strong>1/4</strong> (from FP)</td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LC = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<span class="case-ref" data-case="CASE-SANTILLON" tabindex="0"><em>Santillon</em></span>)</td><td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td></tr><tr data-cat="lc" data-shift="0"><td><strong>2+ LCs + SS</strong></td><td class="se-col-testate se-tbl-mask">LCs = 1/2 (collectively); SS = <strong>equal to 1 LC</strong> (from FP)</td><td class="se-col-testate se-tbl-mask">Remainder after SS</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><mark class="hl hl-min hl-prof">100% divided equally</mark> (SS counted as 1 LC; e.g., 2 LCs + SS = 1/3 each)</td><td><span class="art-ref" data-art="888,892,996" tabindex="0">Arts. 888, 892, 996</span></td></tr><tr data-cat="lc" data-shift="0"><td><strong>LCs + ICs (+ SS)</strong></td><td class="se-col-testate se-tbl-mask">LCs = 1/2; <mark class="hl hl-min hl-prof">SS = 1 LC</mark>; <mark class="hl hl-min hl-prof">IC = 1/2 of 1 LC each</mark> (SS preferred)</td><td class="se-col-testate se-tbl-mask">Remainder (if any)</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">Satisfy legitimes first (never impair LCs&rsquo; 1/2); surplus via <strong>Concurrence (2:2:1)</strong> or <strong>Exclusion</strong> (sample bar: 2 LCs + 1 IC + SS)</td><td><span class="art-ref" data-art="888,895,897,898,983,999,FC-176" tabindex="0">Arts. 888, 895, 897&ndash;898, 983, 999; FC 176</span></td></tr><tr class="se-grp-row" data-grp="lp"><th colspan="5">Group 2: Legitimate Parents &amp; Ascendants</th></tr><tr data-cat="lp" data-shift="1"><td><strong>Legitimate Parents (LP) Alone</strong></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong></td><td><span class="art-ref" data-art="889,890,985" tabindex="0">Arts. 889&ndash;890, 985</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + SS</strong></td><td class="se-col-testate se-tbl-mask">LP = 1/2; SS = <strong>1/4</strong></td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; <mark class="hl hl-min hl-prof">SS = <strong>1/2</strong></mark> (<em>Spouses Cruz</em>)</td><td><span class="art-ref" data-art="889,893,997" tabindex="0">Arts. 889, 893, 997</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + IC</strong></td><td class="se-col-testate se-tbl-mask">LP = 1/2; IC = <strong>1/4</strong></td><td class="se-col-testate se-tbl-mask">1/4</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; <mark class="hl hl-min">IC = <strong>1/2</strong></mark></td><td><span class="art-ref" data-art="889,896,991" tabindex="0">Arts. 889, 896, 991</span></td></tr><tr data-cat="lp" data-shift="1"><td><strong>LP + IC + SS</strong></td><td class="se-col-testate se-tbl-mask">LP = 1/2; IC = 1/4; SS = <strong>1/8</strong></td><td class="se-col-testate se-tbl-mask">1/8</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">LP = 1/2; IC = 1/4; <mark class="hl hl-min hl-prof">SS = <strong>1/4</strong></mark> (<em>Sarah</em> hypo)</td><td><span class="art-ref" data-art="889,896,899,1000" tabindex="0">Arts. 889, 896, 899, 1000</span></td></tr><tr class="se-grp-row" data-grp="ic"><th colspan="5">Group 3: Illegitimate Children</th></tr><tr data-cat="ic" data-shift="1"><td><strong>Illegitimate Children (IC) Alone</strong></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong></td><td><span class="art-ref" data-art="901,988" tabindex="0">Arts. 901, 988</span></td></tr><tr data-cat="ic" data-shift="1"><td><strong>IC + SS</strong></td><td class="se-col-testate se-tbl-mask">IC = <strong>1/3</strong>; SS = <strong>1/3</strong></td><td class="se-col-testate se-tbl-mask">1/3</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><mark class="hl hl-min">IC = <strong>1/2</strong>; SS = <strong>1/2</strong></mark></td><td><span class="art-ref" data-art="894,998" tabindex="0">Arts. 894, 998</span></td></tr><tr class="se-grp-row" data-grp="ip"><th colspan="5">Group 4: Illegitimate Parents</th></tr><tr data-cat="ip" data-shift="1"><td><strong>Illegitimate Parents (IP) Alone</strong></td><td class="se-col-testate se-tbl-mask">1/2 of estate</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (<em>no grandparents!</em>)</td><td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td></tr><tr data-cat="ip" data-shift="1"><td><strong>IP + SS</strong></td><td class="se-col-testate se-tbl-mask">IP = 1/4; SS = 1/4</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">IP = <strong>1/2</strong>; SS = <strong>1/2</strong></td><td><span class="art-ref" data-art="903,997" tabindex="0">Arts. 903, 997</span> (analogy)</td></tr><tr data-cat="ip" data-shift="0"><td><strong>IP + Any Children (LC or IC)</strong></td><td class="se-col-testate se-tbl-mask">IP = <strong>&#8369;0</strong> (excluded)</td><td class="se-col-testate se-tbl-mask">Depends on LC/IC</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">IP = <strong>&#8369;0</strong> (excluded)</td><td><span class="art-ref" data-art="903,993" tabindex="0">Arts. 903, 993</span></td></tr><tr class="se-grp-row" data-grp="ss"><th colspan="5">Group 5: Surviving Spouse &amp; Collateral Relatives</th></tr><tr data-cat="ss" data-shift="1"><td><strong>SS Alone</strong></td><td class="se-col-testate se-tbl-mask"><mark class="hl hl-min">1/2</mark> (or <span class="c-rust"><strong><u>1/3</u></strong></span> if marriage in <em>articulo mortis</em> &amp; dies &le; 3 mos, unless cohabiting &gt; 5 yrs)</td><td class="se-col-testate se-tbl-mask">1/2 (or 2/3)</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;"><strong>100%</strong> (no 1/3 <em>articulo mortis</em> cut!)</td><td><span class="art-ref" data-art="900,995" tabindex="0">Arts. 900, 995</span></td></tr><tr data-cat="ss" data-shift="0"><td><strong>SS + Siblings / Nephews / Nieces</strong></td><td class="se-col-testate se-tbl-mask">SS = 1/2 (siblings are <em>not</em> compulsory heirs)</td><td class="se-col-testate se-tbl-mask">1/2</td><td class="se-col-intestate se-tbl-mask" style="background:#F0FDFA;">SS = <strong>1/2</strong>; Siblings / Nephews = <strong>1/2</strong></td><td><span class="art-ref" data-art="900,994,1001" tabindex="0">Arts. 900, 994, 1001</span></td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </div>
+
+
     <figure class="img-figure">
       <img src="images/succession-law-finals-master-notes/09-testate-vs-intestate-fraction-bars.jpg" alt="Six paired bars compare testate and intestate shares on a 100% scale. The spouse moves from one-fourth to one-half with one legitimate child or with legitimate parents, and from one-eighth to one-fourth with legitimate parents and illegitimate children." />
       <figcaption><strong>Figure 2 &mdash; Testate Legitimes and Intestate Shares:</strong> Testacy reserves legitimes and leaves a free portion, while intestacy allocates the entire estate.</figcaption>
@@ -2064,6 +2598,7 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-1-disinheritance">I. Disinheritance &amp; Ineffectual Disinheritance (<span class="art-ref" data-art="915-923" tabindex="0">Arts. 915&ndash;923</span>)</h3>
+<div class="mod-bar-row"><a class="mod-bar-pill" href="succession-law-finals-bar-qa-bank.html#mod-1-disinheritance">Practice 7 Bar Qs on Disinheritance &rarr;</a></div>
 
 <h4 class="c-navy" id="mod-1-requisites">A. Concept, Essential Requisites (<span class="art-ref" data-art="915-917" tabindex="0">Arts. 915&ndash;917</span>) &amp; Burden of Proof</h4>
 
@@ -2317,6 +2852,7 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-2-intestacy">II. Intestate Succession, Representation &amp; Iron Curtain Rule (<span class="art-ref" data-art="960-1014" tabindex="0">Arts. 960&ndash;1014</span>)</h3>
+<div class="mod-bar-row"><a class="mod-bar-pill" href="succession-law-finals-bar-qa-bank.html#mod-2-intestacy">Practice 23 Bar Qs on Intestacy &amp; Art. 992 &rarr;</a></div>
 
 <h4 class="c-navy" id="mod-2-orders">A. Causes (<span class="art-ref" data-art="960" tabindex="0">Art. 960</span>), Fundamental Principles (<span class="art-ref" data-art="961-968" tabindex="0">Arts. 961&ndash;968</span>) &amp; Orders of Intestate Succession</h4>
 
@@ -2556,6 +3092,7 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-3-accretion">III. Right of Accretion &amp; Master Vacancy Matrix (<span class="art-ref" data-art="1015-1023" tabindex="0">Arts. 1015&ndash;1023</span>)</h3>
+<div class="mod-bar-row"><a class="mod-bar-pill" href="succession-law-finals-bar-qa-bank.html#mod-3-accretion">Practice 2026 Bar Q20 on Accretion &rarr;</a></div>
 
 <h4 class="c-navy" id="mod-3-requisites">A. Accretion Requisites (&ldquo;U-P-R-I-P-N-A&rdquo;), Earmarking (<span class="art-ref" data-art="1017" tabindex="0">Art. 1017</span>) &amp; Intestacy (<span class="art-ref" data-art="1018" tabindex="0">Art. 1018</span>)</h4>
 
@@ -2626,6 +3163,36 @@ li { margin-bottom: 0.38rem; }
 
 <div class="ui-box" style="border-left:4px solid #2563EB;">
   <h4 class="c-navy" style="margin-top:0;">Visual Matrix: Professor&rsquo;s Master Vacancy Waterfall (Testate Legitime vs. Free Portion vs. Intestate)</h4>
+    <div class="vr-box" id="vacancy-router">
+    <div class="vr-hdr">Interactive Vacancy Router (2-Click Simulator)</div>
+    <div class="vr-steps">
+      <div class="vr-step" role="group" aria-label="Step 1: Choose Share Bucket">
+        <span class="vr-step-lbl">1. Share Bucket:</span>
+        <button type="button" class="vr-pill active" data-vr-bucket="leg">Testate: Legitime</button>
+        <button type="button" class="vr-pill" data-vr-bucket="fp">Testate: Free Portion</button>
+        <button type="button" class="vr-pill" data-vr-bucket="int">Intestate Share</button>
+      </div>
+      <div class="vr-step" role="group" aria-label="Step 2: Choose Cause of Vacancy">
+        <span class="vr-step-lbl">2. Vacancy Cause:</span>
+        <button type="button" class="vr-pill vr-cause" data-vr-cause="pre">Predecease</button>
+        <button type="button" class="vr-pill vr-cause" data-vr-cause="inc">Incapacity / Unworthiness</button>
+        <button type="button" class="vr-pill vr-cause active" data-vr-cause="rep">Repudiation</button>
+        <button type="button" class="vr-pill vr-cause" data-vr-cause="dis">Disinheritance</button>
+      </div>
+    </div>
+    <div class="vr-result" id="vrResult">
+      <div class="vr-route-chips">
+        <span class="vr-chip vr-chip-no">NO SUB</span>
+        <span class="vr-arrow">&rarr;</span>
+        <span class="vr-chip vr-chip-no">NO REP (Art. 977)</span>
+        <span class="vr-arrow">&rarr;</span>
+        <span class="vr-chip vr-chip-end">IS / Own Right (Art. 1021 par. 2)</span>
+      </div>
+      <div class="vr-rule"><strong>Controlling Rule (<span class="art-ref" data-art="977,1021" tabindex="0">Arts. 977, 1021 par. 2</span>):</strong> A repudiating heir can NEVER be represented (<span class="art-ref" data-art="977" tabindex="0">Art. 977</span>), and there is NO accretion in the legitime. Surviving compulsory co-heirs take the vacant legitime <em>in their own right</em> (strangers instituted in the will get &#8369;0 of it).</div>
+      <div class="vr-ex"><strong>Classroom Example:</strong> In Testator X&rsquo;s &#8369;120M problem, D&rsquo;s repudiated &#8369;15M legitime skips D&rsquo;s child G (&#8369;0) and goes by intestacy/own right across the 3 surviving lines (A: +&#8369;5M, B: +&#8369;5M, C&rsquo;s line via E &amp; F: +&#8369;2.5M each). In 2026 Bar Q20 (George &#8369;360M), Juliene&rsquo;s &#8369;90M legitime goes solely to Ann, NOT friend Gary.</div>
+    </div>
+  </div>
+
   <p style="font-size:0.88rem; color:#475569; margin-bottom:0.65rem;">Legend: <strong>SUB</strong> = Substitution &middot; <strong>REP</strong> = Representation &middot; <strong>ACC</strong> = Accretion &middot; <strong>IS</strong> = Intestate Succession / Own Right (<em>jure proprio</em>)</p>
   <div class="table-scroll" style="margin:0.5rem 0;">
     <table class="ui-table" style="margin:0;">
@@ -2755,6 +3322,7 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-4-capacity">IV. Capacity to Succeed, Relative Incapacities &amp; Unworthiness (<span class="art-ref" data-art="1024-1040" tabindex="0">Arts. 1024&ndash;1040</span>)</h3>
+<div class="mod-bar-row"><a class="mod-bar-pill" href="succession-law-finals-bar-qa-bank.html#mod-4-capacity">Practice 8 Bar Qs on Capacity &amp; Art. 43 &rarr;</a></div>
 
 <h4 class="c-navy" id="mod-4-general">A. Natural Persons, Conceived Unborn Children (<span class="art-ref" data-art="40-41,1025" tabindex="0">Arts. 40&ndash;41, 1025</span>), Non-Natural Entities &amp; Simultaneous vs. Successive Deaths</h4>
 
@@ -2958,6 +3526,7 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-5-acceptance">V. Acceptance &amp; Repudiation of the Inheritance (<span class="art-ref" data-art="1041-1057" tabindex="0">Arts. 1041&ndash;1057</span>)</h3>
+<div class="mod-bar-row"><a class="mod-bar-pill" href="succession-law-finals-bar-qa-bank.html#mod-5-acceptance">Practice Bar Qs on Repudiation &amp; Transmission &rarr;</a></div>
 
 <h4 class="c-navy" id="mod-5-vri">A. V-R-I Characteristics, Prerequisites (<span class="art-ref" data-art="1043" tabindex="0">Art. 1043</span>) &amp; Capacity (<span class="art-ref" data-art="1044-1048" tabindex="0">Arts. 1044&ndash;1048</span>)</h4>
 
@@ -3133,6 +3702,7 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-6-collation">VI. Collation &amp; Reduction of Inofficious Dispositions (<span class="art-ref" data-art="905,911-912,1061-1077" tabindex="0">Arts. 905, 911&ndash;912, 1061&ndash;1077</span>)</h3>
+<div class="mod-bar-row"><a class="mod-bar-pill" href="succession-law-finals-bar-qa-bank.html#mod-6-collation">Practice 2 Bar Qs on Collation &rarr;</a></div>
 
 <h4 class="c-navy" id="mod-6-concept">A. Concept, Universal Applicability, Future Legitime (<span class="art-ref" data-art="905" tabindex="0">Art. 905</span>) &amp; Three Meanings</h4>
 
@@ -3363,6 +3933,7 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-7-partition">VII. Partition &amp; Distribution of the Estate (<span class="art-ref" data-art="1078-1105" tabindex="0">Arts. 1078&ndash;1105</span>)</h3>
+<div class="mod-bar-row"><a class="mod-bar-pill" href="succession-law-finals-bar-qa-bank.html#mod-7-partition">Practice 4 Bar Qs on Partition &rarr;</a></div>
 
 <h4 class="c-navy" id="mod-7-modes">A. Nature, Modes of Partition &amp; Void Will as Valid Partition (<span class="art-ref" data-art="1078-1080" tabindex="0">Arts. 1078&ndash;1080</span>)</h4>
 
@@ -3523,23 +4094,29 @@ li { margin-bottom: 0.38rem; }
 </div>
 
 <h3 class="c-navy" id="mod-8-recitation-lab">VIII. Comprehensive Estate Distribution &amp; Graded Recitation Lab (Nov 23 Exercises 1&ndash;9)</h3>
+<div class="rec-toolbar"><span><strong>Active-Recall Drill:</strong> Hide all 9 classroom resolutions, read each fact pattern, and click to reveal your answer.</span><button type="button" class="rec-toggle-btn" id="recToggleBtn" aria-pressed="false">Practice Mode: Hide All 9 Answers</button></div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 1 &mdash; Iron Curtain Rule (<span class="art-ref" data-art="992" tabindex="0">Art. 992</span>): <em>Cristina&rsquo;s Estate</em> (Ms. Magno &amp; Ms. Kilatis)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">Cristina, the illegitimate daughter of Jose and Maria, died intestate without any descendant or ascendant. Claimed by Anna (legitimate daughter of Jose) and Eduardo (legitimate son of Maria).</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Settled Classroom Resolution:</strong> <mark class="hl hl-min hl-prof">Neither Anna nor Eduardo inherits.</mark> Under <span class="art-ref" data-art="992" tabindex="0">Art. 992</span> (Iron Curtain Rule), legitimate children/relatives of the parents cannot inherit <em>ab intestato</em> from an illegitimate child. Because Cristina left no descendants, ascendants, spouse, or qualified collaterals, <mark class="hl hl-min hl-prof"><strong>the State</strong> inherits 100% of her estate</mark>.</p>
+  </div></details>
 </div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 2 &mdash; Invalid Disinheritance (<span class="art-ref" data-art="918" tabindex="0">Art. 918</span>): <em>Mr. Palma&rsquo;s &#8369;900,000 Estate</em> (Ms. Baradas/Paragas &amp; Mr. Dimanto)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">Widower Mr. Palma has 3 daughters (<strong>D, D1, D2</strong>). He disinherited <strong>D</strong> for marrying a man he disliked and instituted <strong>D1 and D2</strong> to his entire <strong>&#8369;900,000</strong> estate.</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Student Pitfalls Flagged:</strong> (1) Treating invalid disinheritance like preterition (giving &#8369;300k each); (2) Dividing &#8369;450k by 3 as &#8369;166k instead of &#8369;150k.</p>
   <p><strong>Settled Classroom Resolution:</strong> Marrying a disliked spouse is not a statutory cause. Under <span class="art-ref" data-art="918" tabindex="0">Art. 918</span>, D receives <strong>only her legitime</strong> (1/3 of &#8369;450k = <strong>&#8369;150,000</strong>), while D1 and D2 split the remaining legitimes plus the entire &#8369;450,000 Free Portion: <mark class="hl hl-min hl-prof"><strong>D = &#8369;150,000 &middot; D1 = &#8369;375,000 &middot; D2 = &#8369;375,000</strong></mark>.</p>
+  </div></details>
 </div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 3 &mdash; Predecease, Adoption, Representation &amp; Illegitimacy: <em>Ramon&rsquo;s Estate</em> (Mr. Tumbaga)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">1970: Ramon &amp; Dessa marry (Ramon had prior child Anna, who had child Leah). 1971&ndash;1972: Ramon &amp; Dessa adopt Cherry and Michelle; Cherry later adopts Shell. 1973: Dessa dies giving birth to Larry, who has twins (Hans &amp; Gretel) with girlfriend Fiona. 2005: Anna, Larry &amp; Cherry die in a car accident. 2007: Ramon dies.</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Settled Classroom Resolution (Per Professor&rsquo;s Class Discussion):</strong></p>
   <ul>
     <li><strong>Dessa, Anna, Larry, Cherry:</strong> <span class="c-rust">Cannot inherit</span> (all predeceased Ramon).</li>
@@ -3549,22 +4126,27 @@ li { margin-bottom: 0.38rem; }
     <li><strong>Leah (Illegitimate Child of Anna):</strong> <mark class="hl-prof">Excluded in class discussion under the Iron Curtain Rule (<span class="art-ref" data-art="992" tabindex="0">Art. 992</span>)</mark> on the ground that both Anna and Leah are illegitimate.</li>
     <li><strong>Hans &amp; Gretel (Twins of Larry):</strong> <mark class="hl-prof">Confirmed in class discussion as representing Larry</mark> in Ramon&rsquo;s estate.</li>
   </ul>
+  </div></details>
 </div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 4 &mdash; Free Portion in Intestacy: Exclusion vs. Concurrence (<em>Enrique&rsquo;s &#8369;1,200,000 Estate</em>)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">Enrique died intestate leaving &#8369;1,200,000, survived by Widow <strong>W</strong>, 3 living LCs (<strong>A, B, C</strong>), 2 legitimate grandchildren (<strong>E, F</strong>) of predeceased LC <strong>D</strong> (= 4 LC lines), and 2 recognized ICs (<strong>IC1, IC2</strong>).</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Step 1 &mdash; Strict Legitimes (&#8369;900,000):</strong> 4 LC lines = &#8369;600k (&#8369;150k each for A, B, C; &#8369;75k each for E &amp; F); W = &#8369;150k; IC1 &amp; IC2 = &#8369;75k each. <strong>Remaining FP = &#8369;300,000.</strong></p>
   <ul>
     <li><strong>Theory of Exclusion:</strong> Remaining &#8369;300k goes exclusively to legitimate children/lines (W stays &#8369;150k; IC1 &amp; IC2 stay &#8369;75k each). <em>[Open / Unresolved Discussion (Mr. Rizaliti &amp; class): Whether representatives E &amp; F share in the &#8369;300k surplus under Exclusion or are limited to D&rsquo;s legitime &mdash; professor stated she would research and verify.]</em></li>
     <li><strong>Theory of Concurrence (2 : 2 : 1 Ratio):</strong> <mark class="hl hl-min hl-prof">A, B, C &amp; W = &#8369;200,000 each &middot; E &amp; F = &#8369;100,000 each &middot; IC1 &amp; IC2 = &#8369;100,000 each</mark> (Total = &#8369;1,200,000).</li>
   </ul>
+  </div></details>
 </div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 5 &mdash; Invalid Foreign Divorce (<span class="art-ref" data-art="15" tabindex="0">Art. 15</span>): <em>Guillermo&rsquo;s Estate</em> (Ms. Paragas)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">Filipinos Guillermo &amp; Pacita had 3 sons (A, B, C). Guillermo went to the U.S., obtained a divorce, married Juana, and had son D. C predeceased leaving wife E and legitimate son F.</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Settled Classroom Resolution:</strong> Because Guillermo remained a Filipino citizen (<span class="art-ref" data-art="15" tabindex="0">Art. 15</span>), the U.S. divorce is <strong>void</strong> and the marriage to Juana is bigamous. Thus: <strong>A &amp; B</strong> inherit in their own right; <strong>F</strong> represents predeceased C (sharing equally with A &amp; B in the 1/2 LC portion); <mark class="hl hl-min hl-prof"><strong>Pacita</strong> inherits as legal spouse</mark> (equal to 1 LC); <strong>D</strong> inherits as an <strong>illegitimate child</strong> (1/2 of 1 LC); <strong>Juana &amp; E</strong> receive <strong>&#8369;0</strong>.</p>
+  </div></details>
 </div>
 <figure class="img-figure">
   <img src="images/succession-law-finals-master-notes/31-guillermo-invalid-foreign-divorce-art15.jpg" alt="Both first spouses are Filipino and Guillermo remains Filipino when he obtains a U.S. divorce and marries Juana. Pacita is the surviving spouse, A and B inherit, F represents C, D is measured at half of one legitimate child’s share, and Juana and E receive zero." />
@@ -3574,19 +4156,26 @@ li { margin-bottom: 0.38rem; }
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 6 &mdash; Orders of Intestate Succession (Legitimate, Adopted &amp; Illegitimate Decedents)</div>
+  <p><strong>Prompt:</strong> <mark class="hl-prof">Enumerate the order of intestate succession for an adopted decedent vs. an illegitimate decedent.</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Settled Classroom Resolution:</strong> <mark class="hl hl-min hl-prof">An adopted decedent follows the exact same 7-class order as a legitimate decedent&mdash;for full exam credit, expressly enumerate all seven classes</mark> (1. Legitimate children/descendants; 2. Legitimate parents/ascendants; 3. Illegitimate children/descendants; 4. Surviving spouse; 5. Siblings, nephews &amp; nieces; 6. Other collaterals within 5th degree; 7. The State) vs. the 6 classes for an illegitimate decedent (1. LCs; 2. ICs; 3. Illegitimate parents; 4. Spouse; 5. Siblings/nephews/nieces subject to Art. 992; 6. State).</p>
+  </div></details>
 </div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 7 &mdash; Successive Deaths &amp; ACP Liquidation: <em>Spouses Cruz &#8369;1,000,000 Accident</em> (Mr. Orsino)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">Childless Spouses Cruz (&#8369;1,000,000 property acquired during marriage, no prenup) met a fatal crash: Mr. Cruz died instantly; Mrs. Cruz died on the way to the hospital. Both sets of parents claim.</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Settled Classroom Resolution:</strong> Order of death is proved (no <span class="art-ref" data-art="43" tabindex="0">Art. 43</span>). (1) Liquidate ACP (<span class="art-ref" data-art="FC-75,FC-91,FC-99" tabindex="0">FC Arts. 75, 91, 99</span>): &#8369;500k Mrs. Cruz&rsquo;s own half; &#8369;500k Mr. Cruz&rsquo;s estate. (2) Mr. Cruz&rsquo;s Death (<span class="art-ref" data-art="997" tabindex="0">Art. 997</span> intestacy&mdash;<strong>1/2, NOT 1/4!</strong>): &#8369;250k to Mr. Cruz&rsquo;s parents; &#8369;250k to Mrs. Cruz. (3) Mrs. Cruz&rsquo;s Subsequent Death: Her &#8369;750k estate passes 100% to Mrs. Cruz&rsquo;s parents. <mark class="hl hl-min hl-prof">Final: <strong>&#8369;250,000 to Mr. Cruz&rsquo;s parents; &#8369;750,000 to Mrs. Cruz&rsquo;s parents</strong>.</mark></p>
+  </div></details>
 </div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 8 &mdash; Nearer Excludes Farther (<span class="art-ref" data-art="962" tabindex="0">Art. 962</span>) &amp; Representation: <em>X&rsquo;s Estate</em> (Mr. Macalino)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">X died intestate leaving living sons A &amp; B, grandchildren C &amp; D (children of B&rsquo;s predeceased daughter S), and grandchild F (daughter of A).</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Settled Classroom Resolution:</strong> (1) <strong>X&rsquo;s Estate:</strong> Only <strong>A &amp; B</strong> inherit (1/2 each); F, C &amp; D are excluded (nearer excludes farther). (2) <strong>B&rsquo;s Estate (Later):</strong> C &amp; D inherit from B by representing predeceased S. (3) <strong>If B Also Predeceased X:</strong> C &amp; D represent B&rsquo;s line directly in X&rsquo;s estate.</p>
+  </div></details>
 </div>
 <figure class="img-figure">
   <img src="images/succession-law-finals-master-notes/32-xs-estate-proximity-art962-and-representation.jpg" alt="At X’s death, living sons A and B take half each and F, C, and D are excluded. If B dies later, C and D represent their mother S in B’s estate. If B dies before X, they represent B’s line in X’s estate." />
@@ -3597,7 +4186,9 @@ li { margin-bottom: 0.38rem; }
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 9 &mdash; Scope of <span class="art-ref" data-art="992" tabindex="0">Art. 992</span> (Direct vs. Derivative Claim): <em>Eugenio&rsquo;s Estate</em> (Mr. Galamiton)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">Eugenio died childless, survived by legitimate brother Antonio, niece Martina, and 5 children of predeceased brother Joaquin. Shortly after, Antonio died leaving 3 legitimate children and illegitimate son Antero. When excluded from the extrajudicial settlement of Eugenio&rsquo;s estate, Antero sued to annul; defendants moved to dismiss citing <span class="art-ref" data-art="992" tabindex="0">Art. 992</span>.</mark></p>
+  <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>Settled Classroom Resolution:</strong> <mark class="hl hl-min hl-prof"><strong>Deny the motion to dismiss.</strong></mark> Because Antonio <em>survived</em> Eugenio, Antonio&rsquo;s hereditary share in Eugenio&rsquo;s estate vested in Antonio at Eugenio&rsquo;s death (<span class="art-ref" data-art="777" tabindex="0">Art. 777</span>). Antero is NOT claiming directly from his legitimate uncle Eugenio; he is claiming his rightful share <strong>from his own father Antonio&rsquo;s estate</strong>. Thus, <span class="art-ref" data-art="992" tabindex="0">Art. 992</span> does NOT apply.</p>
+  </div></details>
 </div>
 
 <div class="summary-capstone" id="summary-mod-8-recitation-lab">
@@ -3655,20 +4246,50 @@ li { margin-bottom: 0.38rem; }
 
 <div class="ui-box">
   <h4 class="c-navy" style="margin-top:0;">Golden Numbers &amp; Master Mnemonics Bank (Night-Before Review)</h4>
-  <div class="table-scroll" style="margin:0.5rem 0 0 0;">
-    <table class="ui-table" style="margin:0; font-size:0.9rem;">
-      <thead><tr><th>Number / Code</th><th>Article</th><th>Exact Legal Meaning</th></tr></thead>
-      <tbody>
-        <tr><td><strong>&ge; 7 mos vs. 24 hrs</strong></td><td><span class="art-ref" data-art="41" tabindex="0">Art. 41</span></td><td>Intrauterine life &lt; 7 mos requires 24-hr survival after umbilical cord is cut.</td></tr>
-        <tr><td><strong>6+ Years</strong></td><td><span class="art-ref" data-art="919,920,921,1032" tabindex="0">Arts. 919&ndash;921, 1032</span></td><td>Groundless accusation threshold for disinheritance and unworthiness.</td></tr>
-        <tr><td><strong>3rd / 5th Degree</strong></td><td><span class="art-ref" data-art="891,1010" tabindex="0">Arts. 891, 1010</span></td><td><em>Reserva troncal</em> limit = 3rd degree; Intestate collateral limit = 5th degree.</td></tr>
-        <tr><td><strong>10% (1/10) of FP</strong></td><td><span class="art-ref" data-art="1070" tabindex="0">Art. 1070</span></td><td>Wedding jewelry/outfit exemption ceiling (excess charged to child&rsquo;s legitime).</td></tr>
-        <tr><td><strong>Exact 1/2 Reduction</strong></td><td><span class="art-ref" data-art="912" tabindex="0">Art. 912</span></td><td>Indivisible devise/legacy stays with devisee/legatee if reduction does NOT exceed 1/2.</td></tr>
-        <tr><td><strong>30 Days (Art. 1057 vs. 1088)</strong></td><td><span class="art-ref" data-art="1057,1088" tabindex="0">Arts. 1057, 1088</span></td><td>Art. 1057: 30 days from <em>order of distribution</em>. Art. 1088: 1 mo from <em>vendor&rsquo;s written notice</em>.</td></tr>
-        <tr><td><strong>20 / 10 / 5 / 4 Years</strong></td><td><span class="art-ref" data-art="1083,1094,1040,1095,1100" tabindex="0">Arts. 1083, 1094, 1040, 1095, 1100</span></td><td>20 yrs indivision (testator) &middot; 10 yrs eviction warranty &middot; 5 yrs unworthiness action &amp; debtor solvency &middot; 4 yrs lesion (&ge; 1/4).</td></tr>
-      </tbody>
-    </table>
+    <div id="golden-flashcards">
+    <div class="gn-toolbar">
+      <span style="font-size:0.84rem; color:#475569;">7 high-yield statutory deadlines, thresholds &amp; degree limits &mdash; flip individually in Quiz Mode.</span>
+      <button type="button" class="gn-quiz-btn" id="gnQuizBtn" aria-pressed="false">Quiz Mode: Hide Meanings (7)</button>
+    </div>
+    <div class="gn-grid">
+      <div class="gn-card">
+        <div class="gn-front"><span class="gn-num">&ge; 7 mos vs. 24 hrs</span><span class="gn-art"><span class="art-ref" data-art="41" tabindex="0">Art. 41</span></span></div>
+        <div class="gn-back">Intrauterine life &lt; 7 mos requires 24-hr survival after umbilical cord is cut.</div>
+        <div class="gn-prompt">Click card to reveal meaning &rarr;</div>
+      </div>
+      <div class="gn-card">
+        <div class="gn-front"><span class="gn-num">6+ Years</span><span class="gn-art"><span class="art-ref" data-art="919,920,921,1032" tabindex="0">Arts. 919&ndash;921, 1032</span></span></div>
+        <div class="gn-back">Groundless accusation threshold for disinheritance and unworthiness.</div>
+        <div class="gn-prompt">Click card to reveal meaning &rarr;</div>
+      </div>
+      <div class="gn-card">
+        <div class="gn-front"><span class="gn-num">3rd / 5th Degree</span><span class="gn-art"><span class="art-ref" data-art="891,1010" tabindex="0">Arts. 891, 1010</span></span></div>
+        <div class="gn-back"><em>Reserva troncal</em> limit = 3rd degree; Intestate collateral limit = 5th degree.</div>
+        <div class="gn-prompt">Click card to reveal meaning &rarr;</div>
+      </div>
+      <div class="gn-card">
+        <div class="gn-front"><span class="gn-num">10% (1/10) of FP</span><span class="gn-art"><span class="art-ref" data-art="1070" tabindex="0">Art. 1070</span></span></div>
+        <div class="gn-back">Wedding jewelry/outfit exemption ceiling (excess charged to child&rsquo;s legitime).</div>
+        <div class="gn-prompt">Click card to reveal meaning &rarr;</div>
+      </div>
+      <div class="gn-card">
+        <div class="gn-front"><span class="gn-num">Exact 1/2 Reduction</span><span class="gn-art"><span class="art-ref" data-art="912" tabindex="0">Art. 912</span></span></div>
+        <div class="gn-back">Indivisible devise/legacy stays with devisee/legatee if reduction does NOT exceed 1/2.</div>
+        <div class="gn-prompt">Click card to reveal meaning &rarr;</div>
+      </div>
+      <div class="gn-card">
+        <div class="gn-front"><span class="gn-num">30 Days (Art. 1057 vs. 1088)</span><span class="gn-art"><span class="art-ref" data-art="1057,1088" tabindex="0">Arts. 1057, 1088</span></span></div>
+        <div class="gn-back">Art. 1057: 30 days from <em>order of distribution</em>. Art. 1088: 1 mo from <em>vendor&rsquo;s written notice</em>.</div>
+        <div class="gn-prompt">Click card to reveal meaning &rarr;</div>
+      </div>
+      <div class="gn-card">
+        <div class="gn-front"><span class="gn-num">20 / 10 / 5 / 4 Years</span><span class="gn-art"><span class="art-ref" data-art="1083,1094,1040,1095,1100" tabindex="0">Arts. 1083, 1094, 1040, 1095, 1100</span></span></div>
+        <div class="gn-back">20 yrs indivision (testator) &middot; 10 yrs eviction warranty &middot; 5 yrs unworthiness action &amp; debtor solvency &middot; 4 yrs lesion (&ge; 1/4).</div>
+        <div class="gn-prompt">Click card to reveal meaning &rarr;</div>
+      </div>
+    </div>
   </div>
+
 </div>
 
 <div class="prof-alert">
@@ -4221,12 +4842,200 @@ li { margin-bottom: 0.38rem; }
 
     function handleQuizReveal(el, e) {
       if (!root.classList.contains('se-quiz-on')) return;
-      if (e.target.closest('.art-ref, .case-ref')) return;
+      if (e.target.closest('.art-ref, .case-ref, details.se-example-box, summary, a, button')) return;
       el.classList.toggle('se-revealed');
     }
 
     cards.forEach(c => c.addEventListener('click', (e) => handleQuizReveal(c, e)));
     tblRows.forEach(r => r.addEventListener('click', (e) => handleQuizReveal(r, e)));
+  })();
+
+</script>
+<script>
+
+  (function initMasterNotesEnhancements() {
+    // 1. Live Peso Formatter & Example Toggles inside #share-explorer
+    const seRoot = document.getElementById('share-explorer');
+    if (seRoot) {
+      const pesoSpans = Array.from(seRoot.querySelectorAll('.se-peso[data-num][data-den]'));
+      const estBtns = Array.from(seRoot.querySelectorAll('.se-estate-pill[data-estate]'));
+      const estInput = document.getElementById('seEstateInput');
+      const exAllBtn = document.getElementById('seExAllBtn');
+      const exDetails = Array.from(seRoot.querySelectorAll('details.se-example-box'));
+
+      function formatPeso(amount) {
+        if (!isFinite(amount) || amount < 0) return '\u20B10';
+        const isWhole = Math.abs(amount - Math.round(amount)) < 0.005;
+        return '\u20B1' + amount.toLocaleString('en-PH', {
+          minimumFractionDigits: isWhole ? 0 : 2,
+          maximumFractionDigits: isWhole ? 0 : 2
+        });
+      }
+
+      function updateEstatePesos(estateVal) {
+        const val = Number(estateVal);
+        if (!isFinite(val) || val <= 0) return;
+        pesoSpans.forEach(sp => {
+          const num = Number(sp.dataset.num);
+          const den = Number(sp.dataset.den) || 1;
+          sp.textContent = formatPeso((val * num) / den);
+        });
+      }
+
+      estBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          estBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const v = Number(btn.dataset.estate);
+          if (estInput) estInput.value = String(v);
+          updateEstatePesos(v);
+        });
+      });
+
+      if (estInput) {
+        estInput.addEventListener('input', () => {
+          estBtns.forEach(b => b.classList.toggle('active', b.dataset.estate === estInput.value.trim()));
+          updateEstatePesos(estInput.value);
+        });
+      }
+
+      if (exAllBtn) {
+        exAllBtn.addEventListener('click', () => {
+          const opening = exAllBtn.getAttribute('aria-pressed') !== 'true';
+          exDetails.forEach(d => { d.open = opening; });
+          exAllBtn.setAttribute('aria-pressed', String(opening));
+          exAllBtn.textContent = opening ? 'Collapse All Examples' : 'Expand All Examples';
+        });
+      }
+    }
+
+    // 2. Module III Interactive Vacancy Router
+    const vrBox = document.getElementById('vacancy-router');
+    if (vrBox) {
+      const ROUTES = {
+        "leg|pre": {
+          chips: [["NO SUB", "no"], ["REP (if qualified descendant)", "yes"], ["IS (if none)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 872, 904, 970, 1021 par. 2):</strong> No substitution may burden a legitime. On predecease, qualified descendants of the deceased compulsory heir take the legitime by <strong>representation</strong> (in Testator X, C&rsquo;s &#8369;15M legitime goes to E &amp; F at &#8369;7.5M each). If no qualified representative exists, it passes by intestacy/own right to co-heirs.",
+          ex: "Example: In Testator X&rsquo;s &#8369;120M estate, C predeceased X leaving children E &amp; F &rarr; C&rsquo;s &#8369;15M legitime routes by REP to E (&#8369;7.5M) and F (&#8369;7.5M)."
+        },
+        "leg|inc": {
+          chips: [["NO SUB", "no"], ["REP (if qualified descendant)", "yes"], ["IS (if none)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 1035, 970, 1021 par. 2):</strong> If a compulsory heir becomes incapacitated/unworthy, his/her descendants take the <strong>legitime</strong> by representation (Art. 1035), excluding the unworthy parent from usufruct/administration. If none, it passes by intestacy.",
+          ex: "Example: Unworthy child C loses his &#8369;15M legitime, but his children E &amp; F step in via REP under Art. 1035 to take &#8369;7.5M each."
+        },
+        "leg|rep": {
+          chips: [["NO SUB", "no"], ["NO REP (Art. 977)", "no"], ["IS / Own Right (Art. 1021 par. 2)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 977, 1021 par. 2):</strong> A repudiating heir can NEVER be represented (Art. 977), and there is NO accretion in the legitime. Surviving compulsory co-heirs take the vacant legitime <em>in their own right</em> (strangers instituted in the will get &#8369;0 of it).",
+          ex: "Example: In Testator X&rsquo;s &#8369;120M problem, D&rsquo;s repudiated &#8369;15M legitime skips G (&#8369;0) and goes across the 3 surviving lines (A +&#8369;5M, B +&#8369;5M, C&rsquo;s line via E/F +&#8369;2.5M each). In 2026 Bar Q20 (George &#8369;360M), Juliene&rsquo;s &#8369;90M legitime goes solely to Ann."
+        },
+        "leg|dis": {
+          chips: [["NO SUB", "no"], ["REP (if valid &amp; has children, Art. 923)", "yes"], ["IS (if none)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 923, 918):</strong> If disinheritance is VALID and the disinherited child has descendants, they represent the disinherited parent in the <strong>legitime</strong> (Art. 923). If disinheritance is INVALID (Art. 918), there is no vacancy &mdash; the heir simply recovers his legitime.",
+          ex: "Example: Validly disinherited child loses his legitime, but his children represent him under Art. 923; invalidly disinherited child D in Mr. Palma (Art. 918) recovers her own &#8369;166,666.67 legitime."
+        },
+        "fp|pre": {
+          chips: [["SUB (if designated)", "yes"], ["ACC (Art. 1016, if no SUB)", "yes"], ["IS (if neither)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 857, 1016, 1021 par. 1 &mdash; NO REP in FP!):</strong> Representation NEVER applies to the Free Portion (only legitimes in testacy). Absent a substitute, the vacant FP goes by <strong>accretion</strong> to co-heirs instituted <em>pro indiviso</em>.",
+          ex: "Example: In Testator X&rsquo;s &#8369;120M estate, C&rsquo;s &#8369;15M FP does NOT go to C&rsquo;s children E &amp; F &mdash; it accretes to surviving co-heirs A &amp; B (+&#8369;7.5M each)!"
+        },
+        "fp|inc": {
+          chips: [["SUB (if designated)", "yes"], ["ACC (Art. 1016, if no SUB)", "yes"], ["IS (if neither)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 857, 1016, 1022):</strong> Incapacity/unworthiness vacates the Free Portion; first look for a testamentary substitute, else <strong>accretion</strong> among co-heirs called without specific earmarking (Art. 1017), else intestacy.",
+          ex: "Example: If co-heir C is unworthy and has no substitute, C&rsquo;s &#8369;15M FP accretes equally to co-heirs A &amp; B (+&#8369;7.5M each)."
+        },
+        "fp|rep": {
+          chips: [["SUB (if designated)", "yes"], ["ACC (Arts. 1016, 1019, 1021 par. 1)", "yes"], ["IS (if neither)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 1016, 1019, 1021 par. 1):</strong> Repudiation of the Free Portion triggers substitution first, then proportional <strong>accretion</strong> among ALL co-heirs in the FP (including voluntary friends!), else intestacy.",
+          ex: "Example: In 2026 Bar Q20 (George &#8369;360M), Juliene&rsquo;s &#8369;60M FP accretes 1:1 to Ann (+&#8369;30M) and friend Gary (+&#8369;30M)."
+        },
+        "fp|dis": {
+          chips: [["Disinherited heir gets &#8369;0 FP", "no"], ["Instituted co-heirs keep / ACC FP", "yes"], ["IS (only if undisposed)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 915, 918, 1016):</strong> Valid disinheritance strips the heir of both legitime and FP (and Art. 923 representation covers ONLY the legitime, never FP). Even in Art. 918 invalid disinheritance, instituted co-heirs keep the Free Portion.",
+          ex: "Example: In Mr. Palma (Art. 918), D-1 &amp; D-2 still keep the entire Free Portion (&#8369;250k each), while D recovers only her legitime."
+        },
+        "int|pre": {
+          chips: [["REP (Arts. 970, 982, 975)", "yes"], ["IS (own right, no ACC per Prof)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 970, 982, 975):</strong> On intestate predecease, qualified descendants (or nephews/nieces concurring with an uncle/aunt) inherit the entire intestate share by <strong>representation</strong>. If none, surviving co-heirs of the same degree take <em>jure proprio</em>.",
+          ex: "Example: In Testator X&rsquo;s Intestate version (&#8369;120M), predeceased C&rsquo;s entire &#8369;30M intestate share passes by REP to E &amp; F (&#8369;15M each)."
+        },
+        "int|inc": {
+          chips: [["REP (Arts. 1035, 970)", "yes"], ["ACC / Own Right (Art. 1018)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 1035, 1018):</strong> If an intestate heir is incapacitated/unworthy, descendants step in via <strong>representation</strong> (Art. 1035). If no qualified representative exists, the vacant share accrues to co-heirs of the same degree (Art. 1018).",
+          ex: "Example: Unworthy child C&rsquo;s &#8369;30M intestate share goes to children E &amp; F via REP (&#8369;15M each); if C had no children, A, B &amp; D split it."
+        },
+        "int|rep": {
+          chips: [["NO REP (Art. 977)", "no"], ["ACC (Art. 1018, same degree)", "yes"], ["IS next degree per capita (Art. 969)", "end"]],
+          rule: "<strong>Controlling Rule (Arts. 977, 1018, 969):</strong> Repudiation blocks representation (Art. 977). If some co-heirs remain, the repudiated intestate share goes to them by <strong>accretion</strong> (Art. 1018). If ALL nearest heirs repudiate, the next degree inherits <em>per capita</em> in their own right (Art. 969).",
+          ex: "Example: In Testator X Intestate, D&rsquo;s repudiated &#8369;30M accretes to surviving A &amp; B (+&#8369;15M each, total &#8369;45M each; G = &#8369;0). If ALL children repudiate, grandchildren inherit per capita!"
+        },
+        "int|dis": {
+          chips: [["N/A in Pure Intestacy", "no"], ["Disinheritance Requires a Will (Art. 916)", "end"]],
+          rule: "<strong>Controlling Rule (Art. 916):</strong> Disinheritance can ONLY be made in a valid will for a statutory cause (Art. 916). Without a will, exclusion in intestacy can arise only from incapacity or unworthiness (Art. 1032).",
+          ex: "Example: A testator who only writes an un-probated note or dies intestate cannot validly disinherit; check Art. 1032 unworthiness grounds instead."
+        }
+      };
+
+      const bBtns = Array.from(vrBox.querySelectorAll('[data-vr-bucket]'));
+      const cBtns = Array.from(vrBox.querySelectorAll('[data-vr-cause]'));
+      const resEl = document.getElementById('vrResult');
+      let curBucket = 'leg';
+      let curCause = 'rep';
+
+      function renderVR() {
+        const d = ROUTES[curBucket + '|' + curCause];
+        if (!d || !resEl) return;
+        const chipsHtml = d.chips.map(([lbl, kind]) => {
+          const cls = kind === 'no' ? 'vr-chip-no' : (kind === 'yes' ? 'vr-chip-yes' : 'vr-chip-end');
+          return '<span class="vr-chip ' + cls + '">' + lbl + '</span>';
+        }).join('<span class="vr-arrow">&rarr;</span>');
+        resEl.innerHTML =
+          '<div class="vr-route-chips">' + chipsHtml + '</div>' +
+          '<div class="vr-rule">' + d.rule + '</div>' +
+          '<div class="vr-ex">' + d.ex + '</div>';
+      }
+
+      bBtns.forEach(btn => btn.addEventListener('click', () => {
+        bBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        curBucket = btn.dataset.vrBucket;
+        renderVR();
+      }));
+      cBtns.forEach(btn => btn.addEventListener('click', () => {
+        cBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        curCause = btn.dataset.vrCause;
+        renderVR();
+      }));
+    }
+
+    // 3. Module VIII Graded Recitation Practice Mode
+    const recBtn = document.getElementById('recToggleBtn');
+    if (recBtn) {
+      recBtn.addEventListener('click', () => {
+        const hiding = recBtn.getAttribute('aria-pressed') !== 'true';
+        document.querySelectorAll('details.rec-ans-details').forEach(d => { d.open = !hiding; });
+        recBtn.setAttribute('aria-pressed', String(hiding));
+        recBtn.textContent = hiding ? 'Practice Mode: Reveal All 9 Answers' : 'Practice Mode: Hide All 9 Answers';
+      });
+    }
+
+    // 4. Master Consolidation Golden Numbers Flip-Cards
+    const gnWrap = document.getElementById('golden-flashcards');
+    const gnBtn = document.getElementById('gnQuizBtn');
+    if (gnWrap && gnBtn) {
+      const gCards = Array.from(gnWrap.querySelectorAll('.gn-card'));
+      gnBtn.addEventListener('click', () => {
+        const on = gnWrap.classList.toggle('gn-quiz-on');
+        gnBtn.setAttribute('aria-pressed', String(on));
+        gnBtn.textContent = on ? 'Quiz Mode: Reveal All (7)' : 'Quiz Mode: Hide Meanings (7)';
+        gCards.forEach(c => c.classList.remove('gn-revealed'));
+      });
+      gCards.forEach(c => c.addEventListener('click', (e) => {
+        if (!gnWrap.classList.contains('gn-quiz-on')) return;
+        if (e.target.closest('.art-ref, .case-ref, details.se-example-box, summary, a, button')) return;
+        c.classList.toggle('gn-revealed');
+      }));
+    }
   })();
 
 </script>
