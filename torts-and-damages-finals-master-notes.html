@@ -924,6 +924,43 @@ details.quiz-card[open] summary {
 @media print {
   details.quiz-card { break-inside: avoid; page-break-inside: avoid; }
 }
+/* === TWO-WAY BAR Q&A BANK NAVIGATION & STRICT ALAC EMPHASIS === */
+.bar-companion-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px; background: #F0FDFA; border: 1px solid #99F6E4; border-left: 4px solid #0F766E;
+  border-radius: 6px; padding: 8px 13px; margin: 0 0 1rem 0; font-size: 0.86rem; color: #134E4A;
+}
+.bar-jump-btn {
+  display: inline-flex; align-items: center; gap: 5px; font-weight: 700; font-size: 0.82rem;
+  color: #FFFFFF; background: #0F766E; padding: 4px 11px; border-radius: 5px;
+  text-decoration: none; white-space: nowrap;
+}
+.bar-jump-btn:hover { background: #115E59; }
+.mod-bar-row { display: flex; justify-content: flex-end; gap: 6px; flex-wrap: wrap; margin: -0.45rem 0 0.75rem 0; }
+.mod-bar-pill {
+  display: inline-flex; align-items: center; gap: 4px; font-size: 0.77rem; font-weight: 700;
+  color: #0F766E; background: #F0FDFA; border: 1px solid #99F6E4; padding: 2px 10px;
+  border-radius: 999px; text-decoration: none;
+}
+.mod-bar-pill:hover { background: #CCFBF1; text-decoration: underline; }
+.alac-subq { margin: 0.65rem 0; padding-top: 0.55rem; border-top: 1px dashed #CBD5E1; }
+.alac-subq:first-child { margin-top: 0.2rem; padding-top: 0; border-top: none; }
+.alac-subq-hdr { font-weight: 700; color: #1E3A8A; margin-bottom: 0.35rem; font-size: 0.94rem; }
+.alac-block { margin: 0.45rem 0; }
+.alac-basis {
+  background: #F0FDFA; border: 1px solid #99F6E4; border-left: 4px solid #0F766E;
+  border-radius: 6px; padding: 0.6rem 0.9rem; margin: 0.55rem 0;
+}
+.alac-tag {
+  display: inline-block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.05em;
+  text-transform: uppercase; padding: 0.08rem 0.44rem; border-radius: 4px;
+  margin-right: 0.35rem; vertical-align: middle;
+}
+.alac-a { background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }
+.alac-l { background: #0F766E; color: #FFFFFF; }
+.alac-app { background: #DBEAFE; color: #1E3A8A; border: 1px solid #93C5FD; }
+.alac-c { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
+@media print { .bar-companion-bar, .mod-bar-row { display: none !important; } }
 </style>
 </head>
 <body class="hl-mode-med">
@@ -955,6 +992,7 @@ details.quiz-card[open] summary {
       <option value="#sec-exemplary-damages">10. Exemplary or Corrective Damages (Arts. 2229&ndash;2235)</option>
       <option value="#summary-exemplary-damages">&nbsp;&nbsp;&nbsp;&nbsp;&#9733; Quick Review: Exemplary Damages</option>
       <option value="#master-consolidation">Master Finals Consolidation &amp; 6-Damages Matrix</option>
+      <option value="#damages-master-table">&nbsp;&nbsp;&nbsp;&nbsp;&#9733; Damages Master Study Matrix (M-E-N-T-A-L Chart)</option>
     </select>
     <select class="nav-ctrl-select" id="hlModeSelect" aria-label="Highlight Intensity Mode" onchange="const b=document.body; b.classList.remove('hl-mode-off','hl-mode-min','hl-mode-med','hl-mode-max','hl-mode-prof'); b.classList.add(this.value);">
       <option value="hl-mode-min">HL: MIN</option>
@@ -971,6 +1009,10 @@ details.quiz-card[open] summary {
   <p style="color:#475569; margin-top:-0.5rem; margin-bottom:1.25rem; font-size:0.95rem;">
     Consolidated Finals Reviewer (Vicarious Liability &rarr; Strict &amp; Product Liability &rarr; Human Relations Arts. 19&ndash;21 &rarr; All 6 Kinds of Damages) &middot; Dual-Color Highlights (<span style="background:#FEF9C3; padding:0 4px;">Doctrine</span> &amp; <span style="background:#DBEAFE; padding:0 4px;">Prof Lecture</span>) &middot; Cram Mode &middot; Hover Codal &amp; Case Digests
   </p>
+  <div class="bar-companion-bar">
+    <span><strong>Bar Exam Companion:</strong> 45 Finals Bar Q&amp;As (Tortfeasors &rarr; Strict Liability &rarr; Human Relations &rarr; All 6 Damages) in strict ALAC format with Legal Basis boxes.</span>
+    <a class="bar-jump-btn" href="torts-and-damages-finals-bar-qa-compilation.html">Open Bar Exam Q&amp;A Compilation &rarr;</a>
+  </div>
   <div class="cram-banner" role="status">
     <strong>CRAM MODE ACTIVE:</strong> Long prose is collapsed &mdash; showing Context Compasses, Uniform Elements Cards, Visual Diagrams, Prof Alerts, and 5-Block Quick Reviews only.
   </div>
@@ -1038,6 +1080,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-tortfeasors-joint-mv" class="c-navy">1. Tortfeasors, Joint Tortfeasors (<span class="art-ref" data-art="2194" tabindex="0">Art. 2194</span>), Motor Vehicle Mishaps (<span class="art-ref" data-art="2184" tabindex="0">Art. 2184</span>) &amp; Foundations of Vicarious Liability</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-1-tortfeasor">Bar Q&amp;As: Topic 1 &mdash; Tortfeasors &amp; Motor Vehicles &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">1.1 Concept and Classification of Tortfeasors</h4>
@@ -1198,6 +1243,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-parents-guardians-schools" class="c-navy">2. Vicarious Liability of Parents, Guardians &amp; Schools / Teachers</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-2-vicarious-liability">Bar Q&amp;As: Topic 2 &mdash; Vicarious Liability &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">2.1 Parents: Primary, Direct &amp; Solidary Authority (<span class="art-ref" data-art="FC-211,FC-221" tabindex="0">FC Arts. 211 &amp; 221</span>)</h4>
@@ -1382,6 +1430,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-employers-vehicles-special" class="c-navy">3. Employers (<span class="art-ref" data-art="2180,RPC-103,1759" tabindex="0">Art. 2180 / Art. 103 RPC / Art. 1759</span>), Registered Owner / Kabit, Special Liabilities, Spouses &amp; State</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-2-vicarious-liability">Bar Q&amp;As: Topic 2 &mdash; Vicarious Liability &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">3.1 Employers Under Quasi-Delict (<span class="art-ref" data-art="2180" tabindex="0">Art. 2180, Pars. 4 &amp; 5</span>) &amp; the <span class="case-ref" data-case="CASE-CASTILLEX" tabindex="0"><em>Castillex</em></span> Test</h4>
@@ -1574,6 +1625,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-quiz1-vicarious" class="c-navy">Prof&rsquo;s Finals Quiz 1 &mdash; Vicarious Liability Model Answers &amp; Trap Bank (10 Questions)</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-2-vicarious-liability">Practice More Bar Q&amp;As: Topic 2 &mdash; Vicarious Liability &rarr;</a>
+</div>
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q1</span> Who Else Are Liable Under Quasi-Delict &amp; Available Defense (I.a&ndash;I.e)</div>
@@ -1584,15 +1638,47 @@ details.quiz-card[open] summary {
   <strong>d.</strong> A 15-year-old high school student stabs his classmate who is his rival for a girl while they were going out of the classroom after their class.<br>
   <strong>e.</strong> What defense, if any, is available to them?</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer &amp; Exam Traps (Q1.a&ndash;Q1.e)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answers &amp; Exam Traps (Q1.a&ndash;Q1.e)</summary>
     <div class="quiz-ans">
-      <ul>
-        <li><strong>a. 7-year-old with father&rsquo;s rifle:</strong> <mark class="hl-prof"><strong>Both the father and the mother</strong> are <strong>primarily, directly, and solidarily liable</strong></mark> under <span class="art-ref" data-art="2180" data-para="2" tabindex="0">Art. 2180, par. 2</span> in relation to <span class="art-ref" data-art="FC-211,FC-221" tabindex="0">Family Code Arts. 211 and 221</span> (<span class="case-ref" data-case="CASE-LIBI" tabindex="0"><em>Libi v. IAC</em></span>). <em>Trap:</em> Do NOT state &ldquo;father first, mother only if father is dead/incapacitated&rdquo;&mdash;the Family Code superseded the sequential rule with joint parental authority.</li>
-        <li><strong>b. Domestic helper slapping fish vendor:</strong> <mark class="hl-prof"><strong>The employer (head of the household)</strong> is primarily and solidarily liable</mark> under <span class="art-ref" data-art="2180" data-para="5" tabindex="0">Art. 2180, par. 5</span>, which expressly covers <strong>household helpers</strong> acting within the scope of assigned tasks <em>even though the employer is not engaged in any business or industry</em>. Buying and haggling for foodstuffs fell within her assigned household duties.</li>
-        <li><strong>c. Carpenter hitting co-worker:</strong> <mark class="hl-prof"><strong>The construction company (owners/managers of the enterprise)</strong> is primarily and solidarily liable</mark> under <span class="art-ref" data-art="2180" data-para="4" tabindex="0">Art. 2180, pars. 4 &amp; 5</span>, because the injury occurred in the service of the branch / assigned tasks. <em>(Note: Co-worker has an election between Labor Code EC benefits and Civil Code quasi-delict, without double recovery.)</em></li>
-        <li><strong>d. 15-year-old stabbing classmate leaving classroom:</strong> <mark class="hl-prof"><strong>The school, its administrators, and teachers</strong> (teacher-in-charge under <span class="art-ref" data-art="2180" data-para="7" tabindex="0">Art. 2180, par. 7</span>; <span class="case-ref" data-case="CASE-AMADORA" tabindex="0"><em>Amadora</em></span>) are <strong>principally and solidarily liable</strong> under <span class="art-ref" data-art="FC-218,FC-219" tabindex="0">Family Code Arts. 218 &amp; 219</span></mark> because the minor remained within supervisory custody leaving class; <mark class="hl-prof"><strong>the minor&rsquo;s parents/guardians are subsidiarily liable</strong> under <span class="art-ref" data-art="FC-219" tabindex="0">FC Art. 219</span></mark>. <em>Trap:</em> Always state BOTH the school/admin/teacher&rsquo;s principal solidary liability AND the parents&rsquo; subsidiary liability.</li>
-        <li><strong>e. Available Defense:</strong> Under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last par.</span> (and <span class="art-ref" data-art="FC-219" tabindex="0">FC Art. 219</span>), they are absolved by proving they <mark class="hl-prof">observed all the diligence of a good father of a family (<em>bonus paterfamilias</em>) to prevent damage</mark>&mdash;for employers, concrete proof of due diligence in <strong>both selection (<em>culpa in eligendo</em>) and supervision (<em>culpa in vigilando</em>)</strong>.</li>
-      </ul>
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">a. 7-year-old injuring playmate with father&rsquo;s rifle</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>Both the father and the mother</strong> are <strong>primarily, directly, and solidarily liable</strong></mark> for the injury caused by their 7-year-old son.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" data-para="2" tabindex="0">Article 2180, paragraph 2</span> of the Civil Code, in relation to <span class="art-ref" data-art="FC-211,FC-221" tabindex="0">Family Code Articles 211 and 221</span>, the father and mother exercising joint parental authority are civilly liable for injuries and damages caused by the acts or omissions of their unemancipated minor children living in their company and under their parental authority. As settled in <span class="case-ref" data-case="CASE-LIBI" tabindex="0"><em>Libi v. IAC</em></span>, parental liability is direct and primary, and the Family Code superseded the old Civil Code sequential rule with joint parental responsibility.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> The boy is an unemancipated 7-year-old minor under his parents&rsquo; joint parental custody, and the injury resulted from access to the father&rsquo;s rifle. <em>(Exam Trap: Do NOT state &ldquo;father first, mother only if father is dead/incapacitated.&rdquo;)</em></div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Therefore, both the father and the mother are primarily, directly, and solidarily liable to the injured playmate.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">b. Domestic helper slapping fish vendor</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>The employer (head of the household)</strong> is primarily and solidarily liable</mark> for the injuries sustained by the fish vendor.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" data-para="5" tabindex="0">Article 2180, paragraph 5</span> of the Civil Code, employers are liable for damages caused by their employees and <strong>household helpers</strong> acting within the scope of their assigned tasks, <em>even though the employers are not engaged in any business or industry</em>.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> Buying foodstuffs for the employer&rsquo;s family and haggling for a lower price fell squarely within the domestic helper&rsquo;s assigned household duties, and the wrongful slapping occurred directly in the course of performing that task.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Consequently, the household employer is primarily and solidarily liable with the domestic helper under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, par. 5</span>.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">c. Carpenter hitting co-worker&rsquo;s foot with hammer</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>The construction company (owners/managers of the enterprise)</strong> is primarily and solidarily liable</mark> for the injury to the co-worker.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" data-para="4" tabindex="0">Article 2180, paragraphs 4 and 5</span> in relation to <span class="art-ref" data-art="2194" tabindex="0">Article 2194</span> of the Civil Code, owners and managers of an establishment or enterprise and employers are solidarily liable for damages caused by employees in the service of the branches in which they are employed or on the occasion of their functions.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> The carpenter negligently struck his co-worker&rsquo;s foot with a hammer while performing construction work in the service of the company&rsquo;s enterprise. <em>(Note: The injured co-worker has an election between Labor Code Employees&rsquo; Compensation benefits and a Civil Code quasi-delict suit, without double recovery.)</em></div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Hence, the construction company is primarily and solidarily liable with the negligent carpenter.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">d. 15-year-old student stabbing classmate leaving classroom</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>The school, its administrators, and teachers (teacher-in-charge)</strong> are <strong>principally and solidarily liable</strong>, while <strong>the minor&rsquo;s parents or judicial guardians are subsidiarily liable</strong></mark>.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="FC-218,FC-219" tabindex="0">Family Code Articles 218 and 219</span> in relation to <span class="art-ref" data-art="2180" data-para="7" tabindex="0">Article 2180, paragraph 7</span> of the Civil Code and <span class="case-ref" data-case="CASE-AMADORA" tabindex="0"><em>Amadora v. CA</em></span>, the school, its administrators, and teachers (teacher-in-charge) exercise special parental authority over a minor child while under their supervision, instruction, or custody and are <strong>principally and solidarily liable</strong> for damages caused by the minor&rsquo;s acts, while the parents or judicial guardians are <strong>subsidiarily liable</strong>.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> Because the stabbing occurred while the students were going out of the classroom immediately after class, the minor remained within the school&rsquo;s supervisory custody. <em>(Trap: Always state BOTH the school/admin/teacher&rsquo;s principal solidary liability AND the parents&rsquo; subsidiary liability.)</em></div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Therefore, the school, its administrators, and the teacher-in-charge are principally and solidarily liable, and the 15-year-old student&rsquo;s parents/guardians are subsidiarily liable.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">e. Available Defense</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> They may raise the affirmative defense that <mark class="hl-prof">they observed all the diligence of a good father of a family (<em>bonus paterfamilias</em>) to prevent damage</mark>.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" tabindex="0">Article 2180, last paragraph</span> of the Civil Code and <span class="art-ref" data-art="FC-219" tabindex="0">Family Code Article 219</span>, vicarious responsibility ceases when the persons mentioned prove that they observed all the diligence of a good father of a family to prevent damage.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> Parents, household employers, and school authorities must substantiate adequate supervision and preventive measures under the circumstances; for enterprise employers like the construction company, jurisprudence requires concrete proof of due diligence in <strong>both selection (<em>culpa in eligendo</em>) and supervision (<em>culpa in vigilando</em>)</strong>.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Upon sufficient proof of diligence of a <em>bonus paterfamilias</em>, their vicarious liability under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> and <span class="art-ref" data-art="FC-219" tabindex="0">FC Art. 219</span> ceases.</div>
+      </div>
     </div>
   </details>
 </div>
@@ -1604,23 +1690,36 @@ details.quiz-card[open] summary {
   <strong>b)</strong> Will your answer be the same if Paul, the regular driver, was impleaded as party defendant for allowing Harvey to drive the minivan without a regular driver&rsquo;s license?<br>
   <strong>c)</strong> Is the exercise of due diligence in the selection and supervision of Harvey and Paul a material issue to be resolved in this case?</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer &amp; Exam Traps (Q2.a&ndash;Q2.c)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answers &amp; Exam Traps (Q2.a&ndash;Q2.c)</summary>
     <div class="quiz-ans">
-      <ul>
-        <li><strong>a. Against Harvey and SSPA:</strong>
-          <ul>
-            <li><em>Against Harvey:</em> If Billy already claimed/recovered civil indemnity <em>ex delicto</em> in Harvey&rsquo;s criminal conviction, a second civil suit against Harvey is barred by the <mark class="hl-prof">prohibition against double recovery under <span class="art-ref" data-art="2177" tabindex="0">Art. 2177</span></mark> (unless civil action was properly reserved).</li>
-            <li><em>Against SSPA:</em> <mark class="hl-prof"><strong>Yes, the action against SSPA will prosper.</strong> Under <span class="case-ref" data-case="CASE-FILAMER" tabindex="0"><em>Filamer Christian Institute v. IAC</em></span> (1992 En Banc MR), a working student assistant performing janitorial work for free tuition is an employee for tort purposes under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span></mark>, and SSPA failed to supervise its regular driver and allowed a vehicle with one headlight to be driven at night by a student-permit holder. Independently, as the <strong>registered owner</strong> (<span class="case-ref" data-case="CASE-EREZO" tabindex="0"><em>Erezo v. Jepte</em></span>), SSPA is directly and primarily liable to Billy.</li>
-          </ul>
-        </li>
-        <li><strong>b. If regular driver Paul is impleaded:</strong> <mark class="hl-prof"><strong>Yes&mdash;SSPA&rsquo;s liability becomes indisputable.</strong></mark> Paul is unquestionably a regular employee acting within his duties; turning over the wheel of a defective vehicle at night to a student-permit holder is gross negligence, making <strong>Paul and SSPA primarily and solidarily liable</strong> under <span class="art-ref" data-art="2176,2180,2194" tabindex="0">Arts. 2176, 2180(5), and 2194</span>.</li>
-        <li><strong>c. Materiality of Due Diligence:</strong> <mark class="hl-prof"><strong>Distinguish the cause of action:</strong></mark>
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">a. Action for damages against Harvey and SSPA</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>Yes, the action against SSPA will prosper</strong>; as against <strong>Harvey</strong>, a separate civil suit prospers only if civil indemnity <em>ex delicto</em> was reserved or not yet recovered</mark>.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="case-ref" data-case="CASE-FILAMER" tabindex="0"><em>Filamer Christian Institute v. IAC</em></span> (1992 En Banc MR), a working student assistant performing janitorial tasks in exchange for free tuition is deemed an employee for tort purposes under <span class="art-ref" data-art="2180" tabindex="0">Article 2180</span>. Independently, under the Registered Owner Rule (<span class="case-ref" data-case="CASE-EREZO" tabindex="0"><em>Erezo v. Jepte</em></span>), the registered owner of a motor vehicle is directly and primarily liable to the public for injuries caused by its operation. Meanwhile, <span class="art-ref" data-art="2177" tabindex="0">Article 2177</span> bars recovering damages twice for the same negligent act or omission.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> As to Harvey, if Billy already recovered or failed to reserve civil indemnity in Harvey&rsquo;s criminal case, a second recovery against Harvey is barred by the <mark class="hl-prof">prohibition against double recovery under <span class="art-ref" data-art="2177" tabindex="0">Art. 2177</span></mark>. As to SSPA, however, SSPA failed to supervise its regular driver and allowed a minivan with only one working headlight to be driven at night by a student-permit holder; moreover, SSPA is directly liable to Billy as registered owner.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Therefore, the damages action against SSPA will prosper, while the suit against Harvey prospers only absent double recovery under <span class="art-ref" data-art="2177" tabindex="0">Art. 2177</span>.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">b. If regular driver Paul is impleaded</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>Yes&mdash;SSPA&rsquo;s liability becomes indisputable</strong>, and Paul and SSPA are primarily and solidarily liable</mark>.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2176,2180,2194" tabindex="0">Articles 2176, 2180 (paragraph 5), and 2194</span> of the Civil Code, employers are primarily and solidarily liable for quasi-delicts committed by their regular employees within the scope of assigned tasks unless the employer proves due diligence in selection and supervision.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> Paul is indisputably a regular school driver acting within his employment. Turning over the wheel of a defective vehicle at night to a holder of a mere student driver&rsquo;s permit is gross negligence under <span class="art-ref" data-art="2176" tabindex="0">Art. 2176</span>, making Paul and SSPA solidarily answerable.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Thus, impleading Paul renders SSPA&rsquo;s primary and solidary liability with Paul indisputable.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">c. Materiality of due diligence in selection and supervision</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>Distinguish the cause of action:</strong> <strong>YES</strong> in quasi-delict (<span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>); <strong>NO</strong> in subsidiary liability <em>ex delicto</em> (<span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>)</mark>.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" tabindex="0">Article 2180, last paragraph</span> of the Civil Code, due diligence in selection and supervision is a complete defense to quasi-delict liability. Conversely, under <span class="art-ref" data-art="RPC-103" tabindex="0">Article 103 of the Revised Penal Code</span>, an employer&rsquo;s subsidiary liability arising from an employee&rsquo;s criminal conviction admits of <strong>no defense</strong> of due diligence.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span>
           <ul class="enum-list">
-            <li><span class="enum-num">(1)</span> <strong>YES</strong>, if Billy is pursuing a quasi-delict action under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> (because due diligence in selection &amp; supervision is a complete defense, though SSPA fails on the merits due to the defective headlight and lack of supervision);</li>
-            <li><span class="enum-num">(2)</span> <strong>NO</strong>, if Billy is enforcing <strong>subsidiary liability <em>ex delicto</em> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span></strong> based on Harvey&rsquo;s criminal conviction, where due diligence is NOT a defense.</li>
+            <li><span class="enum-num">(1)</span> If Billy pursues a civil <strong>quasi-delict</strong> action under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>, due diligence is a material issue (though SSPA fails on the merits due to the defective headlight and lack of supervision);</li>
+            <li><span class="enum-num">(2)</span> If Billy enforces <strong>subsidiary liability <em>ex delicto</em></strong> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> based on Harvey&rsquo;s criminal conviction, due diligence is not a defense and is immaterial.</li>
           </ul>
-        </li>
-      </ul>
+        </div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Hence, due diligence is material only in a quasi-delict suit under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>, not in enforcing subsidiary liability under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>.</div>
+      </div>
     </div>
   </details>
 </div>
@@ -1629,9 +1728,12 @@ details.quiz-card[open] summary {
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q3</span> Executive&rsquo;s 2:00 a.m. Videoke Bar Detour in Company Vehicle (<span class="case-ref" data-case="CASE-CASTILLEX" tabindex="0"><em>Castillex</em></span>)</div>
   <p><strong>Question III:</strong> After working overtime up to midnight, Justin, an executive of an insurance company drove a company vehicle to a favorite videoke bar where he had some drinks and sang some songs with friends to &ldquo;unwind&rdquo;. At 2:00 a.m., he drove home, but in doing so, he bumped a tricycle, resulting in the death of its driver. May the insurance company be held liable for the negligent act of Justin? Why?</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer &amp; Exam Trap (Q3)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answer &amp; Exam Trap (Q3)</summary>
     <div class="quiz-ans">
-      <p><mark class="hl-prof"><strong>No, the insurance company cannot be held vicariously liable under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>.</strong></mark> Under <span class="art-ref" data-art="2180" data-para="5" tabindex="0">Art. 2180, par. 5</span> and <span class="case-ref" data-case="CASE-CASTILLEX" tabindex="0"><em>Castillex Industrial Corp. v. Vasquez, Jr.</em></span>, lending a company vehicle to an employee does not <em>ipso facto</em> create employer liability. Driving after midnight to a videoke bar to drink and unwind, then driving home at 2:00 a.m., is a purely personal after-hours excursion conferring <strong>no special business benefit</strong> upon the employer. <em>(Exam Nuance: Under <span class="case-ref" data-case="CASE-CARAVAN" tabindex="0"><em>Caravan Travel v. Abejar</em></span>, registered ownership only creates a disputable presumption that <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> requisites exist, which the employer rebuts by proving Justin acted outside assigned tasks.)</em></p>
+      <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>No, the insurance company cannot be held vicariously liable under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span></strong></mark> for Justin&rsquo;s negligent act.</div>
+      <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" data-para="5" tabindex="0">Article 2180, paragraph 5</span> of the Civil Code and <span class="case-ref" data-case="CASE-CASTILLEX" tabindex="0"><em>Castillex Industrial Corp. v. Vasquez, Jr.</em></span>, lending a company vehicle to an employee does not <em>ipso facto</em> create employer liability; the employee must be acting within the scope of assigned tasks or conferring a special business benefit. Under <span class="case-ref" data-case="CASE-CARAVAN" tabindex="0"><em>Caravan Travel v. Abejar</em></span>, registered ownership only creates a disputable presumption that <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> requisites exist, which the employer may rebut.</div>
+      <div class="alac-block"><span class="alac-tag alac-app">Application</span> Driving after midnight to a videoke bar to drink and sing with friends to &ldquo;unwind,&rdquo; and then driving home at 2:00 a.m., was a purely personal after-hours excursion conferring <strong>no special business benefit</strong> upon the insurance company, thereby rebutting any presumption from company ownership.</div>
+      <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Therefore, the insurance company cannot be held vicariously liable under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> for the tricycle driver&rsquo;s death.</div>
     </div>
   </details>
 </div>
@@ -1640,9 +1742,12 @@ details.quiz-card[open] summary {
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q4</span> Concept of Vicarious Liability in Quasi-Delicts</div>
   <p><strong>Question IV:</strong> Explain the concept of vicarious liability in quasi-delicts.</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer (Q4)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answer (Q4)</summary>
     <div class="quiz-ans">
-      <p>Under <span class="art-ref" data-art="2180" tabindex="0">Article 2180</span>, vicarious liability (<strong>imputed negligence</strong>) renders a person who did not personally commit the physical wrong <mark class="hl-prof"><strong>primarily, directly, and solidarily liable</strong> (<span class="art-ref" data-art="2194" tabindex="0">Art. 2194</span>)</mark> for damages caused by persons under his legal authority, care, custody, or employment (parents, guardians, enterprise owners/managers, employers, the State via special agents, and teachers/heads of arts &amp; trades establishments). It is anchored on the supervisor&rsquo;s <strong>own disputably presumed negligence</strong> in selection (<em>culpa in eligendo</em>) and/or supervision (<em>culpa in vigilando</em>), rebuttable by proving <em>bonus paterfamilias</em>.</p>
+      <div class="alac-block"><span class="alac-tag alac-a">Answer</span> Vicarious liability in quasi-delicts (<strong>imputed negligence</strong>) renders a person who did not personally commit the physical wrong <mark class="hl-prof"><strong>primarily, directly, and solidarily liable</strong></mark> for damages caused by persons under his legal authority, care, custody, or employment.</div>
+      <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" tabindex="0">Article 2180</span> in relation to <span class="art-ref" data-art="2194" tabindex="0">Article 2194</span> of the Civil Code, the obligation imposed by <span class="art-ref" data-art="2176" tabindex="0">Art. 2176</span> is demandable not only for one&rsquo;s own acts or omissions, but also for those of persons for whom one is responsible&mdash;namely parents, guardians, establishment owners/managers, employers, the State via special agents, and teachers/heads of arts and trades establishments. Under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last paragraph</span>, liability rests on the supervisor&rsquo;s <strong>own disputably presumed negligence</strong> in selection (<em>culpa in eligendo</em>) and supervision (<em>culpa in vigilando</em>), rebuttable by proof of <em>bonus paterfamilias</em>.</div>
+      <div class="alac-block"><span class="alac-tag alac-app">Application</span> Once a child, student, or employee commits a quasi-delict while under custody or performing assigned tasks, the injured victim may proceed directly against the parent, school, or employer without first exhausting remedies against the immediate actor, unless the supervisor proves <em>bonus paterfamilias</em>.</div>
+      <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> In sum, vicarious liability imposes primary, direct, and solidary responsibility anchored on a rebuttable presumption of negligent selection or supervision.</div>
     </div>
   </details>
 </div>
@@ -1651,9 +1756,12 @@ details.quiz-card[open] summary {
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q5</span> Presumption of Employer Negligence &mdash; Absolute or Disputable?</div>
   <p><strong>Question V:</strong> OA was employed as professional driver of MM Transit bus owned by Mr. OC. In the course of his work, OA hit a pedestrian who was seriously injured and later died in the hospital as a result of the accident. The victim&rsquo;s heirs sued the driver and the owner of the bus for damages. Is there a presumption in this case that Mr. OC, the owner, had been negligent? If so, is the presumption absolute or not? Explain.</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer (Q5)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answer (Q5)</summary>
     <div class="quiz-ans">
-      <p><mark class="hl-prof"><strong>Yes, there is a disputable (<em>juris tantum</em>), NOT absolute, presumption of negligence against Mr. OC.</strong></mark> Once OA&rsquo;s negligence in the course of work is established, <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, pars. 4&ndash;5</span> presumes Mr. OC was negligent in selecting and supervising OA. Under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last par.</span>, Mr. OC may rebut it by concrete documentary proof of <em>bonus paterfamilias</em> in <strong>both selection and supervision</strong>.</p>
+      <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>Yes, there is a disputable (<em>juris tantum</em>), NOT absolute, presumption of negligence against Mr. OC.</strong></mark></div>
+      <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" tabindex="0">Article 2180, paragraphs 4&ndash;5 and last paragraph</span> of the Civil Code, once an employee&rsquo;s negligence in the performance of assigned tasks is established, the law presumes that the employer was negligent in selecting and supervising the employee. That presumption is merely disputable and ceases if the employer proves all the diligence of a good father of a family (<em>bonus paterfamilias</em>) to prevent damage.</div>
+      <div class="alac-block"><span class="alac-tag alac-app">Application</span> Because OA fatally struck the pedestrian in the course of his work driving Mr. OC&rsquo;s bus, Mr. OC is presumed negligent in selecting and supervising OA. However, Mr. OC may rebut that presumption by presenting concrete documentary proof of <em>bonus paterfamilias</em> in <strong>both selection and supervision</strong>.</div>
+      <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Therefore, a disputable presumption of negligence applies against Mr. OC, which he may overcome by proving due diligence in both selection and supervision.</div>
     </div>
   </details>
 </div>
@@ -1664,12 +1772,23 @@ details.quiz-card[open] summary {
   <strong>a.</strong> Can Olympia file an independent civil action against Elijah and his father Julian for damages based on quasi-delict? Explain.<br>
   <strong>b.</strong> Assuming Olympia&rsquo;s action is tenable, can Julian raise the defense that he is not liable because the vehicle is not registered in his name? Explain.</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer (Q6.a&ndash;Q6.b)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answers (Q6.a&ndash;Q6.b)</summary>
     <div class="quiz-ans">
-      <ul>
-        <li><strong>a. Independent Civil Action:</strong> <mark class="hl-prof"><strong>Yes.</strong></mark> Under <span class="art-ref" data-art="2176,2177,2180" tabindex="0">Arts. 2176, 2177, and 2180</span>, <span class="art-ref" data-art="FC-221" tabindex="0">FC Art. 221</span>, and <span class="art-ref" data-art="ROC-111-3" tabindex="0">Rule 111 Sec. 3</span>, a quasi-delict suit is separate and distinct from the criminal action, requires only preponderance of evidence, and holds Julian primarily and solidarily liable with Elijah, subject to the <span class="art-ref" data-art="2177" tabindex="0">Art. 2177</span> bar against double recovery.</li>
-        <li><strong>b. Defense of Non-Registration:</strong> <mark class="hl-prof"><strong>No.</strong></mark> Julian is liable based on <strong>parental vicarious liability</strong> (<span class="art-ref" data-art="2180" data-para="2" tabindex="0">Art. 2180, par. 2</span>; <span class="art-ref" data-art="FC-221" tabindex="0">FC Art. 221</span>) and his own direct negligence in letting an unlicensed minor drive. While non-registration allows Olympia to also sue Matty under the Registered Owner Rule, it never immunizes Julian.</li>
-      </ul>
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">a. Independent civil action against Elijah and Julian</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>Yes</strong></mark>, Olympia may file an independent civil action based on quasi-delict against both Elijah and Julian.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2176,2177,2180" tabindex="0">Articles 2176, 2177, and 2180</span> of the Civil Code, <span class="art-ref" data-art="FC-221" tabindex="0">Family Code Article 221</span>, and <span class="art-ref" data-art="ROC-111-3" tabindex="0">Rule 111, Section 3</span> of the Rules of Criminal Procedure, a quasi-delict action is separate and distinct from the criminal prosecution, requires only preponderance of evidence, and holds parents primarily and solidarily liable for torts of unemancipated minors in their custody, subject to the <span class="art-ref" data-art="2177" tabindex="0">Art. 2177</span> bar against double recovery.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> Despite the criminal complaint for reckless imprudence against Elijah, Olympia may independently sue Elijah (direct tortfeasor) and Julian (vicariously liable parent and directly negligent for letting an unlicensed minor drive) in a civil action for quasi-delict, provided she does not recover twice for the same act.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Hence, Olympia&rsquo;s independent civil action against Elijah and Julian will prosper.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">b. Defense that the vehicle is not registered in Julian&rsquo;s name</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>No</strong></mark>, Julian cannot avoid liability by invoking non-registration of the Pajero in his name.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Julian&rsquo;s liability is anchored on <strong>parental vicarious liability</strong> under <span class="art-ref" data-art="2180" data-para="2" tabindex="0">Article 2180, paragraph 2</span> and <span class="art-ref" data-art="FC-221" tabindex="0">Family Code Article 221</span>, as well as his own direct negligence under <span class="art-ref" data-art="2176" tabindex="0">Article 2176</span> in entrusting a vehicle to an unlicensed minor&mdash;none of which depends on LTO registration.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> While non-registration allows Olympia to also implead Matty under the Registered Owner Rule, it never immunizes Julian, who had actual possession and parental control and knowingly permitted his unlicensed minor son Elijah to drive.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Therefore, Julian&rsquo;s defense of non-registration is untenable and must fail.</div>
+      </div>
     </div>
   </details>
 </div>
@@ -1678,9 +1797,12 @@ details.quiz-card[open] summary {
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q7</span> Avis Rent-A-Car Motion to Dismiss (<span class="case-ref" data-case="CASE-FGU" tabindex="0"><em>FGU</em></span> vs. <span class="case-ref" data-case="CASE-PCI-LEASING" tabindex="0"><em>PCI Leasing</em></span> / <span class="case-ref" data-case="CASE-FILCAR" tabindex="0"><em>Filcar</em></span>)</div>
   <p><strong>Question VII:</strong> Clyde leased a car from Avis-Rent-A-Car Co. at the Mactan International Airport. No sooner had he driven the car outside the airport when, due to his negligence, he bumped an FX taxi owned and driven by Julius, causing &#8369;100,000.00 damage. Julius filed an action for damages against both Clyde and Avis based on quasi-delict. Avis filed a motion to dismiss the complaint against it on the ground of failure to state a cause of action. Resolve the motion.</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer &amp; Classic Bar Trap (Q7)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answer &amp; Classic Bar Trap (Q7)</summary>
     <div class="quiz-ans">
-      <p><mark class="hl-prof"><strong>The Motion to Dismiss must be DENIED.</strong></mark> Although under <span class="case-ref" data-case="CASE-FGU" tabindex="0"><em>FGU Insurance Corp. v. CA</em></span> a rent-a-car lessor is <strong>not vicariously liable under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span></strong> because there is no employer-employee relationship between lessor and lessee, <mark class="hl-prof"><strong>Avis-Rent-A-Car remains directly and primarily liable to injured third parties under the Registered Owner Rule</strong></mark> (<span class="case-ref" data-case="CASE-EREZO" tabindex="0"><em>Erezo v. Jepte</em></span>; <span class="case-ref" data-case="CASE-PCI-LEASING" tabindex="0"><em>PCI Leasing v. UCPB</em></span>; <span class="case-ref" data-case="CASE-FILCAR" tabindex="0"><em>Filcar Transport v. Espinas</em></span>). As the registered owner of the car, Avis is answerable to Julius for injuries caused by its operation on public highways, without prejudice to Avis&rsquo;s right of reimbursement against Clyde (<span class="art-ref" data-art="2181" tabindex="0">Art. 2181</span> / lease contract). Thus, the complaint states a valid cause of action.</p>
+      <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>The Motion to Dismiss must be DENIED.</strong></mark></div>
+      <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="case-ref" data-case="CASE-FGU" tabindex="0"><em>FGU Insurance Corp. v. CA</em></span>, a rent-a-car lessor is <strong>not vicariously liable under <span class="art-ref" data-art="2180" tabindex="0">Article 2180</span></strong> because no employer-employee relationship exists between lessor and lessee. However, under the <strong>Registered Owner Rule</strong> (<span class="case-ref" data-case="CASE-EREZO" tabindex="0"><em>Erezo v. Jepte</em></span>; <span class="case-ref" data-case="CASE-PCI-LEASING" tabindex="0"><em>PCI Leasing v. UCPB</em></span>; <span class="case-ref" data-case="CASE-FILCAR" tabindex="0"><em>Filcar Transport v. Espinas</em></span>), <mark class="hl-prof">the registered owner of a motor vehicle remains <strong>directly and primarily liable to injured third parties</strong></mark> for injuries caused by its operation on public highways, without prejudice to reimbursement against the negligent driver (<span class="art-ref" data-art="2181" tabindex="0">Art. 2181</span> / lease contract).</div>
+      <div class="alac-block"><span class="alac-tag alac-app">Application</span> Although Avis is not Clyde&rsquo;s employer under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>, Avis is the registered owner of the leased car that negligently damaged Julius&rsquo;s taxi. Thus, Julius&rsquo;s complaint states a valid cause of action against Avis under the Registered Owner Rule.</div>
+      <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Accordingly, Avis&rsquo;s Motion to Dismiss for failure to state a cause of action must be denied.</div>
     </div>
   </details>
 </div>
@@ -1689,18 +1811,29 @@ details.quiz-card[open] summary {
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q8</span> Primary vs. Subsidiary Employer Liability &amp; Due Diligence</div>
   <p><strong>Question VIII:</strong> <strong>a.</strong> When would an employer&rsquo;s liability for damage, caused by an employee in the performance of his assigned tasks, be primary and when would it be subsidiary in nature? <strong>b.</strong> Would the defense of due diligence in the selection and supervision of the employee be available to the employer in both instances?</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer (Q8.a&ndash;Q8.b)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answers (Q8.a&ndash;Q8.b)</summary>
     <div class="quiz-ans">
-      <ul>
-        <li><strong>a. Primary vs. Subsidiary:</strong> <mark class="hl-prof"><strong>Primary (Direct &amp; Solidary)</strong></mark> under <span class="art-ref" data-art="2180" data-para="4" tabindex="0">Art. 2180, pars. 4&ndash;5</span> (quasi-delict) and <span class="art-ref" data-art="1759" tabindex="0">Art. 1759</span> (common carrier contract of carriage)&mdash;employer may be sued directly without proving employee conviction or insolvency. <mark class="hl-prof"><strong>Subsidiary</strong></mark> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> (<em>ex delicto</em>)&mdash;attaches only upon:
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">a. When employer liability is primary vs. subsidiary</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof">Employer liability is <strong>primary (direct and solidary)</strong> in quasi-delict and contract of carriage; it is <strong>subsidiary</strong> in civil liability <em>ex delicto</em></mark>.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180" data-para="4" tabindex="0">Article 2180, paragraphs 4&ndash;5</span> and <span class="art-ref" data-art="1759" tabindex="0">Article 1759</span> of the Civil Code, employer liability is primary and direct. Conversely, under <span class="art-ref" data-art="RPC-103" tabindex="0">Article 103 of the Revised Penal Code</span>, employer liability is subsidiary and attaches only when:
           <ul class="enum-list">
-            <li><span class="enum-num">(1)</span> employer engaged in industry;</li>
-            <li><span class="enum-num">(2)</span> employee&rsquo;s final criminal conviction for a felony in discharge of duties; and</li>
-            <li><span class="enum-num">(3)</span> employee&rsquo;s <strong>insolvency</strong> via Sheriff&rsquo;s Return.</li>
+            <li><span class="enum-num">(1)</span> the employer is engaged in industry;</li>
+            <li><span class="enum-num">(2)</span> the employee suffers final criminal conviction for a felony in the discharge of duties; and</li>
+            <li><span class="enum-num">(3)</span> the employee&rsquo;s <strong>insolvency</strong> is shown via Sheriff&rsquo;s Return.</li>
           </ul>
-        </li>
-        <li><strong>b. Availability of Due Diligence:</strong> <mark class="hl-prof"><strong>No.</strong></mark> Due diligence in selection and supervision is a complete defense <strong>only in quasi-delict under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last par.</span></strong>; it is <strong>unavailable</strong> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> (and barred under <span class="art-ref" data-art="1759" data-para="2" tabindex="0">Art. 1759, par. 2</span>).</li>
-      </ul>
+        </div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> In a quasi-delict (<span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>) or common carrier action (<span class="art-ref" data-art="1759" tabindex="0">Art. 1759</span>), the victim may sue the employer directly without awaiting criminal conviction or proving employee insolvency, whereas in a criminal case under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>, execution against the employer awaits unsatisfied execution against the convicted employee.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Thus, employer liability is primary under <span class="art-ref" data-art="2180" tabindex="0">Arts. 2180</span> and <span class="art-ref" data-art="1759" tabindex="0">1759</span>, and subsidiary under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">b. Availability of due diligence defense in both instances</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <mark class="hl-prof"><strong>No</strong></mark>, the defense of due diligence in selection and supervision is available only in quasi-delict, not in both instances.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Due diligence in selection and supervision is a statutory defense under <span class="art-ref" data-art="2180" tabindex="0">Article 2180, last paragraph</span> of the Civil Code; it is <strong>unavailable</strong> under <span class="art-ref" data-art="RPC-103" tabindex="0">Article 103 RPC</span> and expressly barred under <span class="art-ref" data-art="1759" data-para="2" tabindex="0">Article 1759, paragraph 2</span> of the Civil Code.</div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> An employer sued in quasi-delict under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> can defeat liability by proving due diligence in both selection and supervision, whereas an employer answerable subsidiarily under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> (or as common carrier under <span class="art-ref" data-art="1759" tabindex="0">Art. 1759</span>) cannot invoke that defense.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Accordingly, due diligence in selection and supervision is available as a defense only in quasi-delict under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>.</div>
+      </div>
     </div>
   </details>
 </div>
@@ -1709,24 +1842,36 @@ details.quiz-card[open] summary {
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q9</span> Conditions for Subsidiary vs. Solidary Employer Liability</div>
   <p><strong>Question IX:</strong> When will an employer: <strong>a.</strong> be subsidiarily liable for the acts or omissions of its employee? <strong>b.</strong> be solidarily liable for the acts or omissions of its employee?</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer (Q9.a&ndash;Q9.b)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answers (Q9.a&ndash;Q9.b)</summary>
     <div class="quiz-ans">
-      <ul>
-        <li><strong>a. Subsidiarily Liable:</strong> Under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>, when:
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">a. When an employer is subsidiarily liable</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> An employer is <mark class="hl-prof"><strong>subsidiarily liable</strong></mark> when civil liability is enforced <em>ex delicto</em> against an industrial employer after the employee&rsquo;s felony conviction and insolvency.</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="RPC-103" tabindex="0">Article 103 of the Revised Penal Code</span>, subsidiary liability attaches when:
           <ul class="enum-list">
-            <li><span class="enum-num">(1)</span> employer is engaged in any kind of industry;</li>
-            <li><span class="enum-num">(2)</span> employee is finally convicted of a felony committed in the discharge of duties; and</li>
-            <li><span class="enum-num">(3)</span> employee is insolvent.</li>
+            <li><span class="enum-num">(1)</span> the employer is engaged in any kind of industry;</li>
+            <li><span class="enum-num">(2)</span> the employee is finally convicted of a felony committed in the discharge of duties; and</li>
+            <li><span class="enum-num">(3)</span> the employee is insolvent.</li>
           </ul>
-        </li>
-        <li><strong>b. Solidarily Liable:</strong> Under <span class="art-ref" data-art="2180,2194" tabindex="0">Arts. 2180 (pars. 4&ndash;5) and 2194</span> (quasi-delict), when:
+        </div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> Upon return of the writ of execution unsatisfied due to the convicted employee&rsquo;s insolvency, the victim may move for subsidiary execution against the employer, without the employer being allowed to plead due diligence.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Therefore, subsidiary liability arises upon concurrence of all three requisites under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>.</div>
+      </div>
+
+      <div class="alac-subq">
+        <div class="alac-subq-hdr">b. When an employer is solidarily liable</div>
+        <div class="alac-block"><span class="alac-tag alac-a">Answer</span> An employer is <mark class="hl-prof"><strong>solidarily liable</strong></mark> when sued under quasi-delict and fails to prove due diligence in selection and supervision (or when present inside a motor vehicle under <span class="art-ref" data-art="2184" data-para="1" tabindex="0">Art. 2184, par. 1</span>).</div>
+        <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under <span class="art-ref" data-art="2180,2194" tabindex="0">Articles 2180 (paragraphs 4&ndash;5) and 2194</span> of the Civil Code, solidary liability attaches when:
           <ul class="enum-list">
-            <li><span class="enum-num">(1)</span> EER exists;</li>
-            <li><span class="enum-num">(2)</span> employee commits a quasi-delict within the scope of assigned tasks; and</li>
-            <li><span class="enum-num">(3)</span> employer fails to prove due diligence in both selection and supervision <em>(and also under <span class="art-ref" data-art="2184" data-para="1" tabindex="0">Art. 2184, par. 1</span> when the employer-owner inside a motor vehicle could have prevented the mishap)</em>.</li>
+            <li><span class="enum-num">(1)</span> an employer-employee relationship exists;</li>
+            <li><span class="enum-num">(2)</span> the employee commits a quasi-delict within the scope of assigned tasks; and</li>
+            <li><span class="enum-num">(3)</span> the employer fails to prove due diligence in both selection and supervision.</li>
           </ul>
-        </li>
-      </ul>
+          Under <span class="art-ref" data-art="2184" data-para="1" tabindex="0">Article 2184, paragraph 1</span>, a vehicle owner inside the motor vehicle is also solidarily liable with the driver if by due diligence he could have prevented the misfortune.
+        </div>
+        <div class="alac-block"><span class="alac-tag alac-app">Application</span> Because liability is direct and solidary under <span class="art-ref" data-art="2180,2194" tabindex="0">Arts. 2180 and 2194</span> (and <span class="art-ref" data-art="2184" tabindex="0">Art. 2184</span>), the injured third party may demand full payment directly from the employer without proving employee insolvency.</div>
+        <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Hence, an employer is solidarily liable in quasi-delict upon concurrence of the <span class="art-ref" data-art="2180,2194" tabindex="0">Arts. 2180 and 2194</span> (or <span class="art-ref" data-art="2184" tabindex="0">Art. 2184, par. 1</span>) requisites.</div>
+      </div>
     </div>
   </details>
 </div>
@@ -1735,9 +1880,12 @@ details.quiz-card[open] summary {
   <div class="prof-block-hdr"><span class="prof-badge">PROF QUIZ 1 &middot; Q10</span> <em>Respondeat Superior</em> vs. Employer&rsquo;s Vicarious Liability</div>
   <p><strong>Question X:</strong> How does <em>respondeat superior</em> compare to an employer&rsquo;s vicarious liability?</p>
   <details class="quiz-card">
-    <summary>Show Bar-Caliber Model Answer (Q10)</summary>
+    <summary>Show ALAC Bar-Caliber Model Answer (Q10)</summary>
     <div class="quiz-ans">
-      <p>Under Anglo-American <em>respondeat superior</em> (&ldquo;let the master answer&rdquo;), the employee&rsquo;s negligence is strictly and conclusively imputed to the employer with <strong>no defense of due diligence</strong> (mirrored in <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> and <span class="art-ref" data-art="1759" tabindex="0">Art. 1759</span>). Under Philippine vicarious liability (<span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>), liability rests on the employer&rsquo;s <mark class="hl-prof"><strong>own rebuttable presumption of negligence</strong> in selection (<em>culpa in eligendo</em>) and supervision (<em>culpa in vigilando</em>)</mark>, which ceases upon proving <em>bonus paterfamilias</em> under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last par.</span></p>
+      <div class="alac-block"><span class="alac-tag alac-a">Answer</span> <em>Respondeat superior</em> imposes <strong>strict, conclusive imputation of employee fault</strong> with no due diligence defense, whereas Philippine vicarious liability under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> is based on the employer&rsquo;s <mark class="hl-prof"><strong>own rebuttable presumption of negligence</strong></mark>.</div>
+      <div class="alac-basis"><span class="alac-tag alac-l">Legal Basis</span> Under Anglo-American <em>respondeat superior</em> (&ldquo;let the master answer&rdquo;), employee negligence is conclusively attributed to the master with <strong>no defense of due diligence</strong> (mirrored in <span class="art-ref" data-art="RPC-103" tabindex="0">Article 103 RPC</span> and <span class="art-ref" data-art="1759" tabindex="0">Article 1759</span>). By contrast, under <span class="art-ref" data-art="2180" tabindex="0">Article 2180, last paragraph</span> of the Civil Code, vicarious liability is anchored on the employer&rsquo;s disputably presumed negligence in selection (<em>culpa in eligendo</em>) and supervision (<em>culpa in vigilando</em>), which ceases upon proof of <em>bonus paterfamilias</em>.</div>
+      <div class="alac-block"><span class="alac-tag alac-app">Application</span> Consequently, an employer sued in quasi-delict under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> may exculpate itself by concrete proof of due diligence in both hiring and supervising, whereas under true <em>respondeat superior</em> (or <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> / <span class="art-ref" data-art="1759" tabindex="0">Art. 1759</span>), due diligence cannot bar liability.</div>
+      <div class="alac-block"><span class="alac-tag alac-c">Conclusion</span> Thus, <em>respondeat superior</em> entails non-rebuttable imputed fault, while Philippine vicarious liability under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> is rebuttable by proof of <em>bonus paterfamilias</em>.</div>
     </div>
   </details>
 </div>
@@ -1757,6 +1905,11 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-strict-liability-nuisance" class="c-navy">4. Strict Liability Foundations, Animals (<span class="art-ref" data-art="2183" tabindex="0">Art. 2183</span>), Falling Objects (<span class="art-ref" data-art="2193" tabindex="0">Art. 2193</span>), Nuisance &amp; Unjust Enrichment (<span class="art-ref" data-art="22" tabindex="0">Art. 22</span>)</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-3-strict-liability">Bar Q&amp;As: Topic 3 &mdash; Strict Liability &rarr;</a>
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-4-nuisance">Topic 4 &mdash; Nuisance &rarr;</a>
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-5-unjust-enrichment">Topic 5 &mdash; Art. 22 Unjust Enrichment &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">4.1 Placement Among the Three Types of Torts &amp; Policy Rationale</h4>
@@ -1952,6 +2105,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-product-service-liability" class="c-navy">5. Product &amp; Service Liability: Six Causes of Action, <span class="art-ref" data-art="2187" tabindex="0">Art. 2187</span> &amp; Consumer Act (<span class="art-ref" data-art="RA7394-97" tabindex="0">R.A. 7394</span>)</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-6-product-service-liability">Bar Q&amp;As: Topic 6 &mdash; Product &amp; Service Liability &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">5.1 The Six Alternative Causes of Action (F&ndash;W&ndash;N&ndash;I&ndash;D&ndash;S)</h4>
@@ -2079,6 +2235,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-human-relations" class="c-navy">6. Human Relations Triad (<span class="art-ref" data-art="19,20,21" tabindex="0">Arts. 19&ndash;21</span>), Abuse of Right &amp; Acts <em>Contra Bonos Mores</em></h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-7-intentional-human-relations">Bar Q&amp;As: Topic 7 &mdash; Human Relations (Arts. 19&ndash;21) &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">6.1 Catch-All Triad: <span class="art-ref" data-art="19" tabindex="0">Article 19</span> + <span class="art-ref" data-art="20" tabindex="0">Article 20</span> / <span class="art-ref" data-art="21" tabindex="0">Article 21</span></h4>
@@ -2222,6 +2381,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-actual-damages" class="c-navy">7. Actual or Compensatory Damages (<span class="art-ref" data-art="2199-2215" tabindex="0">Arts. 2199&ndash;2215</span>)</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-8-damages">Bar Q&amp;As: Topic 8 &mdash; Damages &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">7.1 Foundational Distinctions, Components &amp; Foreseeability Standards</h4>
@@ -2381,6 +2543,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-nominal-moral-damages" class="c-navy">8. Nominal Damages (<span class="art-ref" data-art="2221-2223" tabindex="0">Arts. 2221&ndash;2223</span>) &amp; Moral Damages (<span class="art-ref" data-art="2216-2220" tabindex="0">Arts. 2216&ndash;2220</span>)</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-8-damages">Bar Q&amp;As: Topic 8 &mdash; Damages &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">8.1 Nominal Damages (<span class="art-ref" data-art="2221-2223" tabindex="0">Arts. 2221&ndash;2223</span> &amp; <span class="art-ref" data-art="1157" tabindex="0">Art. 1157</span>)</h4>
@@ -2495,6 +2660,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-temperate-liquidated-damages" class="c-navy">9. Temperate Damages (<span class="art-ref" data-art="2224-2225" tabindex="0">Arts. 2224&ndash;2225</span>) &amp; Liquidated Damages (<span class="art-ref" data-art="2226-2228" tabindex="0">Arts. 2226&ndash;2228</span>)</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-8-damages">Bar Q&amp;As: Topic 8 &mdash; Damages &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <h4 class="c-navy">9.1 Temperate or Moderate Damages (<span class="art-ref" data-art="2224-2225" tabindex="0">Arts. 2224&ndash;2225</span>)</h4>
@@ -2609,6 +2777,9 @@ details.quiz-card[open] summary {
 </div>
 
 <h3 id="sec-exemplary-damages" class="c-navy">10. Exemplary or Corrective Damages (<span class="art-ref" data-art="2229-2235" tabindex="0">Arts. 2229&ndash;2235</span>)</h3>
+<div class="mod-bar-row">
+  <a class="mod-bar-pill" href="torts-and-damages-finals-bar-qa-compilation.html#topic-8-damages">Bar Q&amp;As: Topic 8 &mdash; Damages &rarr;</a>
+</div>
 
 <div class="cram-hide">
   <ul>
@@ -2703,6 +2874,11 @@ details.quiz-card[open] summary {
 
 <!-- ==================== MASTER FINALS CONSOLIDATION ==================== -->
 <h2 class="c-navy" id="master-consolidation">MASTER FINALS CONSOLIDATION: 6-DAMAGES MATRIX &amp; EXAM BANK</h2>
+
+<figure class="img-figure" id="damages-master-table">
+  <img src="images/torts-finals-master-notes/damages-master-table.webp" alt="The Philippine Law on Damages Master Study Matrix (Arts. 2197-2235) with M-E-N-T-A-L Mnemonic covering Actual, Temperate, Nominal, Moral, Liquidated, and Exemplary Damages" />
+  <figcaption><strong>Damages Master Study Matrix (M&ndash;E&ndash;N&ndash;T&ndash;A&ndash;L &middot; <span class="art-ref" data-art="2197-2235" tabindex="0">Arts. 2197&ndash;2235</span>):</strong> Visual master matrix consolidating all six kinds of damages&mdash;nature and statutory purpose, burden of proof, pleading requisites, coexistence and exclusivity locks, and controlling landmark jurisprudence.</figcaption>
+</figure>
 
 <div class="ui-box">
   <h4 class="c-navy" style="margin-top:0;">Master Comparison &amp; Coexistence Matrix (<span class="art-ref" data-art="2197" tabindex="0">Art. 2197</span>)</h4>
