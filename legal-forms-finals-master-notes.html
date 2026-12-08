@@ -687,6 +687,39 @@ blockquote {
   color: #1F2937;
 }
 
+/* Indented Scannable Enumeration Sub-List */
+.enum-list {
+  list-style: none;
+  margin: 0.4rem 0 0.5rem 0.65rem;
+  padding: 0.2rem 0 0.2rem 0.85rem;
+  border-left: 2.5px solid #93C5FD;
+}
+.enum-list > li {
+  margin: 0.24rem 0;
+  padding-left: 0;
+  line-height: 1.52;
+}
+.enum-list > li .enum-num {
+  display: inline-block;
+  font-weight: 800;
+  color: #1E3A8A;
+  margin-right: 0.32rem;
+  min-width: 1.45rem;
+}
+.ui-table td .enum-list {
+  margin: 0.3rem 0 0.2rem 0.25rem;
+  padding-left: 0.65rem;
+  font-size: 0.89rem;
+}
+.ui-el-desc .enum-list {
+  margin: 0.35rem 0 0.2rem 0.2rem;
+  padding-left: 0.75rem;
+  border-left-color: #86EFAC;
+}
+.ui-el-desc .enum-list > li .enum-num {
+  color: #166534;
+}
+
 @media (max-width: 720px) {
   .document-container {
     margin: 0.75rem;
@@ -1311,7 +1344,13 @@ li { margin-bottom: 0.38rem; }
       <div class="summary-subhdr">2. Substantial Doctrinal Digest (Rules, Elements &amp; Exceptions)</div>
       <ul>
         <li><strong>General Rule on Form:</strong> Contracts are binding in whatever form entered into (<span class="art-ref" data-art="1356" tabindex="0">Art. 1356</span>), unless law requires writing for enforceability (<span class="art-ref" data-art="1403" tabindex="0">Art. 1403(2)</span>), public instrument for validity (land donation, immovable partnership), or public instrument + registration to bind third persons/foreclose (<span class="art-ref" data-art="1358,2125" tabindex="0">Arts. 1358, 2125</span>).</li>
-        <li><strong>Mandatory Elements (COC):</strong> (1) Consent (18+ yrs, free from mistake/violence/intimidation/undue influence/fraud); (2) Object (lawful, possible, determinate); (3) Cause (prestation, remunerated benefit, or liberality &mdash; distinct from personal motive).</li>
+        <li><strong>Mandatory Elements (COC):</strong>
+          <ul class="enum-list">
+            <li><span class="enum-num">(1)</span> Consent (18+ yrs, free from mistake/violence/intimidation/undue influence/fraud);</li>
+            <li><span class="enum-num">(2)</span> Object (lawful, possible, determinate);</li>
+            <li><span class="enum-num">(3)</span> Cause (prestation, remunerated benefit, or liberality &mdash; distinct from personal motive).</li>
+          </ul>
+        </li>
         <li><strong>Thumbmark Execution Rule:</strong> Needs &ge; 2 disinterested witnesses + modified Notarial Acknowledgment/Jurat stating party <em>&ldquo;affixed his/her thumbmark.&rdquo;</em></li>
         <li><strong>Ordinary vs. Legal Delay:</strong> Maturity non-performance = ordinary delay only; legal delay (<em>mora</em>) requires judicial/extrajudicial demand unless expressly waived in the contract (<span class="art-ref" data-art="1169" tabindex="0">Art. 1169</span>).</li>
       </ul>
@@ -1683,7 +1722,12 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">1</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Contribution of Immovable Property &mdash; Public Instrument + Signed Inventory (<span class="art-ref" data-art="1771,1773" tabindex="0">Arts. 1771, 1773</span>)</div>
-          <div class="ui-el-desc"><mark class="hl hl-min hl-prof">Whenever immovable property or real rights are contributed (regardless of value), (a) the contract MUST be in a public instrument, AND (b) an inventory of the immovable property signed by the parties MUST be attached</mark>.</div>
+          <div class="ui-el-desc"><mark class="hl hl-min hl-prof">Whenever immovable property or real rights are contributed (regardless of value):</mark>
+            <ul class="enum-list">
+              <li><span class="enum-num">(a)</span> <mark class="hl hl-min hl-prof">the contract MUST be in a public instrument; AND</mark></li>
+              <li><span class="enum-num">(b)</span> <mark class="hl hl-min hl-prof">an inventory of the immovable property signed by the parties MUST be attached.</mark></li>
+            </ul>
+          </div>
         </div>
       </li>
       <li class="ui-el-item">
@@ -2032,7 +2076,14 @@ li { margin-bottom: 0.38rem; }
 
   <div class="cram-hide">
     <h4>A. Nature &amp; Purpose of Conveyancing</h4>
-    <p><mark class="hl hl-min">Conveyancing is the preparation and completion of documents that transfer ownership or create, change, or release rights in property.</mark> Before drafting any deed, verify: (1) title &amp; annotations, (2) identity &amp; legal capacity of parties, (3) marital property regime (spousal consent), (4) authority of any agent/corporate representative, and (5) exact share owned (e.g., an undivided half under <span class="art-ref" data-art="493" tabindex="0">Art. 493</span>).</p>
+    <p><mark class="hl hl-min">Conveyancing is the preparation and completion of documents that transfer ownership or create, change, or release rights in property.</mark> Before drafting any deed, verify:</p>
+    <ul class="enum-list">
+      <li><span class="enum-num">(1)</span> title &amp; annotations;</li>
+      <li><span class="enum-num">(2)</span> identity &amp; legal capacity of parties;</li>
+      <li><span class="enum-num">(3)</span> marital property regime (spousal consent);</li>
+      <li><span class="enum-num">(4)</span> authority of any agent/corporate representative; and</li>
+      <li><span class="enum-num">(5)</span> exact share owned (e.g., an undivided half under <span class="art-ref" data-art="493" tabindex="0">Art. 493</span>).</li>
+    </ul>
     <div class="table-scroll">
       <table class="ui-table">
         <thead>
@@ -2060,7 +2111,18 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">1</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Standard 8-Part Deed Sequence</div>
-          <div class="ui-el-desc">1. Title &rarr; 2. Parties &amp; capacity &rarr; 3. Property &amp; interest &rarr; 4. Operative clause &rarr; 5. Price/consideration &rarr; 6. Delivery, expenses &amp; undertakings &rarr; 7. Signatures of parties &amp; witnesses &rarr; 8. Notarial Acknowledgment.</div>
+          <div class="ui-el-desc">
+            <ul class="enum-list">
+              <li><span class="enum-num">1.</span> Title</li>
+              <li><span class="enum-num">2.</span> Parties &amp; capacity</li>
+              <li><span class="enum-num">3.</span> Property &amp; interest</li>
+              <li><span class="enum-num">4.</span> Operative clause</li>
+              <li><span class="enum-num">5.</span> Price/consideration</li>
+              <li><span class="enum-num">6.</span> Delivery, expenses &amp; undertakings</li>
+              <li><span class="enum-num">7.</span> Signatures of parties &amp; witnesses</li>
+              <li><span class="enum-num">8.</span> Notarial Acknowledgment</li>
+            </ul>
+          </div>
         </div>
       </li>
       <li class="ui-el-item">
@@ -2097,7 +2159,14 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">1</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Three Essential Elements of Sale (<span class="art-ref" data-art="1458,1475" tabindex="0">Arts. 1458, 1475</span>)</div>
-          <div class="ui-el-desc"><mark class="hl hl-min">(a) Consent to transfer ownership in exchange for price; (b) Determinate subject matter; (c) Price certain in money or its equivalent.</mark> Perfected by mere consent; ownership passes upon delivery unless reserved (<span class="art-ref" data-art="1477,1478" tabindex="0">Arts. 1477&ndash;1478</span>).</div>
+          <div class="ui-el-desc">
+            <ul class="enum-list">
+              <li><span class="enum-num">(a)</span> <mark class="hl hl-min">Consent to transfer ownership in exchange for price;</mark></li>
+              <li><span class="enum-num">(b)</span> <mark class="hl hl-min">Determinate subject matter;</mark></li>
+              <li><span class="enum-num">(c)</span> <mark class="hl hl-min">Price certain in money or its equivalent.</mark></li>
+            </ul>
+            Perfected by mere consent; ownership passes upon delivery unless reserved (<span class="art-ref" data-art="1477,1478" tabindex="0">Arts. 1477&ndash;1478</span>).
+          </div>
         </div>
       </li>
       <li class="ui-el-item">
@@ -2117,7 +2186,17 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">3</span>
         <div class="ui-el-content">
           <div class="ui-el-name">7 Mandatory Contents of a Contract to Sell Real Property on Installment</div>
-          <div class="ui-el-desc"><mark class="hl hl-med">(1) Parties, authority &amp; spousal consent; (2) Property &amp; exact interest (TCT/CCT or TD, never call TD a title); (3) Price, down payment &amp; installment schedule; (4) Express reservation of ownership despite early possession; (5) Possession &amp; alteration rules (distinguishing buyer&rsquo;s statutory right to assign under Maceda Law); (6) Default, grace periods &amp; Maceda Law (R.A. 6552) cancellation/cash surrender value; (7) Seller&rsquo;s obligation to execute Deed of Absolute Sale upon full payment + tax/expense allocation.</mark></div>
+          <div class="ui-el-desc">
+            <ul class="enum-list">
+              <li><span class="enum-num">(1)</span> <mark class="hl hl-med">Parties, authority &amp; spousal consent;</mark></li>
+              <li><span class="enum-num">(2)</span> <mark class="hl hl-med">Property &amp; exact interest (TCT/CCT or TD, never call TD a title);</mark></li>
+              <li><span class="enum-num">(3)</span> <mark class="hl hl-med">Price, down payment &amp; installment schedule;</mark></li>
+              <li><span class="enum-num">(4)</span> <mark class="hl hl-med">Express reservation of ownership despite early possession;</mark></li>
+              <li><span class="enum-num">(5)</span> <mark class="hl hl-med">Possession &amp; alteration rules (distinguishing buyer&rsquo;s statutory right to assign under Maceda Law);</mark></li>
+              <li><span class="enum-num">(6)</span> <mark class="hl hl-med">Default, grace periods &amp; Maceda Law (R.A. 6552) cancellation/cash surrender value;</mark></li>
+              <li><span class="enum-num">(7)</span> <mark class="hl hl-med">Seller&rsquo;s obligation to execute Deed of Absolute Sale upon full payment + tax/expense allocation.</mark></li>
+            </ul>
+          </div>
         </div>
       </li>
     </ol>
@@ -2265,7 +2344,15 @@ li { margin-bottom: 0.38rem; }
 
       <div class="summary-subhdr">2. Substantial Doctrinal Digest (Rules, Elements &amp; Exceptions)</div>
       <ul>
-        <li><strong>P.D. 1529 Sec. 112 Registrability Checklist:</strong> Public instrument + 2 signing witnesses + left-margin signatures by parties &amp; witnesses on every page (except foot-signature page) + notarial seal on all pages + Acknowledgment stating page count and parcel count (if &ge; 2 parcels).</li>
+        <li><strong>P.D. 1529 Sec. 112 Registrability Checklist:</strong>
+          <ul class="enum-list">
+            <li><span class="enum-num">1.</span> Public instrument;</li>
+            <li><span class="enum-num">2.</span> 2 signing instrumental witnesses;</li>
+            <li><span class="enum-num">3.</span> Left-margin signatures by parties &amp; witnesses on every page (except foot-signature page);</li>
+            <li><span class="enum-num">4.</span> Notarial seal on all pages;</li>
+            <li><span class="enum-num">5.</span> Acknowledgment stating page count and parcel count (if &ge; 2 parcels).</li>
+          </ul>
+        </li>
         <li><strong>Sale Elements:</strong> Consent to transfer ownership for price + Determinate subject matter + Price certain in money/equivalent.</li>
         <li><strong>Absolute vs. Conditional Sale vs. Contract to Sell:</strong> Absolute = no suspensive condition; Conditional Sale = ownership shifts automatically when condition occurs; Contract to Sell = seller reserves title; full payment is positive suspensive condition requiring subsequent Deed of Absolute Sale.</li>
       </ul>
@@ -2656,7 +2743,14 @@ li { margin-bottom: 0.38rem; }
           </tr>
           <tr>
             <td><strong>Counterclaim &amp; Compulsory Counterclaim</strong><br>(<span class="art-ref" data-art="ROC-6-6,ROC-6-7" tabindex="0">Secs. 6&ndash;7</span>)</td>
-            <td>Claim by defending party against opposing party. <mark class="hl hl-med">Compulsory if:</mark> (1) cognizable by regular courts; (2) arises out of/connected with the subject transaction/occurrence; (3) does not need third parties outside court&rsquo;s jurisdiction; (4) within court&rsquo;s amount &amp; nature jurisdiction.</td>
+            <td>Claim by defending party against opposing party. <mark class="hl hl-med">Compulsory if:</mark>
+              <ul class="enum-list">
+                <li><span class="enum-num">(1)</span> cognizable by regular courts;</li>
+                <li><span class="enum-num">(2)</span> arises out of/connected with the subject transaction/occurrence;</li>
+                <li><span class="enum-num">(3)</span> does not need third parties outside court&rsquo;s jurisdiction;</li>
+                <li><span class="enum-num">(4)</span> within court&rsquo;s amount &amp; nature jurisdiction.</li>
+              </ul>
+            </td>
             <td><mark class="hl hl-min"><strong>RTC Exception:</strong> In an original action before the RTC, counterclaim is compulsory REGARDLESS of amount.</mark> <mark class="hl hl-min">Not raised in same action = BARRED.</mark></td>
           </tr>
           <tr>
@@ -3316,7 +3410,13 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">1</span>
         <div class="ui-el-content">
           <div class="ui-el-name">The Caption (<span class="art-ref" data-art="ROC-7-1" tabindex="0">Rule 7, Sec. 1</span>)</div>
-          <div class="ui-el-desc">Sets forth: (a) <mark class="hl hl-min">Name of the Court</mark> (<mark class="hl hl-prof">verify RTC vs. MTC/MCTC jurisdiction &mdash; assessed value controls real property actions!</mark>); (b) <mark class="hl hl-min">Title of the Action</mark> (ALL parties named in original complaint/petition; first party + <em>et al.</em> suffices in subsequent pleadings; indicate participation e.g. <em>Plaintiff/Defendant</em> or <em>Petitioner/Respondent</em>); (c) <mark class="hl hl-med">Docket Number</mark> (<mark class="hl hl-prof">left blank in initiatory pleadings until assigned: CV, CR, LRC, G.R.</mark>).</div>
+          <div class="ui-el-desc">Sets forth:
+            <ul class="enum-list">
+              <li><span class="enum-num">(a)</span> <mark class="hl hl-min">Name of the Court</mark> (<mark class="hl hl-prof">verify RTC vs. MTC/MCTC jurisdiction &mdash; assessed value controls real property actions!</mark>);</li>
+              <li><span class="enum-num">(b)</span> <mark class="hl hl-min">Title of the Action</mark> (ALL parties named in original complaint/petition; first party + <em>et al.</em> suffices in subsequent pleadings; indicate participation e.g. <em>Plaintiff/Defendant</em> or <em>Petitioner/Respondent</em>);</li>
+              <li><span class="enum-num">(c)</span> <mark class="hl hl-med">Docket Number</mark> (<mark class="hl hl-prof">left blank in initiatory pleadings until assigned: CV, CR, LRC, G.R.</mark>).</li>
+            </ul>
+          </div>
         </div>
       </li>
       <li class="ui-el-item">
@@ -3494,14 +3594,30 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">1</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Four Warranties Certified by Counsel&rsquo;s Signature (<span class="art-ref" data-art="ROC-7-3" tabindex="0">Rule 7, Sec. 3</span>)</div>
-          <div class="ui-el-desc">Certifies counsel read the pleading after reasonable inquiry and that: <mark class="hl hl-med">(1) not for improper purpose (harass/delay/increase cost); (2) warranted by existing law/jurisprudence or non-frivolous argument; (3) factual contentions have evidentiary support (or will have after discovery); (4) denials are warranted on evidence or lack of information</mark>.</div>
+          <div class="ui-el-desc">Certifies counsel read the pleading after reasonable inquiry and that:
+            <ul class="enum-list">
+              <li><span class="enum-num">(1)</span> <mark class="hl hl-med">not for improper purpose (harass/delay/increase cost);</mark></li>
+              <li><span class="enum-num">(2)</span> <mark class="hl hl-med">warranted by existing law/jurisprudence or non-frivolous argument;</mark></li>
+              <li><span class="enum-num">(3)</span> <mark class="hl hl-med">factual contentions have evidentiary support (or will have after discovery);</mark></li>
+              <li><span class="enum-num">(4)</span> <mark class="hl hl-med">denials are warranted on evidence or lack of information.</mark></li>
+            </ul>
+          </div>
         </div>
       </li>
       <li class="ui-el-item">
         <span class="ui-el-num">2</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Six Mandatory Counsel Identifiers in Signature Block</div>
-          <div class="ui-el-desc"><mark class="hl hl-min hl-prof">1. Signature &amp; Address (Rule 7, Sec. 3); 2. Roll of Attorneys No. (B.M. No. 1132); 3. IBP Official Receipt No. &amp; Date (or Lifetime No.); 4. PTR No., Date &amp; Place (LGC); 5. MCLE Compliance No. or Exemption (B.M. No. 1922 &mdash; e.g., 10-yr academe); 6. Mobile No. &amp; Email Address (SC Res. 07-6-5-SC).</mark></div>
+          <div class="ui-el-desc">
+            <ul class="enum-list">
+              <li><span class="enum-num">1.</span> <mark class="hl hl-min hl-prof">Signature &amp; Address (Rule 7, Sec. 3);</mark></li>
+              <li><span class="enum-num">2.</span> <mark class="hl hl-min hl-prof">Roll of Attorneys No. (B.M. No. 1132);</mark></li>
+              <li><span class="enum-num">3.</span> <mark class="hl hl-min hl-prof">IBP Official Receipt No. &amp; Date (or Lifetime No.);</mark></li>
+              <li><span class="enum-num">4.</span> <mark class="hl hl-min hl-prof">PTR No., Date &amp; Place (LGC);</mark></li>
+              <li><span class="enum-num">5.</span> <mark class="hl hl-min hl-prof">MCLE Compliance No. or Exemption (B.M. No. 1922 &mdash; e.g., 10-yr academe);</mark></li>
+              <li><span class="enum-num">6.</span> <mark class="hl hl-min hl-prof">Mobile No. &amp; Email Address (SC Res. 07-6-5-SC).</mark></li>
+            </ul>
+          </div>
         </div>
       </li>
     </ol>
@@ -3520,14 +3636,27 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">1</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Verification Requisites (<span class="art-ref" data-art="ROC-7-4" tabindex="0">Rule 7, Sec. 4</span>)</div>
-          <div class="ui-el-desc">Not required unless specified by law/rule (e.g., NLRC position papers, Rule 65 petitions). Authorized affiant (attach SPA / Secretary&rsquo;s Certificate) attests: <mark class="hl hl-med">(a) true &amp; correct based on personal knowledge or authentic documents; (b) not filed to harass/delay/increase cost; (c) factual allegations have evidentiary support (or after discovery)</mark>. <mark class="hl hl-min hl-prof">Verification based on &ldquo;information and belief&rdquo; or &ldquo;knowledge, information and belief,&rdquo; or lacking verification when required = treated as an UNSIGNED PLEADING.</mark></div>
+          <div class="ui-el-desc">Not required unless specified by law/rule (e.g., NLRC position papers, Rule 65 petitions). Authorized affiant (attach SPA / Secretary&rsquo;s Certificate) attests:
+            <ul class="enum-list">
+              <li><span class="enum-num">(a)</span> <mark class="hl hl-med">true &amp; correct based on personal knowledge or authentic documents;</mark></li>
+              <li><span class="enum-num">(b)</span> <mark class="hl hl-med">not filed to harass/delay/increase cost;</mark></li>
+              <li><span class="enum-num">(c)</span> <mark class="hl hl-med">factual allegations have evidentiary support (or after discovery).</mark></li>
+            </ul>
+            <mark class="hl hl-min hl-prof">Verification based on &ldquo;information and belief&rdquo; or &ldquo;knowledge, information and belief,&rdquo; or lacking verification when required = treated as an UNSIGNED PLEADING.</mark>
+          </div>
         </div>
       </li>
       <li class="ui-el-item">
         <span class="ui-el-num">2</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Certification Against Forum Shopping (CAFS) (<span class="art-ref" data-art="ROC-7-5" tabindex="0">Rule 7, Sec. 5</span>)</div>
-          <div class="ui-el-desc">Mandatory for plaintiff/principal party in initiatory pleadings (attach SPA / Secretary&rsquo;s Certificate if representative signs &mdash; <span class="case-ref" data-case="CASE-BPI" tabindex="0"><em>BPI v. CA</em></span>). Certifies under oath: <mark class="hl hl-min">(a) no prior/pending action involving same issues in any court/tribunal/quasi-judicial agency; (b) complete status if any pending; (c) duty to report within FIVE (5) CALENDAR DAYS if later discovered</mark>.</div>
+          <div class="ui-el-desc">Mandatory for plaintiff/principal party in initiatory pleadings (attach SPA / Secretary&rsquo;s Certificate if representative signs &mdash; <span class="case-ref" data-case="CASE-BPI" tabindex="0"><em>BPI v. CA</em></span>). Certifies under oath:
+            <ul class="enum-list">
+              <li><span class="enum-num">(a)</span> <mark class="hl hl-min">no prior/pending action involving same issues in any court/tribunal/quasi-judicial agency;</mark></li>
+              <li><span class="enum-num">(b)</span> <mark class="hl hl-min">complete status if any pending;</mark></li>
+              <li><span class="enum-num">(c)</span> <mark class="hl hl-min">duty to report within FIVE (5) CALENDAR DAYS if later discovered.</mark></li>
+            </ul>
+          </div>
         </div>
       </li>
       <li class="ui-el-item">
@@ -3541,7 +3670,14 @@ li { margin-bottom: 0.38rem; }
         <span class="ui-el-num">4</span>
         <div class="ui-el-content">
           <div class="ui-el-name">Additional Mandatory Contents (<span class="art-ref" data-art="ROC-7-6" tabindex="0">Rule 7, Sec. 6</span>)</div>
-          <div class="ui-el-desc">Every pleading stating claims or defenses MUST state: <mark class="hl hl-min">(a) Names of witnesses; (b) Summary of intended testimonies + attached Judicial Affidavits (integral part); (c) Documentary and object evidence.</mark> <mark class="hl hl-min hl-prof">Exclusion Rule: ONLY witnesses whose judicial affidavits are attached may be presented at trial, EXCEPT for meritorious reasons (e.g., newly discovered witness).</mark></div>
+          <div class="ui-el-desc">Every pleading stating claims or defenses MUST state:
+            <ul class="enum-list">
+              <li><span class="enum-num">(a)</span> <mark class="hl hl-min">Names of witnesses;</mark></li>
+              <li><span class="enum-num">(b)</span> <mark class="hl hl-min">Summary of intended testimonies + attached Judicial Affidavits (integral part);</mark></li>
+              <li><span class="enum-num">(c)</span> <mark class="hl hl-min">Documentary and object evidence.</mark></li>
+            </ul>
+            <mark class="hl hl-min hl-prof">Exclusion Rule: ONLY witnesses whose judicial affidavits are attached may be presented at trial, EXCEPT for meritorious reasons (e.g., newly discovered witness).</mark>
+          </div>
         </div>
       </li>
     </ol>
@@ -3838,7 +3974,11 @@ li { margin-bottom: 0.38rem; }
       </div>
       <p><strong>Facts:</strong> A Filipino spouse who obtained an absolute divorce decree in Hong Kong petitioned the RTC for judicial recognition of foreign divorce. The RTC denied the petition; instead of appealing, she filed a Rule 65 petition for certiorari. She also failed to sufficiently allege and prove Hong Kong law and her husband&rsquo;s foreign nationality at the time of divorce.</p>
       <p><strong>Issue:</strong> Whether the petition properly stated and proved the ultimate facts required for recognition of foreign divorce, and whether Rule 65 was proper.</p>
-      <p><strong>Ruling &amp; Legal Forms Takeaway:</strong> Although a Filipino-initiated foreign divorce is recognizable under Art. 26(2) Family Code (<em>Republic v. Manalo</em>), the denial was upheld: (1) a pleading must state and prove essential ultimate facts &mdash; here, the alien spouse&rsquo;s nationality and the applicable foreign law; and (2) Rule 65 certiorari cannot substitute for a lost ordinary appeal.</p>
+      <p><strong>Ruling &amp; Legal Forms Takeaway:</strong> Although a Filipino-initiated foreign divorce is recognizable under Art. 26(2) Family Code (<em>Republic v. Manalo</em>), the denial was upheld:</p>
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> a pleading must state and prove essential ultimate facts &mdash; here, the alien spouse&rsquo;s nationality and the applicable foreign law; and</li>
+        <li><span class="enum-num">(2)</span> Rule 65 certiorari cannot substitute for a lost ordinary appeal.</li>
+      </ul>
     </div>
 
     <div class="case-digest-card" id="case-uy">

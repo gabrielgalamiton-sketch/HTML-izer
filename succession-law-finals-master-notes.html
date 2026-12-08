@@ -610,6 +610,39 @@ blockquote {
   color: #1F2937;
 }
 
+/* Indented Scannable Enumeration Sub-List */
+.enum-list {
+  list-style: none;
+  margin: 0.4rem 0 0.5rem 0.65rem;
+  padding: 0.2rem 0 0.2rem 0.85rem;
+  border-left: 2.5px solid #93C5FD;
+}
+.enum-list > li {
+  margin: 0.24rem 0;
+  padding-left: 0;
+  line-height: 1.52;
+}
+.enum-list > li .enum-num {
+  display: inline-block;
+  font-weight: 800;
+  color: #1E3A8A;
+  margin-right: 0.32rem;
+  min-width: 1.45rem;
+}
+.ui-table td .enum-list {
+  margin: 0.3rem 0 0.2rem 0.25rem;
+  padding-left: 0.65rem;
+  font-size: 0.89rem;
+}
+.ui-el-desc .enum-list {
+  margin: 0.35rem 0 0.2rem 0.2rem;
+  padding-left: 0.75rem;
+  border-left-color: #86EFAC;
+}
+.ui-el-desc .enum-list > li .enum-num {
+  color: #166534;
+}
+
 @media (max-width: 720px) {
   .document-container {
     margin: 0.75rem;
@@ -1652,7 +1685,14 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 
   <div class="ui-box" id="big-picture-map">
     <h4 class="c-navy" style="margin-top:0;">Big-Picture Subject Map: From Death (<span class="art-ref" data-art="777" tabindex="0">Art. 777</span>) to Final Distribution (<span class="art-ref" data-art="1105" tabindex="0">Art. 1105</span>)</h4>
-    <p style="margin-bottom:0.75rem; font-size:0.92rem; color:#334155;">Succession Law moves in a strict <strong>five-stage pipeline</strong>. Whenever you read a Finals problem, trace the estate in exact sequence: (1) identify whether death opened <em>testate</em>, <em>intestate</em>, or <em>mixed</em> succession; (2) check who is barred by <em>disinheritance</em>, <em>incapacity</em>, or <em>unworthiness</em>; (3) resolve any resulting vacancies via the <em>R-I-P Matrix</em> and verify <em>acceptance/repudiation</em>; (4) run <em>collation</em> math to protect compulsory legitimes; and (5) execute <em>partition</em> and cure any post-partition defects.</p>
+    <p style="margin-bottom:0.45rem; font-size:0.92rem; color:#334155;">Succession Law moves in a strict <strong>five-stage pipeline</strong>. Whenever you read a Finals problem, trace the estate in exact sequence:</p>
+    <ul class="enum-list" style="margin-bottom:0.75rem; font-size:0.92rem; color:#334155;">
+      <li><span class="enum-num">(1)</span> identify whether death opened <em>testate</em>, <em>intestate</em>, or <em>mixed</em> succession;</li>
+      <li><span class="enum-num">(2)</span> check who is barred by <em>disinheritance</em>, <em>incapacity</em>, or <em>unworthiness</em>;</li>
+      <li><span class="enum-num">(3)</span> resolve any resulting vacancies via the <em>R-I-P Matrix</em> and verify <em>acceptance/repudiation</em>;</li>
+      <li><span class="enum-num">(4)</span> run <em>collation</em> math to protect compulsory legitimes; and</li>
+      <li><span class="enum-num">(5)</span> execute <em>partition</em> and cure any post-partition defects.</li>
+    </ul>
     <div class="ui-grid" style="margin-top:0.75rem;">
       <div class="ui-col">
         <div class="ui-num c-navy">1</div>
@@ -1694,7 +1734,15 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
     <div class="prof-alert" style="margin:0.75rem 0 1rem 0;">
       <div class="prof-alert-hdr">WHY FRACTIONS CHANGE: TESTATE LEGITIMES VS. INTESTATE SHARES</div>
       <p style="font-size:0.89rem; margin-bottom:0.45rem;"><strong><mark class="hl hl-min hl-prof">Yes, the fractions change significantly between Testate and Intestate Succession!</mark></strong> In <strong>Testate Succession</strong> (<span class="art-ref" data-art="888-903" tabindex="0">Arts. 888&ndash;903</span>), the law reserves only a protected minimum floor (<strong>Legitime</strong>) and leaves a <strong>Disposable Free Portion</strong> for the testator&rsquo;s will. In <strong>Intestate Succession</strong> (<span class="art-ref" data-art="978-1014" tabindex="0">Arts. 978&ndash;1014</span>), there is <strong>NO Free Portion</strong>, so <mark class="hl hl-min hl-prof"><strong>100% of the estate</strong> must be exhausted</mark>&mdash;causing several heirs&rsquo; shares to expand automatically.</p>
-      <p style="font-size:0.86rem; margin-bottom:0;"><strong>Top 6 Shifts to Memorize:</strong> (1) <strong>1 LC + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="996" tabindex="0">Art. 996</span>); (2) <strong>LP + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="997" tabindex="0">Art. 997</span> &mdash; <em>Spouses Cruz</em>); (3) <strong>LP + IC:</strong> IC doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="991" tabindex="0">Art. 991</span>); (4) <strong>LP + IC + SS:</strong> SS doubles <span class="c-rust">1/8 &rarr; <strong>1/4</strong></span> (<span class="art-ref" data-art="1000" tabindex="0">Art. 1000</span> &mdash; <em>Sarah</em> hypo); (5) <strong>IC + SS:</strong> both expand <span class="c-rust">1/3 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="998" tabindex="0">Art. 998</span>); (6) <strong>Solo Heir (LC, LP, IC, IP, or SS):</strong> expands <span class="c-rust">1/2 &rarr; <strong>100%</strong></span> (and <span class="art-ref" data-art="900" tabindex="0">Art. 900</span>&rsquo;s 1/3 <em>articulo mortis</em> cut applies ONLY in testacy, never intestacy!).</p>
+      <p style="font-size:0.86rem; margin-bottom:0.3rem;"><strong>Top 6 Shifts to Memorize:</strong></p>
+      <ul class="enum-list" style="font-size:0.86rem; margin-bottom:0;">
+        <li><span class="enum-num">(1)</span> <strong>1 LC + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="996" tabindex="0">Art. 996</span>);</li>
+        <li><span class="enum-num">(2)</span> <strong>LP + SS:</strong> SS doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="997" tabindex="0">Art. 997</span> &mdash; <em>Spouses Cruz</em>);</li>
+        <li><span class="enum-num">(3)</span> <strong>LP + IC:</strong> IC doubles <span class="c-rust">1/4 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="991" tabindex="0">Art. 991</span>);</li>
+        <li><span class="enum-num">(4)</span> <strong>LP + IC + SS:</strong> SS doubles <span class="c-rust">1/8 &rarr; <strong>1/4</strong></span> (<span class="art-ref" data-art="1000" tabindex="0">Art. 1000</span> &mdash; <em>Sarah</em> hypo);</li>
+        <li><span class="enum-num">(5)</span> <strong>IC + SS:</strong> both expand <span class="c-rust">1/3 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="998" tabindex="0">Art. 998</span>);</li>
+        <li><span class="enum-num">(6)</span> <strong>Solo Heir (LC, LP, IC, IP, or SS):</strong> expands <span class="c-rust">1/2 &rarr; <strong>100%</strong></span> (and <span class="art-ref" data-art="900" tabindex="0">Art. 900</span>&rsquo;s 1/3 <em>articulo mortis</em> cut applies ONLY in testacy, never intestacy!).</li>
+      </ul>
     </div>
     <section id="fractions-mastery" class="fm-root" aria-label="Succession Law: Master the Fractions">
       <div class="fm-hero">
@@ -2196,7 +2244,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
         <tr><td><strong>Ownership Matrix</strong></td><td><span class="art-ref" data-art="929-933" tabindex="0">Arts. 929&ndash;933</span></td><td>Testator owns part (<span class="art-ref" data-art="929" tabindex="0">929</span>): limited to testator&rsquo;s share. Stranger&rsquo;s thing (<span class="art-ref" data-art="930-931" tabindex="0">930&ndash;931</span>): void if testator thought he owned it; valid if testator knew (estate acquires or pays value). Already owned by legatee (<span class="art-ref" data-art="932" tabindex="0">932</span>): ineffective.</td></tr>
         <tr><td><strong>Specific vs. Generic</strong></td><td><span class="art-ref" data-art="941,947-949" tabindex="0">Arts. 941, 947&ndash;949</span></td><td>Specific thing vests at death with fruits from death; generic personalty valid even if none in estate (<span class="art-ref" data-art="941" tabindex="0">941</span>); generic realty valid ONLY if one exists in estate.</td></tr>
         <tr><td><strong><span class="art-ref" data-art="911" tabindex="0">Art. 911</span> vs. <span class="art-ref" data-art="950" tabindex="0">Art. 950</span> Reduction</strong></td><td><span class="art-ref" data-art="911,950" tabindex="0">Arts. 911 vs. 950</span></td><td>Use <span class="art-ref" data-art="911" tabindex="0">Art. 911</span> when reducing to protect <em>compulsory legitimes</em> (donations <em>inter vivos</em> preferred; preferred legacies next; pro rata). Use <span class="art-ref" data-art="950" tabindex="0">Art. 950</span> when NO compulsory heirs/donations exist (Remuneratory &rarr; Preferential &rarr; Support &rarr; Education &rarr; Specific &rarr; Pro Rata).</td></tr>
-        <tr><td><strong>Revocation by Law</strong></td><td><span class="art-ref" data-art="957" tabindex="0">Art. 957</span></td><td>Legacy/devise is impliedly revoked by (1) transformation, (2) alienation (unless annulled, <span class="case-ref" data-case="CASE-FERNANDEZ-DIMAGIBA" tabindex="0"><em>Fernandez v. Dimagiba</em></span>), or (3) total loss.</td></tr>
+        <tr><td><strong>Revocation by Law</strong></td><td><span class="art-ref" data-art="957" tabindex="0">Art. 957</span></td><td>Legacy/devise is impliedly revoked by:
+          <ul class="enum-list">
+            <li><span class="enum-num">(1)</span> transformation;</li>
+            <li><span class="enum-num">(2)</span> alienation (unless annulled, <span class="case-ref" data-case="CASE-FERNANDEZ-DIMAGIBA" tabindex="0"><em>Fernandez v. Dimagiba</em></span>); or</li>
+            <li><span class="enum-num">(3)</span> total loss.</li>
+          </ul>
+        </td></tr>
       </tbody>
     </table>
   </div>
@@ -2438,7 +2492,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 
 
 <div class="cram-hide">
-  <p><strong>Mixed Succession &amp; Rule on Charging Legacies (&#8369;120M &ldquo;Friend Sarah&rdquo; Problem):</strong> When a will grants a legacy (e.g., &#8369;10M to Friend Sarah) and leaves the rest of a &#8369;120M estate undisposed, <mark class="hl hl-min hl-prof">NEVER deduct the legacy from the top</mark> (&#8369;120M &minus; &#8369;10M = &#8369;110M). Instead: (1) compute each heir&rsquo;s <em>statutory legitime</em>; (2) compute each heir&rsquo;s <em>theoretical intestate share</em> on the full &#8369;120M; and (3) <mark class="hl hl-min hl-prof">charge the legacy exclusively against the heir whose intestate share exceeds his legitime</mark>. Thus, with LP (Leg: &#8369;60M = IS: &#8369;60M), IC (Leg: &#8369;30M = IS: &#8369;30M), and Wife W (Leg: &#8369;15M vs. IS: &#8369;30M), <strong>W has a +&#8369;15M excess</strong>&mdash;so the &#8369;10M legacy is deducted solely from W (leaving W &#8369;20M &gt; &#8369;15M legitime)!</p>
+  <p><strong>Mixed Succession &amp; Rule on Charging Legacies (&#8369;120M &ldquo;Friend Sarah&rdquo; Problem):</strong> When a will grants a legacy (e.g., &#8369;10M to Friend Sarah) and leaves the rest of a &#8369;120M estate undisposed, <mark class="hl hl-min hl-prof">NEVER deduct the legacy from the top</mark> (&#8369;120M &minus; &#8369;10M = &#8369;110M). Instead:</p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> compute each heir&rsquo;s <em>statutory legitime</em>;</li>
+    <li><span class="enum-num">(2)</span> compute each heir&rsquo;s <em>theoretical intestate share</em> on the full &#8369;120M; and</li>
+    <li><span class="enum-num">(3)</span> <mark class="hl hl-min hl-prof">charge the legacy exclusively against the heir whose intestate share exceeds his legitime</mark>.</li>
+  </ul>
+  <p>Thus, with LP (Leg: &#8369;60M = IS: &#8369;60M), IC (Leg: &#8369;30M = IS: &#8369;30M), and Wife W (Leg: &#8369;15M vs. IS: &#8369;30M), <strong>W has a +&#8369;15M excess</strong>&mdash;so the &#8369;10M legacy is deducted solely from W (leaving W &#8369;20M &gt; &#8369;15M legitime)!</p>
 </div>
 <figure class="img-figure">
   <img src="images/succession-law-finals-master-notes/14-mixed-succession-sarah-10m-legacy.jpg" alt="LP and IC receive exactly their legitimes. W’s ₱30 million intestate share exceeds her ₱15 million legitime, so she receives ₱20 million after Sarah’s ₱10 million legacy." />
@@ -2740,7 +2800,14 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
         <li><strong>Intrauterine life &lt; 7 months:</strong> Must survive at least <strong>24 hours</strong> after complete delivery; if it dies within 24 hours, it is deemed never born (&#8369;0).</li>
       </ol>
     </li>
-    <li><strong>Non-Natural Entities (<span class="art-ref" data-art="1026,1029,1030" tabindex="0">Arts. 1026, 1029, 1030</span>):</strong> Juridical persons may inherit; three non-juridical beneficiaries are also valid&mdash;(1) associations for religious, scientific, cultural, educational, or charitable public interest (<span class="art-ref" data-art="1026" tabindex="0">Art. 1026</span>); (2) prayers/pious works for the soul (<span class="art-ref" data-art="1029" tabindex="0">Art. 1029</span>); and (3) the poor (<span class="art-ref" data-art="1030" tabindex="0">Art. 1030</span>). In <span class="case-ref" data-case="CASE-RIGOR" tabindex="0"><em>Parish Priest of Victoria v. Rigor</em></span>, a devise to the &ldquo;nearest male relative who would study for the priesthood&rdquo; failed because no such relative existed at the moment of death (<span class="art-ref" data-art="1025" tabindex="0">Art. 1025</span>).</li>
+    <li><strong>Non-Natural Entities (<span class="art-ref" data-art="1026,1029,1030" tabindex="0">Arts. 1026, 1029, 1030</span>):</strong> Juridical persons may inherit; three non-juridical beneficiaries are also valid:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> associations for religious, scientific, cultural, educational, or charitable public interest (<span class="art-ref" data-art="1026" tabindex="0">Art. 1026</span>);</li>
+        <li><span class="enum-num">(2)</span> prayers/pious works for the soul (<span class="art-ref" data-art="1029" tabindex="0">Art. 1029</span>); and</li>
+        <li><span class="enum-num">(3)</span> the poor (<span class="art-ref" data-art="1030" tabindex="0">Art. 1030</span>).</li>
+      </ul>
+      In <span class="case-ref" data-case="CASE-RIGOR" tabindex="0"><em>Parish Priest of Victoria v. Rigor</em></span>, a devise to the &ldquo;nearest male relative who would study for the priesthood&rdquo; failed because no such relative existed at the moment of death (<span class="art-ref" data-art="1025" tabindex="0">Art. 1025</span>).
+    </li>
     <li><strong>Simultaneous Death (<span class="art-ref" data-art="43" tabindex="0">Art. 43</span>):</strong> When two persons called to succeed each other die without proof of who died first, they are presumed to have died simultaneously and <mark class="hl hl-min hl-prof">no transmission of rights occurs from one to the other</mark>. <mark class="hl hl-min hl-prof">CRUCIAL RULE: <span class="art-ref" data-art="43" tabindex="0">Art. 43</span> does NOT bar Representation!</mark> Son S&rsquo;s children (GC1, GC2) still represent S to inherit directly from Grandfather F (<span class="art-ref" data-art="971" tabindex="0">Art. 971</span>).</li>
   </ul>
 </div>
@@ -2825,7 +2892,12 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
     </li>
   </ol>
   <div class="ui-elements-foot">
-    <strong>3 Absolute Limitations:</strong> (1) Applies <strong>ONLY to Testacy</strong> (zero effect in Intestacy); (2) <span class="c-rust"><strong><u>NEVER affects the Legitime</u></strong></span> (only Free Portion); (3) Inapplicable to wills executed <strong>prior</strong> to the last illness/relationship.
+    <strong>3 Absolute Limitations:</strong>
+    <ul class="enum-list">
+      <li><span class="enum-num">(1)</span> Applies <strong>ONLY to Testacy</strong> (zero effect in Intestacy);</li>
+      <li><span class="enum-num">(2)</span> <span class="c-rust"><strong><u>NEVER affects the Legitime</u></strong></span> (only Free Portion);</li>
+      <li><span class="enum-num">(3)</span> Inapplicable to wills executed <strong>prior</strong> to the last illness/relationship.</li>
+    </ul>
   </div>
 </div>
 
@@ -2842,7 +2914,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 
 <div class="cram-hide">
   <ul>
-    <li><strong>Public Morality (<span class="art-ref" data-art="1028,739" tabindex="0">Arts. 1028 &amp; 739</span>):</strong> Void testamentary dispositions: (1) between persons guilty of adultery/concubinage at will execution (<mark class="hl hl-med">no criminal conviction required</mark>&mdash;preponderance of evidence suffices); (2) between persons found guilty of the same criminal offense in consideration thereof; and (3) to a public officer (or spouse/descendants/ascendants) by reason of his office.</li>
+    <li><strong>Public Morality (<span class="art-ref" data-art="1028,739" tabindex="0">Arts. 1028 &amp; 739</span>):</strong> Void testamentary dispositions:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> between persons guilty of adultery/concubinage at will execution (<mark class="hl hl-med">no criminal conviction required</mark>&mdash;preponderance of evidence suffices);</li>
+        <li><span class="enum-num">(2)</span> between persons found guilty of the same criminal offense in consideration thereof; and</li>
+        <li><span class="enum-num">(3)</span> to a public officer (or spouse/descendants/ascendants) by reason of his office.</li>
+      </ul>
+    </li>
     <li><strong>Prayers &amp; Pious Works for the Soul (<span class="art-ref" data-art="1029" tabindex="0">Art. 1029</span>):</strong> If left <em>in general terms without specifying application</em>, it splits <mark class="hl hl-min hl-prof">50% to the testator&rsquo;s church/denomination and 50% to the State</mark>. <mark class="hl hl-prof">If the testator expressly specifies the churches, masses, and dates (e.g., St. Anthony&rsquo;s Bustillos, Baclaran, St. Jude, Quiapo), <span class="art-ref" data-art="1029" tabindex="0">Art. 1029</span> does NOT apply&mdash;100% goes to the churches (State gets &#8369;0)!</mark></li>
   </ul>
 </div>
@@ -2855,7 +2933,17 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 <h4 class="c-navy" id="mod-4-unworthiness">D. Incapacity by Unworthiness (<span class="art-ref" data-art="1032-1040" tabindex="0">Arts. 1032&ndash;1040</span>), Paradox of <span class="art-ref" data-art="1032" data-para="5" tabindex="0">Art. 1032(5)</span> &amp; Pardon vs. Reconciliation</h4>
 
 <div class="cram-hide">
-  <p>Unlike <span class="art-ref" data-art="1027" tabindex="0">Art. 1027</span>, <mark class="hl hl-min hl-prof">unworthiness under <span class="art-ref" data-art="1032" tabindex="0">Art. 1032</span> operates automatically across BOTH testate and intestate succession and forfeits even the legitime</mark> (though descendants of an unworthy child/descendant represent him in the legitime/intestacy under <span class="art-ref" data-art="1035" tabindex="0">Art. 1035</span>). The 8 grounds cover: (1) parental abandonment/immorality, (2) convicted attempt on life, (3) groundless accusation 6+ yrs, (4) failure to report violent death within 1 month (largely inoperative in PH), (5) conviction of adultery/concubinage with testator&rsquo;s spouse, (6) coercing/defrauding will, (7) preventing/concealing/altering will, and (8) forging/falsifying a will.</p>
+  <p>Unlike <span class="art-ref" data-art="1027" tabindex="0">Art. 1027</span>, <mark class="hl hl-min hl-prof">unworthiness under <span class="art-ref" data-art="1032" tabindex="0">Art. 1032</span> operates automatically across BOTH testate and intestate succession and forfeits even the legitime</mark> (though descendants of an unworthy child/descendant represent him in the legitime/intestacy under <span class="art-ref" data-art="1035" tabindex="0">Art. 1035</span>). The 8 grounds cover:</p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> parental abandonment/immorality;</li>
+    <li><span class="enum-num">(2)</span> convicted attempt on life;</li>
+    <li><span class="enum-num">(3)</span> groundless accusation 6+ yrs;</li>
+    <li><span class="enum-num">(4)</span> failure to report violent death within 1 month (largely inoperative in PH);</li>
+    <li><span class="enum-num">(5)</span> conviction of adultery/concubinage with testator&rsquo;s spouse;</li>
+    <li><span class="enum-num">(6)</span> coercing/defrauding will;</li>
+    <li><span class="enum-num">(7)</span> preventing/concealing/altering will; and</li>
+    <li><span class="enum-num">(8)</span> forging/falsifying a will.</li>
+  </ul>
   <blockquote>
     <strong>THE ART. 1032(5) PARADOX:</strong> Husband X catches Wife W and Brother B in adultery; both are convicted; X dies intestate. Who inherits? <mark class="hl hl-min hl-prof"><strong>Wife W inherits 100%, Brother B gets &#8369;0!</strong></mark> <span class="art-ref" data-art="1032" data-para="5" tabindex="0">Art. 1032(5)</span> renders unworthy only the person convicted of adultery <em>&ldquo;with the spouse of the testator&rdquo;</em> (Brother B), NOT the unfaithful spouse herself! Unless X obtained legal separation (<span class="art-ref" data-art="FC-63" tabindex="0">FC Art. 63[4]</span>) or disinherited W in a will (<span class="art-ref" data-art="921" data-para="4" tabindex="0">Art. 921[4]</span>), W remains capacitated in intestacy!
   </blockquote>
@@ -2996,8 +3084,20 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 <div class="cram-hide">
   <ul>
     <li><strong>Express Acceptance (<span class="art-ref" data-art="1049" tabindex="0">Art. 1049</span>):</strong> Must be in a <strong>public or private document</strong> (oral acceptance alone is not express acceptance, though conduct may establish tacit acceptance).</li>
-    <li><strong>Tacit Acceptance vs. Preservation (<span class="art-ref" data-art="1049-1050" tabindex="0">Arts. 1049&ndash;1050</span>):</strong> Acts of mere preservation/provisional administration (repairing a leaking roof, collecting rent for the estate) do NOT imply acceptance. Conversely, acts of ownership DO! Under <span class="art-ref" data-art="1050" tabindex="0">Art. 1050</span>, <mark class="hl hl-min hl-prof">the &ldquo;fake waiver&rdquo; is deemed TACIT ACCEPTANCE</mark>: (1) selling/donating/assigning rights (<span class="case-ref" data-case="CASE-IGNACIO" tabindex="0"><em>Ignacio v. Martinez</em></span>); (2) <span class="c-rust"><strong><u>renouncing even gratuitously in favor of ONE or selected co-heirs</u></strong></span> (e.g., &ldquo;I waive in favor of sister B&rdquo;); or (3) renouncing for a price to all co-heirs.</li>
-    <li><strong>Strict Formalities of True Repudiation (<span class="art-ref" data-art="1051" tabindex="0">Art. 1051</span>):</strong> Must be <em>indiscriminate</em> (benefiting all co-heirs who take by accretion) AND made exclusively via: (1) a <strong>public</strong> instrument (notarized), (2) an <strong>authentic</strong> instrument (indisputable genuine writing), OR (3) a <strong>petition presented to the court</strong> having jurisdiction over the testamentary/intestate proceedings.</li>
+    <li><strong>Tacit Acceptance vs. Preservation (<span class="art-ref" data-art="1049-1050" tabindex="0">Arts. 1049&ndash;1050</span>):</strong> Acts of mere preservation/provisional administration (repairing a leaking roof, collecting rent for the estate) do NOT imply acceptance. Conversely, acts of ownership DO! Under <span class="art-ref" data-art="1050" tabindex="0">Art. 1050</span>, <mark class="hl hl-min hl-prof">the &ldquo;fake waiver&rdquo; is deemed TACIT ACCEPTANCE</mark>:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> selling/donating/assigning rights (<span class="case-ref" data-case="CASE-IGNACIO" tabindex="0"><em>Ignacio v. Martinez</em></span>);</li>
+        <li><span class="enum-num">(2)</span> <span class="c-rust"><strong><u>renouncing even gratuitously in favor of ONE or selected co-heirs</u></strong></span> (e.g., &ldquo;I waive in favor of sister B&rdquo;); or</li>
+        <li><span class="enum-num">(3)</span> renouncing for a price to all co-heirs.</li>
+      </ul>
+    </li>
+    <li><strong>Strict Formalities of True Repudiation (<span class="art-ref" data-art="1051" tabindex="0">Art. 1051</span>):</strong> Must be <em>indiscriminate</em> (benefiting all co-heirs who take by accretion) AND made exclusively via:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> a <strong>public</strong> instrument (notarized);</li>
+        <li><span class="enum-num">(2)</span> an <strong>authentic</strong> instrument (indisputable genuine writing); OR</li>
+        <li><span class="enum-num">(3)</span> a <strong>petition presented to the court</strong> having jurisdiction over the testamentary/intestate proceedings.</li>
+      </ul>
+    </li>
     <li><strong>The 30-Day Deemed Acceptance Rule (<span class="art-ref" data-art="1057" tabindex="0">Art. 1057</span>):</strong> Within <strong>30 days after the court has issued an order for the distribution of the estate</strong> (<span class="c-rust"><strong><u>NOT 30 days from decedent&rsquo;s death!</u></strong></span>), the heirs, devisees, and legatees shall signify to the court whether they accept or repudiate; if they do not, they are <strong>deemed to have accepted</strong>.</li>
   </ul>
 </div>
@@ -3168,7 +3268,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 <div class="cram-hide">
   <p><strong>Special Nov 23 Collation &amp; Imputation Matrix:</strong></p>
   <ol>
-    <li><strong>Tertiary / Professional / Post-Graduate Education (<span class="art-ref" data-art="1068" tabindex="0">Art. 1068</span>):</strong> Added to THE and <mark class="hl hl-min hl-prof">charged to the FREE PORTION by default</mark>. Charged to the child&rsquo;s <strong>legitime</strong> ONLY if: (a) parents expressly so provide; OR (b) they impair the legitime of other compulsory heirs. When collated to legitime, deduct living-at-home expenses (presumptively <strong>50%</strong> under <span class="case-ref" data-case="CASE-ADAN-CASILI" tabindex="0"><em>Adan v. Casili</em></span>). Post-graduation clinic/law library setup outlays fall under <span class="art-ref" data-art="1061" tabindex="0">Art. 1061</span>.</li>
+    <li><strong>Tertiary / Professional / Post-Graduate Education (<span class="art-ref" data-art="1068" tabindex="0">Art. 1068</span>):</strong> Added to THE and <mark class="hl hl-min hl-prof">charged to the FREE PORTION by default</mark>. Charged to the child&rsquo;s <strong>legitime</strong> ONLY if:
+      <ul class="enum-list">
+        <li><span class="enum-num">(a)</span> parents expressly so provide; OR</li>
+        <li><span class="enum-num">(b)</span> they impair the legitime of other compulsory heirs.</li>
+      </ul>
+      When collated to legitime, deduct living-at-home expenses (presumptively <strong>50%</strong> under <span class="case-ref" data-case="CASE-ADAN-CASILI" tabindex="0"><em>Adan v. Casili</em></span>). Post-graduation clinic/law library setup outlays fall under <span class="art-ref" data-art="1061" tabindex="0">Art. 1061</span>.
+    </li>
     <li><strong>Debts, Election Campaigns, Fines &amp; Minor&rsquo;s Civil Liabilities (<span class="art-ref" data-art="1069" tabindex="0">Art. 1069</span>):</strong> <mark class="hl hl-min hl-prof">Added to THE and charged directly to the child&rsquo;s LEGITIME.</mark> Nov 23 Recitation (Ms. Pita &amp; Mr. Ventura): Both a <strong>&#8369;5,000,000 campaign contribution</strong> AND civil indemnities/fines paid by a parent subsidiarily liable for a minor child&rsquo;s tort are collationable to the child&rsquo;s legitime! (Distinguish parent paying as guarantor/lender = ordinary debt surviving repudiation).</li>
     <li><strong>Donations to Son-in-Law / Daughter-in-Law (<span class="art-ref" data-art="1066" tabindex="0">Art. 1066</span>):</strong> Recited by Mr. Dumawa: A child-in-law is a <strong>stranger</strong>&mdash;added to THE and <mark class="hl hl-min hl-prof">charged to the FREE PORTION</mark> (0% to the child-spouse). If given <em>jointly</em> to child and spouse, 1/2 is charged to the child&rsquo;s legitime and 1/2 to the Free Portion.</li>
     <li><strong>Grandchildren &amp; Representation (<span class="art-ref" data-art="1064" tabindex="0">Art. 1064</span>) + Valuation (<span class="art-ref" data-art="1071" tabindex="0">Art. 1071</span>):</strong>
@@ -3191,7 +3297,16 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 
 <div class="ui-box" style="border-left:4px solid #2563EB;">
   <h4 class="c-navy" style="margin-top:0;">Nov 23 Problem 1: Mixed Lifetime Dispositions (<span class="art-ref" data-art="1066-1071" tabindex="0">Arts. 1066&ndash;1071</span>)</h4>
-  <p style="font-size:0.89rem; color:#334155;"><strong>Facts:</strong> X has 4 legitimate children (<strong>A, B, C, D</strong>), daughter-in-law <strong>W</strong> (D&rsquo;s wife), and grandson <strong>E</strong> (B&rsquo;s son). Lifetime outlays: (1) &#8369;300k A&rsquo;s hospitalization; (2) &#8369;30k B&rsquo;s election campaign; (3) &#8369;10k ring to E; (4) &#8369;20k bracelet to W (now &#8369;200k); (5) &#8369;40k wedding jewelry to D; (6) &#8369;10k C&rsquo;s college education. Will institutes A, B, C, D equally. Gross Estate = &#8369;1,000,000; Debts = &#8369;500,000.</p>
+  <p style="font-size:0.89rem; color:#334155;"><strong>Facts:</strong> X has 4 legitimate children (<strong>A, B, C, D</strong>), daughter-in-law <strong>W</strong> (D&rsquo;s wife), and grandson <strong>E</strong> (B&rsquo;s son). Lifetime outlays:</p>
+  <ul class="enum-list" style="font-size:0.89rem; color:#334155;">
+    <li><span class="enum-num">(1)</span> &#8369;300k A&rsquo;s hospitalization;</li>
+    <li><span class="enum-num">(2)</span> &#8369;30k B&rsquo;s election campaign;</li>
+    <li><span class="enum-num">(3)</span> &#8369;10k ring to E;</li>
+    <li><span class="enum-num">(4)</span> &#8369;20k bracelet to W (now &#8369;200k);</li>
+    <li><span class="enum-num">(5)</span> &#8369;40k wedding jewelry to D;</li>
+    <li><span class="enum-num">(6)</span> &#8369;10k C&rsquo;s college education.</li>
+  </ul>
+  <p style="font-size:0.89rem; color:#334155;">Will institutes A, B, C, D equally. Gross Estate = &#8369;1,000,000; Debts = &#8369;500,000.</p>
   <div class="table-scroll" style="margin:0.5rem 0 0 0;">
     <table class="ui-table" style="margin:0; font-size:0.88rem;">
       <thead><tr><th>Computation Step</th><th>Breakdown &amp; Legal Basis</th><th>Peso Result</th></tr></thead>
@@ -3226,7 +3341,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 
 <div class="cram-hide">
   <ul>
-    <li><strong>Priority of Donations <em>Inter Vivos</em> Over Legacies/Devises (<span class="art-ref" data-art="911" tabindex="0">Art. 911</span>):</strong> <mark class="hl hl-min hl-prof">Donations <em>inter vivos</em> enjoy preference over testamentary legacies and devises</mark> for two reasons: (1) <strong>Irrevocability</strong> (allowing later legacies to displace earlier donations would indirectly revoke irrevocable gifts); and (2) <strong><em>Prior Tempore, Potior Jure</em></strong> (donations take effect earlier in life than mortis causa wills). Only after donations <em>inter vivos</em> are accommodated are preferred legacies satisfied first, then non-preferred legacies reduced <em>pro rata</em>.</li>
+    <li><strong>Priority of Donations <em>Inter Vivos</em> Over Legacies/Devises (<span class="art-ref" data-art="911" tabindex="0">Art. 911</span>):</strong> <mark class="hl hl-min hl-prof">Donations <em>inter vivos</em> enjoy preference over testamentary legacies and devises</mark> for two reasons:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> <strong>Irrevocability</strong> (allowing later legacies to displace earlier donations would indirectly revoke irrevocable gifts); and</li>
+        <li><span class="enum-num">(2)</span> <strong><em>Prior Tempore, Potior Jure</em></strong> (donations take effect earlier in life than mortis causa wills).</li>
+      </ul>
+      Only after donations <em>inter vivos</em> are accommodated are preferred legacies satisfied first, then non-preferred legacies reduced <em>pro rata</em>.
+    </li>
     <li><strong>Indivisible Property Rule &amp; Parallel Application (<span class="art-ref" data-art="912" tabindex="0">Art. 912</span>):</strong> If a devise of indivisible real property is reduced, it goes to the <strong>devisee if reduction does NOT absorb more than 1/2</strong> (so <mark class="hl hl-min hl-prof">an <strong>exact 1/2 reduction</strong> stays with the devisee!</mark>), and to the compulsory heirs if reduction exceeds 1/2&mdash;with cash reimbursement either way. <mark class="hl hl-prof">By parallel application, indivisible personal property (e.g., a car) follows the exact same rule!</mark></li>
   </ul>
 </div>
@@ -3344,7 +3465,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 <h4 class="c-navy" id="mod-7-modes">A. Nature, Modes of Partition &amp; Void Will as Valid Partition (<span class="art-ref" data-art="1078-1080" tabindex="0">Arts. 1078&ndash;1080</span>)</h4>
 
 <div class="cram-hide">
-  <p>Prior to partition, co-heirs hold the entire net estate as <mark class="hl hl-min hl-prof">co-owners <em>pro indiviso</em></mark> (<span class="art-ref" data-art="1078" tabindex="0">Art. 1078</span>). Partition terminates indivision and confers exclusive ownership (<span class="art-ref" data-art="1091" tabindex="0">Art. 1091</span>) through three modes: (1) <strong>Judicial Partition</strong>; (2) <strong>Extrajudicial Partition</strong>; or (3) <mark class="hl hl-min hl-prof"><strong>Partition by the Testator Himself</strong> (by will or by act <em>inter vivos</em> under <span class="art-ref" data-art="1080" tabindex="0">Art. 1080</span>)</mark>. Under <span class="art-ref" data-art="1080" tabindex="0">Art. 1080</span>, replacing &ldquo;testator&rdquo; with &ldquo;person&rdquo; allows a valid <em>inter vivos</em> partition even without a supporting will (<span class="case-ref" data-case="CASE-CHAVEZ-IAC" tabindex="0"><em>Chavez v. IAC</em></span>; <span class="case-ref" data-case="CASE-JLT-AGRO" tabindex="0"><em>J.L.T. Agro v. Balansag</em></span>), and a parent keeping an agricultural/industrial/manufacturing enterprise intact may order other children&rsquo;s legitimes paid in cash (provided the enterprise is actually assigned to an heir).</p>
+  <p>Prior to partition, co-heirs hold the entire net estate as <mark class="hl hl-min hl-prof">co-owners <em>pro indiviso</em></mark> (<span class="art-ref" data-art="1078" tabindex="0">Art. 1078</span>). Partition terminates indivision and confers exclusive ownership (<span class="art-ref" data-art="1091" tabindex="0">Art. 1091</span>) through three modes:</p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> <strong>Judicial Partition</strong>;</li>
+    <li><span class="enum-num">(2)</span> <strong>Extrajudicial Partition</strong>; or</li>
+    <li><span class="enum-num">(3)</span> <mark class="hl hl-min hl-prof"><strong>Partition by the Testator Himself</strong> (by will or by act <em>inter vivos</em> under <span class="art-ref" data-art="1080" tabindex="0">Art. 1080</span>)</mark>.</li>
+  </ul>
+  <p>Under <span class="art-ref" data-art="1080" tabindex="0">Art. 1080</span>, replacing &ldquo;testator&rdquo; with &ldquo;person&rdquo; allows a valid <em>inter vivos</em> partition even without a supporting will (<span class="case-ref" data-case="CASE-CHAVEZ-IAC" tabindex="0"><em>Chavez v. IAC</em></span>; <span class="case-ref" data-case="CASE-JLT-AGRO" tabindex="0"><em>J.L.T. Agro v. Balansag</em></span>), and a parent keeping an agricultural/industrial/manufacturing enterprise intact may order other children&rsquo;s legitimes paid in cash (provided the enterprise is actually assigned to an heir).</p>
 </div>
 
 <div class="ui-elements">
@@ -3449,7 +3576,12 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
     </ul>
     <div class="summary-subhdr">2. Substantial Doctrinal Digest (Rules, Elements &amp; Exceptions)</div>
     <ul>
-      <li><strong>Void Will as Valid Partition (<span class="art-ref" data-art="1080" tabindex="0">Art. 1080</span>):</strong> Valid if it (1) distributes specific assets covering the <em>entirety</em> of the estate, and (2) names only <em>legal heirs</em> without impairing legitimes (<span class="case-ref" data-case="CASE-MANG-OY" tabindex="0"><em>Mang-oy</em></span>).</li>
+      <li><strong>Void Will as Valid Partition (<span class="art-ref" data-art="1080" tabindex="0">Art. 1080</span>):</strong> Valid if it:
+        <ul class="enum-list">
+          <li><span class="enum-num">(1)</span> distributes specific assets covering the <em>entirety</em> of the estate; and</li>
+          <li><span class="enum-num">(2)</span> names only <em>legal heirs</em> without impairing legitimes (<span class="case-ref" data-case="CASE-MANG-OY" tabindex="0"><em>Mang-oy</em></span>).</li>
+        </ul>
+      </li>
       <li><strong>Key Numbers:</strong> 20 yrs testator indivision (<span class="art-ref" data-art="1083" tabindex="0">1083</span>) &middot; 1 mo redemption from vendor written notice (<span class="art-ref" data-art="1088" tabindex="0">1088</span>) &middot; 10 yrs eviction warranty (<span class="art-ref" data-art="1094" tabindex="0">1094</span>) &middot; 5 yrs debtor solvency (<span class="art-ref" data-art="1095" tabindex="0">1095</span>) &middot; &ge;1/4 lesion within 4 yrs (<span class="art-ref" data-art="1098,1100" tabindex="0">1098, 1100</span>).</li>
       <li><strong>Omission vs. Intrusion:</strong> Omitted heir w/o fraud = partition stands, heirs pay proportionally (<span class="art-ref" data-art="1104" tabindex="0">1104</span>). Stranger = void only as to stranger (or totally void if sole heir, <span class="art-ref" data-art="1105" tabindex="0">1105</span>).</li>
     </ul>
@@ -3520,7 +3652,11 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
   <p><strong>Facts:</strong> <mark class="hl-prof">Mr. Palma, a widower, has three daughters: <strong>D, D1, and D2</strong>. He executed a will disinheriting <strong>D</strong> because she married a man he did not like, and instituting daughters <strong>D1 and D2</strong> as his heirs to his entire estate of <strong>&#8369;900,000</strong>.</mark></p>
   <p><strong>Question:</strong> <mark class="hl-prof">Upon Mr. Palma&rsquo;s death, how should his estate be divided? Explain.</mark></p>
   <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
-  <p><strong>Student Pitfalls Flagged:</strong> (1) Treating invalid disinheritance like preterition (giving &#8369;300,000 each); (2) Dividing &#8369;450,000 by 3 as &#8369;166,000 instead of &#8369;150,000.</p>
+  <p><strong>Student Pitfalls Flagged:</strong></p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> Treating invalid disinheritance like preterition (giving &#8369;300,000 each);</li>
+    <li><span class="enum-num">(2)</span> Dividing &#8369;450,000 by 3 as &#8369;166,000 instead of &#8369;150,000.</li>
+  </ul>
   <ul>
     <li><strong>Validity of Disinheritance:</strong> The disinheritance of D is <strong>invalid</strong> because marrying a man the testator dislikes is not among the legal grounds for disinheritance provided by law.</li>
     <li><strong>Effect:</strong> An invalid disinheritance annuls the institution of heirs only insofar as it prejudices the disinherited heir&rsquo;s <strong>legitime</strong> (<span class="art-ref" data-art="918" tabindex="0">Art. 918</span>). Because the testator clearly intended to favor D1 and D2, the free portion goes exclusively to them.</li>
@@ -3628,7 +3764,12 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 6 &mdash; Order of Intestate Succession (Illegitimate, Adopted &amp; Legitimate Decedents)</div>
-  <p><strong>Questions:</strong> <mark class="hl-prof">(1) State the order of intestate succession of an illegitimate decedent. (2) State the order of intestate succession of an adopted decedent. (3) State the order of intestate succession of a legitimate decedent.</mark></p>
+  <p><strong>Questions:</strong></p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> <mark class="hl-prof">State the order of intestate succession of an illegitimate decedent.</mark></li>
+    <li><span class="enum-num">(2)</span> <mark class="hl-prof">State the order of intestate succession of an adopted decedent.</mark></li>
+    <li><span class="enum-num">(3)</span> <mark class="hl-prof">State the order of intestate succession of a legitimate decedent.</mark></li>
+  </ul>
   <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <p><strong>1. Illegitimate Decedent (6 Classes):</strong></p>
   <ol>
@@ -3681,7 +3822,12 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 <div class="prof-block">
   <div class="prof-block-hdr"><span class="prof-badge">PROF LECTURE</span> Exercise 8 &mdash; Direct Descendants &amp; Exclusion of Grandchildren (<span class="art-ref" data-art="962" tabindex="0">Art. 962</span>): <em>X&rsquo;s Estate</em> (Mr. Macalino)</div>
   <p><strong>Facts:</strong> <mark class="hl-prof">X died intestate leaving two sons, <strong>A and B</strong>; two grandchildren, <strong>C and D</strong> (the children of <strong>S</strong>, the deceased daughter of B); and another grandchild, <strong>F</strong> (the daughter of A).</mark></p>
-  <p><strong>Questions:</strong> <mark class="hl-prof">(1) Who will succeed to the estate of X, and how will you divide the inheritance? (2) <em>Follow-up 1:</em> In the inheritance of the estate of B, who shall participate? (3) <em>Follow-up 2:</em> If B also predeceased X (with S already dead), who are the heirs of X?</mark></p>
+  <p><strong>Questions:</strong></p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> <mark class="hl-prof">Who will succeed to the estate of X, and how will you divide the inheritance?</mark></li>
+    <li><span class="enum-num">(2)</span> <mark class="hl-prof"><em>Follow-up 1:</em> In the inheritance of the estate of B, who shall participate?</mark></li>
+    <li><span class="enum-num">(3)</span> <mark class="hl-prof"><em>Follow-up 2:</em> If B also predeceased X (with S already dead), who are the heirs of X?</mark></li>
+  </ul>
   <details class="rec-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
   <ul>
     <li><strong>Main Question (Estate of X):</strong>
@@ -3820,7 +3966,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
   <ul>
     <li><strong>Next Regular Class (Last Meeting) &mdash; December 7:</strong> Second-round graded recitation &amp; distribution drills. Specifically flagged: <em>Mr. Galamiton, Ms. Ladina, Ms. Arobino/Oropino, Mr. Ventura, Mr. Boado, Mr. Casaclang, Mr. Escala, Ms. Alzate,</em> and all students absent on Nov 23.</li>
     <li><strong>Final Examination &mdash; December 14 (Comprehensive, 60% Passing):</strong> Integrates midterm doctrines (<span class="art-ref" data-art="854" tabindex="0">preterition</span>, <span class="art-ref" data-art="891" tabindex="0"><em>reserva troncal</em></span>, legitimes, disinheritance) into collation, partition, and distribution problems. <strong>Advance Case Digests</strong> must be submitted on Dec 14 (no late submissions!).</li>
-    <li><strong>Three Mandatory Un-Digested Cases to Read for Finals:</strong> (1) <span class="case-ref" data-case="CASE-DE-ROMA" tabindex="0"><em>De Roma v. CA</em></span> (G.R. No. L-46903); (2) <span class="case-ref" data-case="CASE-MANG-OY" tabindex="0"><em>Mang-oy v. CA</em></span> (G.R. No. L-27421); (3) <span class="case-ref" data-case="CASE-VIADO-NON" tabindex="0"><em>Viado-Non v. CA</em></span> (G.R. No. 137287 / 137286).</li>
+    <li><strong>Three Mandatory Un-Digested Cases to Read for Finals:</strong>
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> <span class="case-ref" data-case="CASE-DE-ROMA" tabindex="0"><em>De Roma v. CA</em></span> (G.R. No. L-46903);</li>
+        <li><span class="enum-num">(2)</span> <span class="case-ref" data-case="CASE-MANG-OY" tabindex="0"><em>Mang-oy v. CA</em></span> (G.R. No. L-27421);</li>
+        <li><span class="enum-num">(3)</span> <span class="case-ref" data-case="CASE-VIADO-NON" tabindex="0"><em>Viado-Non v. CA</em></span> (G.R. No. 137287 / 137286).</li>
+      </ul>
+    </li>
     <li><strong>Exam Writing Rule:</strong> Never write bare peso numbers or &ldquo;I believe&rdquo;&mdash;cite the codal basis and show full step-by-step computation + verification check!</li>
   </ul>
 </div>

@@ -610,6 +610,39 @@ blockquote {
   color: #1F2937;
 }
 
+/* Indented Scannable Enumeration Sub-List */
+.enum-list {
+  list-style: none;
+  margin: 0.4rem 0 0.5rem 0.65rem;
+  padding: 0.2rem 0 0.2rem 0.85rem;
+  border-left: 2.5px solid #93C5FD;
+}
+.enum-list > li {
+  margin: 0.24rem 0;
+  padding-left: 0;
+  line-height: 1.52;
+}
+.enum-list > li .enum-num {
+  display: inline-block;
+  font-weight: 800;
+  color: #1E3A8A;
+  margin-right: 0.32rem;
+  min-width: 1.45rem;
+}
+.ui-table td .enum-list {
+  margin: 0.3rem 0 0.2rem 0.25rem;
+  padding-left: 0.65rem;
+  font-size: 0.89rem;
+}
+.ui-el-desc .enum-list {
+  margin: 0.35rem 0 0.2rem 0.2rem;
+  padding-left: 0.75rem;
+  border-left-color: #86EFAC;
+}
+.ui-el-desc .enum-list > li .enum-num {
+  color: #166534;
+}
+
 @media (max-width: 720px) {
   .document-container {
     margin: 0.75rem;
@@ -984,7 +1017,11 @@ details.quiz-card[open] summary {
 
 <div class="prof-alert">
   <div class="prof-alert-hdr">PROF&rsquo;S EXAM MANDATES &amp; CITATION RULES</div>
-  <p><strong>1. Must-Memorize Codal Anchors:</strong> The professor stressed that students must commit <span class="art-ref" data-art="19,20,21" tabindex="0">Articles 19, 20, and 21</span> and <span class="art-ref" data-art="1157" tabindex="0">Article 1157</span> (the five sources of obligations) to permanent memory for both Finals and the Bar Exam. <strong>2. Case Citation Rule:</strong> Do not cite a specific case title in an exam unless you know and write its <em>G.R. Number and promulgation date</em>. <strong>3. Answer Responsively:</strong> State the direct answer first before applying the legal rule and facts (ALAC).</p>
+  <ul class="enum-list">
+    <li><span class="enum-num">1.</span> <strong>Must-Memorize Codal Anchors:</strong> The professor stressed that students must commit <span class="art-ref" data-art="19,20,21" tabindex="0">Articles 19, 20, and 21</span> and <span class="art-ref" data-art="1157" tabindex="0">Article 1157</span> (the five sources of obligations) to permanent memory for both Finals and the Bar Exam.</li>
+    <li><span class="enum-num">2.</span> <strong>Case Citation Rule:</strong> Do not cite a specific case title in an exam unless you know and write its <em>G.R. Number and promulgation date</em>.</li>
+    <li><span class="enum-num">3.</span> <strong>Answer Responsively:</strong> State the direct answer first before applying the legal rule and facts (ALAC).</li>
+  </ul>
 </div>
 
 <h2 class="c-navy">PART I: VICARIOUS LIABILITY &amp; IMPUTED NEGLIGENCE</h2>
@@ -1104,7 +1141,12 @@ details.quiz-card[open] summary {
     <div class="summary-subhdr">2. Substantial Doctrinal Digest (Rules, Elements &amp; Exceptions)</div>
     <ul>
       <li><strong>Joint Tortfeasors (<span class="art-ref" data-art="2194" tabindex="0">Art. 2194</span>):</strong> Conspiracy is NOT required; arises via concerted action, single causal set, or independent concurrent acts producing one indivisible harm. Solidary externally (victim collects 100% from any); proportionate internally via reimbursement (<span class="art-ref" data-art="1217" tabindex="0">Art. 1217</span>).</li>
-      <li><strong>Motor Vehicles (<span class="art-ref" data-art="2184" tabindex="0">Art. 2184</span>):</strong> Owner inside vehicle = solidary if preventable by due diligence (continuous overspeeding ignored = liable; sudden split-second swerve = not liable). Owner outside = governed by <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>. Driver presumed negligent if (a) convicted twice of traffic/reckless violations within preceding 2 months (<span class="art-ref" data-art="2184" tabindex="0">Art. 2184(2)</span>), or (b) violating any traffic regulation at the time of mishap (<span class="art-ref" data-art="2185" tabindex="0">Art. 2185</span>).</li>
+      <li><strong>Motor Vehicles (<span class="art-ref" data-art="2184" tabindex="0">Art. 2184</span>):</strong> Owner inside vehicle = solidary if preventable by due diligence (continuous overspeeding ignored = liable; sudden split-second swerve = not liable). Owner outside = governed by <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span>. Driver presumed negligent if:
+        <ul class="enum-list">
+          <li><span class="enum-num">(a)</span> convicted twice of traffic/reckless violations within preceding 2 months (<span class="art-ref" data-art="2184" tabindex="0">Art. 2184(2)</span>); or</li>
+          <li><span class="enum-num">(b)</span> violating any traffic regulation at the time of mishap (<span class="art-ref" data-art="2185" tabindex="0">Art. 2185</span>).</li>
+        </ul>
+      </li>
       <li><strong>Vicarious Liability Basis:</strong> Anchored on presumed <em>culpa in eligendo</em> and <em>culpa in vigilando</em> (rebuttable via <em>bonus paterfamilias</em>), NOT strict Anglo-American <em>respondeat superior</em>. Always <strong>primary, direct, and solidary</strong> (unlike <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> subsidiary liability).</li>
     </ul>
     <div class="summary-subhdr">3. Landmark Cases Quick-Recall Table</div>
@@ -1178,8 +1220,21 @@ details.quiz-card[open] summary {
 
   <h4 class="c-navy">2.3 Substitute Authority, Guardianship &amp; Custody Clock (<span class="case-ref" data-case="CASE-TAMARGO" tabindex="0"><em>Tamargo</em></span> &amp; <span class="case-ref" data-case="CASE-LIBI" tabindex="0"><em>Libi</em></span>)</h4>
   <ul>
-    <li><strong>Substitute Parental Authority (<span class="art-ref" data-art="FC-216" tabindex="0">FC Art. 216</span>):</strong> In default of parents/judicial guardian: (1) surviving grandparent, (2) oldest brother/sister over 21, (3) actual custodian over 21.</li>
-    <li><strong>Guardianship:</strong> Parents are legal guardians over the child&rsquo;s person by operation of law (judicial guardianship applies to minor property &gt; &#8369;50,000 under <span class="art-ref" data-art="FC-225" tabindex="0">FC Art. 225</span>). For incapacitated adults under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180(3)</span>, prove (1) ward&rsquo;s legal incapacity, (2) judicial guardianship, and (3) ward living in guardian&rsquo;s company. If a minor/insane person has no parents or guardian, <span class="art-ref" data-art="2182" tabindex="0">Art. 2182</span> makes his own property answerable via a guardian <em>ad litem</em>.</li>
+    <li><strong>Substitute Parental Authority (<span class="art-ref" data-art="FC-216" tabindex="0">FC Art. 216</span>):</strong> In default of parents/judicial guardian:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> surviving grandparent;</li>
+        <li><span class="enum-num">(2)</span> oldest brother/sister over 21;</li>
+        <li><span class="enum-num">(3)</span> actual custodian over 21.</li>
+      </ul>
+    </li>
+    <li><strong>Guardianship:</strong> Parents are legal guardians over the child&rsquo;s person by operation of law (judicial guardianship applies to minor property &gt; &#8369;50,000 under <span class="art-ref" data-art="FC-225" tabindex="0">FC Art. 225</span>). For incapacitated adults under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180(3)</span>, prove:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> ward&rsquo;s legal incapacity;</li>
+        <li><span class="enum-num">(2)</span> judicial guardianship; and</li>
+        <li><span class="enum-num">(3)</span> ward living in guardian&rsquo;s company.</li>
+      </ul>
+      If a minor/insane person has no parents or guardian, <span class="art-ref" data-art="2182" tabindex="0">Art. 2182</span> makes his own property answerable via a guardian <em>ad litem</em>.
+    </li>
     <li><strong>Pending Adoption (<span class="case-ref" data-case="CASE-TAMARGO" tabindex="0"><em>Tamargo v. CA</em></span>):</strong> <mark class="hl hl-min hl-prof">Actual physical custody at the exact date of the tort governs&mdash;a subsequent retroactive adoption decree cannot shift tort liability to adoptive parents who had no physical custody when the shooting happened.</mark></li>
     <li><strong>Defense of <em>Bonus Paterfamilias</em> &amp; Firearms (<span class="case-ref" data-case="CASE-LIBI" tabindex="0"><em>Libi v. IAC</em></span>):</strong> Paying tuition and allowance (&ldquo;good provider&rdquo;) is insufficient. Diligence must be aimed at <em>preventing damage</em>. Leaving a revolver key accessible in a handbag defeats due diligence; and if a third-party relative (e.g., a police officer aunt) leaves her service gun unsecured for a minor school shooter, she is solidarily liable as a joint tortfeasor under <span class="art-ref" data-art="2176,2194" tabindex="0">Arts. 2176 &amp; 2194</span>.</li>
   </ul>
@@ -1245,7 +1300,11 @@ details.quiz-card[open] summary {
     </table>
   </div>
   <blockquote class="prof-quote">
-    <strong><span class="prof-badge">PROF HYPOS</span> Classroom Science Experiment &amp; Visiting Catechist:</strong> (1) If Teacher A conducts a sulfur test-tube experiment inside a regular classroom without goggles and Student B is blinded, both Teacher A and the School are solidarily liable. (2) If a school admits a parish volunteer catechist into a classroom and a student is beaten or hit by the catechist, the school remains solidarily liable under <span class="art-ref" data-art="FC-218" tabindex="0">FC Art. 218</span> because admitting the catechist did not divest its continuous supervisory duty.
+    <strong><span class="prof-badge">PROF HYPOS</span> Classroom Science Experiment &amp; Visiting Catechist:</strong>
+    <ul class="enum-list">
+      <li><span class="enum-num">(1)</span> If Teacher A conducts a sulfur test-tube experiment inside a regular classroom without goggles and Student B is blinded, both Teacher A and the School are solidarily liable.</li>
+      <li><span class="enum-num">(2)</span> If a school admits a parish volunteer catechist into a classroom and a student is beaten or hit by the catechist, the school remains solidarily liable under <span class="art-ref" data-art="FC-218" tabindex="0">FC Art. 218</span> because admitting the catechist did not divest its continuous supervisory duty.</li>
+    </ul>
   </blockquote>
 </div>
 
@@ -1330,7 +1389,13 @@ details.quiz-card[open] summary {
     <li><strong>Par. 4 vs. Par. 5:</strong> Par. 4 covers owners/managers of commercial establishments/enterprises; Par. 5 covers employers in general and household helpers, <em>even though not engaged in any business or industry</em> (e.g., private family driver).</li>
     <li><strong>Trap on &ldquo;Managers&rdquo; (<span class="case-ref" data-case="CASE-PHIL-RABBIT-2180" tabindex="0"><em>Phil. Rabbit v. Phil-American Forwarders</em></span>):</strong> <mark class="hl hl-min hl-prof">&ldquo;Managers&rdquo; in Par. 4 translates Spanish <em>directores</em> (proprietors/employers), NOT Labor Code managerial employees.</mark> A corporate general manager is not vicariously liable for a subordinate driver&rsquo;s tort.</li>
     <li><strong>Scope of Assigned Tasks &amp; <span class="case-ref" data-case="CASE-CASTILLEX" tabindex="0"><em>Castillex</em></span> Special Business Benefit Test:</strong> Driving a company vehicle does <em>not ipso facto</em> make the employer liable. Traveling to/from work, driving to Jollibee for lunch, detouring to pay home electric bills, or driving home from a 2:00 a.m. pub are personal routines outside scope unless they confer a <mark class="hl hl-min hl-prof">special business benefit</mark> on the employer.</li>
-    <li><strong>Dual Proof of Due Diligence (<span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last par.</span>):</strong> Employers must present <em>concrete documentary evidence</em> of BOTH: (1) <strong>Selection</strong> (Barangay/Police/NBI/Prosecutor clearances, valid licenses, written/practical/drug exams, 1-yr verified experience&mdash;DOLE 6-month GIP counts as government work experience, whereas academic OJT does not) AND (2) <strong>Supervision</strong> (written Manuals/SOPs, safety seminar attendance sheets, periodic performance appraisals/IPCRs, and disciplinary enforcement). Proving only one is fatal.</li>
+    <li><strong>Dual Proof of Due Diligence (<span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last par.</span>):</strong> Employers must present <em>concrete documentary evidence</em> of BOTH:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> <strong>Selection</strong> (Barangay/Police/NBI/Prosecutor clearances, valid licenses, written/practical/drug exams, 1-yr verified experience&mdash;DOLE 6-month GIP counts as government work experience, whereas academic OJT does not); AND</li>
+        <li><span class="enum-num">(2)</span> <strong>Supervision</strong> (written Manuals/SOPs, safety seminar attendance sheets, periodic performance appraisals/IPCRs, and disciplinary enforcement).</li>
+      </ul>
+      Proving only one is fatal.
+    </li>
   </ul>
 
   <h4 class="c-navy">3.2 Three-Way Comparison: <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> vs. <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> vs. <span class="art-ref" data-art="1759" tabindex="0">Art. 1759 Civil Code</span></h4>
@@ -1404,7 +1469,13 @@ details.quiz-card[open] summary {
 <div class="cram-hide">
   <h4 class="c-navy">3.4 Special Imputed Liabilities: Innkeepers (<span class="art-ref" data-art="RPC-102" tabindex="0">Art. 102 RPC</span>), Partnerships (<span class="art-ref" data-art="1822-1824" tabindex="0">Arts. 1822&ndash;1824</span>) &amp; Spousal Property Regimes</h4>
   <ul>
-    <li><strong>Innkeepers (<span class="art-ref" data-art="RPC-102" tabindex="0">Art. 102 RPC</span>):</strong> Subsidiarily liable for crimes inside their establishment when (1) innkeeper/employees violated ordinances/police regulations, OR (2) guests&rsquo; effects were stolen/robbed after guests gave prior notice of deposit and followed care instructions. <em>Exception:</em> No liability for robbery with violence/intimidation unless committed by the innkeeper&rsquo;s own employees.</li>
+    <li><strong>Innkeepers (<span class="art-ref" data-art="RPC-102" tabindex="0">Art. 102 RPC</span>):</strong> Subsidiarily liable for crimes inside their establishment when:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> innkeeper/employees violated ordinances/police regulations; OR</li>
+        <li><span class="enum-num">(2)</span> guests&rsquo; effects were stolen/robbed after guests gave prior notice of deposit and followed care instructions.</li>
+      </ul>
+      <em>Exception:</em> No liability for robbery with violence/intimidation unless committed by the innkeeper&rsquo;s own employees.
+    </li>
     <li><strong>Partnerships &mdash; Mutual Agency (<span class="art-ref" data-art="1822-1824" tabindex="0">Arts. 1822&ndash;1824</span>):</strong> <mark class="hl hl-min hl-prof">If a partner commits a tort in the ordinary course of firm business (e.g., law firm partner negligently hits a pedestrian while rushing to file a pleading), the partnership and ALL partners are solidarily liable</mark>&mdash;and <span class="c-rust"><strong><u>due diligence in selection/supervision is NO defense</u></strong></span>.</li>
   </ul>
   <div class="table-scroll">
@@ -1543,7 +1614,12 @@ details.quiz-card[open] summary {
           </ul>
         </li>
         <li><strong>b. If regular driver Paul is impleaded:</strong> <mark class="hl-prof"><strong>Yes&mdash;SSPA&rsquo;s liability becomes indisputable.</strong></mark> Paul is unquestionably a regular employee acting within his duties; turning over the wheel of a defective vehicle at night to a student-permit holder is gross negligence, making <strong>Paul and SSPA primarily and solidarily liable</strong> under <span class="art-ref" data-art="2176,2180,2194" tabindex="0">Arts. 2176, 2180(5), and 2194</span>.</li>
-        <li><strong>c. Materiality of Due Diligence:</strong> <mark class="hl-prof"><strong>Distinguish the cause of action:</strong></mark> (1) <strong>YES</strong>, if Billy is pursuing a quasi-delict action under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> (because due diligence in selection &amp; supervision is a complete defense, though SSPA fails on the merits due to the defective headlight and lack of supervision); (2) <strong>NO</strong>, if Billy is enforcing <strong>subsidiary liability <em>ex delicto</em> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span></strong> based on Harvey&rsquo;s criminal conviction, where due diligence is NOT a defense.</li>
+        <li><strong>c. Materiality of Due Diligence:</strong> <mark class="hl-prof"><strong>Distinguish the cause of action:</strong></mark>
+          <ul class="enum-list">
+            <li><span class="enum-num">(1)</span> <strong>YES</strong>, if Billy is pursuing a quasi-delict action under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180</span> (because due diligence in selection &amp; supervision is a complete defense, though SSPA fails on the merits due to the defective headlight and lack of supervision);</li>
+            <li><span class="enum-num">(2)</span> <strong>NO</strong>, if Billy is enforcing <strong>subsidiary liability <em>ex delicto</em> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span></strong> based on Harvey&rsquo;s criminal conviction, where due diligence is NOT a defense.</li>
+          </ul>
+        </li>
       </ul>
     </div>
   </details>
@@ -1616,7 +1692,13 @@ details.quiz-card[open] summary {
     <summary>Show Bar-Caliber Model Answer (Q8.a&ndash;Q8.b)</summary>
     <div class="quiz-ans">
       <ul>
-        <li><strong>a. Primary vs. Subsidiary:</strong> <mark class="hl-prof"><strong>Primary (Direct &amp; Solidary)</strong></mark> under <span class="art-ref" data-art="2180" data-para="4" tabindex="0">Art. 2180, pars. 4&ndash;5</span> (quasi-delict) and <span class="art-ref" data-art="1759" tabindex="0">Art. 1759</span> (common carrier contract of carriage)&mdash;employer may be sued directly without proving employee conviction or insolvency. <mark class="hl-prof"><strong>Subsidiary</strong></mark> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> (<em>ex delicto</em>)&mdash;attaches only upon (1) employer engaged in industry, (2) employee&rsquo;s final criminal conviction for a felony in discharge of duties, and (3) employee&rsquo;s <strong>insolvency</strong> via Sheriff&rsquo;s Return.</li>
+        <li><strong>a. Primary vs. Subsidiary:</strong> <mark class="hl-prof"><strong>Primary (Direct &amp; Solidary)</strong></mark> under <span class="art-ref" data-art="2180" data-para="4" tabindex="0">Art. 2180, pars. 4&ndash;5</span> (quasi-delict) and <span class="art-ref" data-art="1759" tabindex="0">Art. 1759</span> (common carrier contract of carriage)&mdash;employer may be sued directly without proving employee conviction or insolvency. <mark class="hl-prof"><strong>Subsidiary</strong></mark> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> (<em>ex delicto</em>)&mdash;attaches only upon:
+          <ul class="enum-list">
+            <li><span class="enum-num">(1)</span> employer engaged in industry;</li>
+            <li><span class="enum-num">(2)</span> employee&rsquo;s final criminal conviction for a felony in discharge of duties; and</li>
+            <li><span class="enum-num">(3)</span> employee&rsquo;s <strong>insolvency</strong> via Sheriff&rsquo;s Return.</li>
+          </ul>
+        </li>
         <li><strong>b. Availability of Due Diligence:</strong> <mark class="hl-prof"><strong>No.</strong></mark> Due diligence in selection and supervision is a complete defense <strong>only in quasi-delict under <span class="art-ref" data-art="2180" tabindex="0">Art. 2180, last par.</span></strong>; it is <strong>unavailable</strong> under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span> (and barred under <span class="art-ref" data-art="1759" data-para="2" tabindex="0">Art. 1759, par. 2</span>).</li>
       </ul>
     </div>
@@ -1630,8 +1712,20 @@ details.quiz-card[open] summary {
     <summary>Show Bar-Caliber Model Answer (Q9.a&ndash;Q9.b)</summary>
     <div class="quiz-ans">
       <ul>
-        <li><strong>a. Subsidiarily Liable:</strong> Under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>, when: (1) employer is engaged in any kind of industry; (2) employee is finally convicted of a felony committed in the discharge of duties; and (3) employee is insolvent.</li>
-        <li><strong>b. Solidarily Liable:</strong> Under <span class="art-ref" data-art="2180,2194" tabindex="0">Arts. 2180 (pars. 4&ndash;5) and 2194</span> (quasi-delict), when: (1) EER exists; (2) employee commits a quasi-delict within the scope of assigned tasks; and (3) employer fails to prove due diligence in both selection and supervision <em>(and also under <span class="art-ref" data-art="2184" data-para="1" tabindex="0">Art. 2184, par. 1</span> when the employer-owner inside a motor vehicle could have prevented the mishap)</em>.</li>
+        <li><strong>a. Subsidiarily Liable:</strong> Under <span class="art-ref" data-art="RPC-103" tabindex="0">Art. 103 RPC</span>, when:
+          <ul class="enum-list">
+            <li><span class="enum-num">(1)</span> employer is engaged in any kind of industry;</li>
+            <li><span class="enum-num">(2)</span> employee is finally convicted of a felony committed in the discharge of duties; and</li>
+            <li><span class="enum-num">(3)</span> employee is insolvent.</li>
+          </ul>
+        </li>
+        <li><strong>b. Solidarily Liable:</strong> Under <span class="art-ref" data-art="2180,2194" tabindex="0">Arts. 2180 (pars. 4&ndash;5) and 2194</span> (quasi-delict), when:
+          <ul class="enum-list">
+            <li><span class="enum-num">(1)</span> EER exists;</li>
+            <li><span class="enum-num">(2)</span> employee commits a quasi-delict within the scope of assigned tasks; and</li>
+            <li><span class="enum-num">(3)</span> employer fails to prove due diligence in both selection and supervision <em>(and also under <span class="art-ref" data-art="2184" data-para="1" tabindex="0">Art. 2184, par. 1</span> when the employer-owner inside a motor vehicle could have prevented the mishap)</em>.</li>
+          </ul>
+        </li>
       </ul>
     </div>
   </details>
@@ -1666,11 +1760,23 @@ details.quiz-card[open] summary {
 
 <div class="cram-hide">
   <h4 class="c-navy">4.1 Placement Among the Three Types of Torts &amp; Policy Rationale</h4>
-  <p><mark class="hl hl-med hl-prof">Philippine tort law comprises three main categories: (1) Negligent Torts (<em>quasi-delict</em>), (2) Human Relations / Intentional Torts (<span class="art-ref" data-art="19-21" tabindex="0">Arts. 19&ndash;21</span>), and (3) Strict Liability Torts.</mark> Strict liability rests on three policy pillars: <strong>risk allocation</strong> (loss falls on the enterprise/keeper best able to insure or absorb it), <strong>injury prevention</strong> (incentivizes maximum precautions), and <strong>simplification of proof</strong> (spares plaintiffs from proving behind-closed-doors negligence). Traditional strict liability categories cover ultrahazardous activities, keeping wild/dangerous animals (including non-venomous pet snakes, which retain natural dangerous inclinations), and defective products. Distinguish <em>strict liability</em> (admits narrow statutory defenses like <span class="art-ref" data-art="2183" tabindex="0">Art. 2183</span>) from <em>absolute liability</em> (<span class="art-ref" data-art="2193" tabindex="0">Art. 2193</span>).</p>
+  <p><mark class="hl hl-med hl-prof">Philippine tort law comprises three main categories:</mark></p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> <mark class="hl hl-med hl-prof">Negligent Torts (<em>quasi-delict</em>),</mark></li>
+    <li><span class="enum-num">(2)</span> <mark class="hl hl-med hl-prof">Human Relations / Intentional Torts (<span class="art-ref" data-art="19-21" tabindex="0">Arts. 19&ndash;21</span>), and</mark></li>
+    <li><span class="enum-num">(3)</span> <mark class="hl hl-med hl-prof">Strict Liability Torts.</mark></li>
+  </ul>
+  <p>Strict liability rests on three policy pillars: <strong>risk allocation</strong> (loss falls on the enterprise/keeper best able to insure or absorb it), <strong>injury prevention</strong> (incentivizes maximum precautions), and <strong>simplification of proof</strong> (spares plaintiffs from proving behind-closed-doors negligence). Traditional strict liability categories cover ultrahazardous activities, keeping wild/dangerous animals (including non-venomous pet snakes, which retain natural dangerous inclinations), and defective products. Distinguish <em>strict liability</em> (admits narrow statutory defenses like <span class="art-ref" data-art="2183" tabindex="0">Art. 2183</span>) from <em>absolute liability</em> (<span class="art-ref" data-art="2193" tabindex="0">Art. 2193</span>).</p>
 
   <h4 class="c-navy">4.2 Animals (<span class="art-ref" data-art="2183" tabindex="0">Art. 2183</span>) &amp; Falling or Thrown Objects (<span class="art-ref" data-art="2193" tabindex="0">Art. 2193</span>)</h4>
   <ul>
-    <li><strong>Possessors/Users of Animals (<span class="art-ref" data-art="2183" tabindex="0">Art. 2183</span>; <span class="case-ref" data-case="CASE-VESTIL" tabindex="0"><em>Vestil v. IAC</em></span>; <span class="case-ref" data-case="CASE-IBARADO" tabindex="0"><em>Ibarado v. Nava</em></span>):</strong> <mark class="hl hl-min hl-prof">The possessor or user of an animal is liable for damage it causes even if it escapes or is lost, without requiring ownership or proof of negligence.</mark> Reinforced by local ordinances like <em>&ldquo;Aso Mo, Tali Mo&rdquo;</em> due to fatal rabies risk. Responsibility ceases <strong>ONLY</strong> upon proof of: (1) <strong><em>force majeure</em></strong>, or (2) <strong>fault of the injured victim</strong> (e.g., provoking a confined dog). Carefulness in locking the gate or third-party intervention (per Manresa) does NOT exonerate.</li>
+    <li><strong>Possessors/Users of Animals (<span class="art-ref" data-art="2183" tabindex="0">Art. 2183</span>; <span class="case-ref" data-case="CASE-VESTIL" tabindex="0"><em>Vestil v. IAC</em></span>; <span class="case-ref" data-case="CASE-IBARADO" tabindex="0"><em>Ibarado v. Nava</em></span>):</strong> <mark class="hl hl-min hl-prof">The possessor or user of an animal is liable for damage it causes even if it escapes or is lost, without requiring ownership or proof of negligence.</mark> Reinforced by local ordinances like <em>&ldquo;Aso Mo, Tali Mo&rdquo;</em> due to fatal rabies risk. Responsibility ceases <strong>ONLY</strong> upon proof of:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> <strong><em>force majeure</em></strong>; or</li>
+        <li><span class="enum-num">(2)</span> <strong>fault of the injured victim</strong> (e.g., provoking a confined dog).</li>
+      </ul>
+      Carefulness in locking the gate or third-party intervention (per Manresa) does NOT exonerate.
+    </li>
     <li><strong>Falling or Thrown Objects (<span class="art-ref" data-art="2193" tabindex="0">Art. 2193</span>; <span class="case-ref" data-case="CASE-DINGCONG" tabindex="0"><em>Dingcong v. Kanaan</em></span>):</strong> <mark class="hl hl-min hl-prof">The head of a family living in a building or part thereof is <strong>absolutely liable</strong> for damages caused by things thrown or falling therefrom.</mark> Liability attaches to the <em>resident family head/occupant</em>, not an absent landlord, even if a guest or co-lessee dropped the item. <span class="art-ref" data-art="2193" tabindex="0">Art. 2193</span> contains no express <em>force majeure</em> exemption in its text (though some civilists recognize extraordinary <em>force majeure</em>).</li>
     <li><strong>Repeal of <span class="art-ref" data-art="1711" tabindex="0">Art. 1711</span> (<span class="case-ref" data-case="CASE-OCEANMARINE" tabindex="0"><em>Oceanmarine Resources Corp. v. Nedic</em></span>):</strong> <mark class="hl hl-min hl-prof">The Supreme Court En Banc declared <span class="art-ref" data-art="1711" tabindex="0">Art. 1711</span> (employer strict compensation for accidental employee death/injury) impliedly repealed by <span class="art-ref" data-art="LC-T2B4" tabindex="0">Title II, Book IV of the Labor Code</span> (Employees&rsquo; Compensation), subject to prospective-application guidelines.</mark></li>
   </ul>
@@ -1689,7 +1795,16 @@ details.quiz-card[open] summary {
 <div class="cram-hide">
   <h4 class="c-navy">4.3 Law on Nuisance (<span class="art-ref" data-art="682,694-707" tabindex="0">Arts. 682, 694&ndash;707</span>; <span class="art-ref" data-art="PD856-84,PD856-85,RA9514-8,RA9514-9" tabindex="0">P.D. 856; R.A. 9514</span>)</h4>
   <ul>
-    <li><strong>Five Grounds (<span class="art-ref" data-art="694" tabindex="0">Art. 694</span>) &amp; Legal Easement (<span class="art-ref" data-art="682" tabindex="0">Art. 682</span>):</strong> A nuisance is any act, omission, establishment, business, or condition that: (1) injures/endangers health or safety; (2) <mark class="hl hl-med hl-prof">annoys or offends the senses</mark> (e.g., all-night loud videoke); (3) shocks decency/morality; (4) obstructs public highways/streets/water; or (5) hinders/impairs property use. <span class="art-ref" data-art="682" tabindex="0">Art. 682</span> (cited in passing during lecture as Art. 702) imposes a legal easement prohibiting nuisance via noise, jarring, odor, smoke, heat, dust, water, or glare.</li>
+    <li><strong>Five Grounds (<span class="art-ref" data-art="694" tabindex="0">Art. 694</span>) &amp; Legal Easement (<span class="art-ref" data-art="682" tabindex="0">Art. 682</span>):</strong> A nuisance is any act, omission, establishment, business, or condition that:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> injures/endangers health or safety;</li>
+        <li><span class="enum-num">(2)</span> <mark class="hl hl-med hl-prof">annoys or offends the senses</mark> (e.g., all-night loud videoke);</li>
+        <li><span class="enum-num">(3)</span> shocks decency/morality;</li>
+        <li><span class="enum-num">(4)</span> obstructs public highways/streets/water; or</li>
+        <li><span class="enum-num">(5)</span> hinders/impairs property use.</li>
+      </ul>
+      <span class="art-ref" data-art="682" tabindex="0">Art. 682</span> (cited in passing during lecture as Art. 702) imposes a legal easement prohibiting nuisance via noise, jarring, odor, smoke, heat, dust, water, or glare.
+    </li>
     <li><strong>Classifications (<span class="art-ref" data-art="695" tabindex="0">Art. 695</span>):</strong> <em>Public</em> (affects community/neighborhood) vs. <em>Private</em> (not public). <em>Per Se</em> (nuisance at all times/circumstances, e.g., gambling den, brothel) vs. <em>Per Accidens</em> (becomes a nuisance due to locality/operation&mdash;<span class="case-ref" data-case="CASE-BENGZON" tabindex="0"><em>Bengzon v. Pangasinan</em></span> water plant next to home = nuisance; <span class="case-ref" data-case="CASE-DE-AYALA" tabindex="0"><em>De Ayala v. Barretto</em></span> brewery in semi-industrial district = NOT a nuisance because &ldquo;no one is entitled to absolute quiet&rdquo;).</li>
     <li><strong>Strict Duties (<span class="art-ref" data-art="696-698" tabindex="0">Arts. 696&ndash;698</span>):</strong> Successive owners/possessors failing to abate are liable like the creator (<span class="art-ref" data-art="696" tabindex="0">Art. 696</span>); abatement does not bar past damages (<span class="art-ref" data-art="697" tabindex="0">Art. 697</span>); and <mark class="hl hl-min hl-prof">lapse of time never legalizes any nuisance&mdash;action to abate is imprescriptible (<span class="art-ref" data-art="698" tabindex="0">Art. 698</span>)</mark>.</li>
     <li><strong>Public vs. Private Remedies (<span class="art-ref" data-art="699-707" tabindex="0">Arts. 699&ndash;707</span>) &amp; Fire Code (<span class="art-ref" data-art="RA9514-8,RA9514-9" tabindex="0">R.A. 9514 Secs. 8&ndash;9</span>):</strong> Public nuisances permit criminal prosecution, civil action by the mayor (<span class="art-ref" data-art="701" tabindex="0">Art. 701</span>) or specially injured private party (<span class="art-ref" data-art="703" tabindex="0">Art. 703</span>), or extrajudicial abatement via the District Health Officer (<span class="art-ref" data-art="700,702" tabindex="0">Arts. 700, 702</span>). Private nuisances (<span class="art-ref" data-art="705" tabindex="0">Art. 705</span>) permit civil action or extrajudicial abatement (<span class="art-ref" data-art="706" tabindex="0">Art. 706</span>, observing <span class="art-ref" data-art="704" tabindex="0">Art. 704</span> safeguards). Under <span class="art-ref" data-art="707" tabindex="0">Art. 707</span>, an abater pays damages if he causes unnecessary injury or the court finds no real nuisance. Fire Code <span class="art-ref" data-art="RA9514-8" tabindex="0">Sec. 8</span> prohibits blocking fire exits/lanes/hydrants or locking fire exits with occupants inside.</li>
@@ -1857,8 +1972,23 @@ details.quiz-card[open] summary {
   <h4 class="c-navy">5.2 Strict Product Liability Under <span class="art-ref" data-art="2187" tabindex="0">Art. 2187</span> &amp; <span class="art-ref" data-art="RA7394-97,RA7394-98,RA7394-99,RA7394-100" tabindex="0">Consumer Act Arts. 97&ndash;100</span></h4>
   <ul>
     <li><strong>Constructive Manufacturers (<span class="art-ref" data-art="RA7394-97" tabindex="0">Art. 97</span>):</strong> <mark class="hl hl-min hl-prof">Importers / manufacturer&rsquo;s representatives AND private-label supermarkets selling goods under their own brand (e.g., &ldquo;SM Bonus&rdquo; sugar) are legally deemed manufacturers.</mark></li>
-    <li><strong>When a Mere Tradesman/Seller Is Liable (<span class="art-ref" data-art="RA7394-98" tabindex="0">Art. 98</span>):</strong> Ordinarily NOT strictly liable, EXCEPT when: (1) manufacturer/producer/importer cannot be identified; (2) product lacks clear maker identification; or (3) seller fails to adequately preserve perishable goods. Component makers are jointly liable with assemblers (<span class="art-ref" data-art="RA7394-106" tabindex="0">Art. 106</span>).</li>
-    <li><strong>Four Defect Categories (M&ndash;D&ndash;P&ndash;W):</strong> (1) <strong>Manufacturing</strong> (unit deviates from specs); (2) <strong>Design</strong> (inherent design flaw); (3) <strong>Packaging/Presentation</strong> (unsafe container); (4) <strong>Absence of Appropriate Warning</strong> (<span class="art-ref" data-art="RA7394-74,RA7394-76,RA7394-77" tabindex="0">Arts. 74, 76&ndash;77</span>). Distinguish <em>defective</em> safety (<span class="art-ref" data-art="RA7394-97" tabindex="0">Art. 97</span>) from mere <em>imperfect</em> quality (<span class="art-ref" data-art="RA7394-100" tabindex="0">Art. 100</span>).</li>
+    <li><strong>When a Mere Tradesman/Seller Is Liable (<span class="art-ref" data-art="RA7394-98" tabindex="0">Art. 98</span>):</strong> Ordinarily NOT strictly liable, EXCEPT when:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> manufacturer/producer/importer cannot be identified;</li>
+        <li><span class="enum-num">(2)</span> product lacks clear maker identification; or</li>
+        <li><span class="enum-num">(3)</span> seller fails to adequately preserve perishable goods.</li>
+      </ul>
+      Component makers are jointly liable with assemblers (<span class="art-ref" data-art="RA7394-106" tabindex="0">Art. 106</span>).
+    </li>
+    <li><strong>Four Defect Categories (M&ndash;D&ndash;P&ndash;W):</strong>
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> <strong>Manufacturing</strong> (unit deviates from specs);</li>
+        <li><span class="enum-num">(2)</span> <strong>Design</strong> (inherent design flaw);</li>
+        <li><span class="enum-num">(3)</span> <strong>Packaging/Presentation</strong> (unsafe container);</li>
+        <li><span class="enum-num">(4)</span> <strong>Absence of Appropriate Warning</strong> (<span class="art-ref" data-art="RA7394-74,RA7394-76,RA7394-77" tabindex="0">Arts. 74, 76&ndash;77</span>).</li>
+      </ul>
+      Distinguish <em>defective</em> safety (<span class="art-ref" data-art="RA7394-97" tabindex="0">Art. 97</span>) from mere <em>imperfect</em> quality (<span class="art-ref" data-art="RA7394-100" tabindex="0">Art. 100</span>).
+    </li>
     <li><strong>Exploding Bottle &amp; Proof Analogy (<span class="case-ref" data-case="CASE-DE-SALAS" tabindex="0"><em>De Salas v. San Miguel Brewery</em></span>):</strong> Court rejected &ldquo;sudden temperature change&rdquo; as a fortuitous event because only one defective bottle exploded. Proving the defect existed before delivery without post-sale tampering works like modern e-commerce <strong>continuous unboxing video</strong> requirements.</li>
   </ul>
 </div>
@@ -1996,10 +2126,25 @@ details.quiz-card[open] summary {
 <div class="cram-hide">
   <h4 class="c-navy">6.3 Breach of Promise to Marry, Marital Obligations, Trespass, Malicious Prosecution &amp; Public Humiliation</h4>
   <ul>
-    <li><strong>Breach of Promise to Marry &amp; <em>In Pari Delicto</em>:</strong> <mark class="hl hl-min hl-prof">Not actionable <em>per se</em> (<span class="case-ref" data-case="CASE-HERMOSISIMA" tabindex="0"><em>Hermosisima</em></span>); consensual adult intimacy is not actionable (<em>Constantino</em>).</mark> Actionable under <span class="art-ref" data-art="21" tabindex="0">Art. 21</span> ONLY with an independent wrong: (1) wedding expenses (<span class="case-ref" data-case="CASE-DE-JESUS" tabindex="0"><em>De Jesus v. Syquia</em></span>); (2) 2-day walkout/public humiliation (<span class="case-ref" data-case="CASE-WASSMER" tabindex="0"><em>Wassmer v. Velez</em></span>); (3) fraudulent moral seduction (<span class="case-ref" data-case="CASE-BAKSH" tabindex="0"><em>Baksh v. CA</em></span>&mdash;<em>in pari delicto</em> inapplicable to deceived woman); (4) abduction &amp; coerced promise (<span class="case-ref" data-case="CASE-BUNAG" tabindex="0"><em>Bunag v. CA</em></span>). Independent seduction without promise is actionable (<span class="case-ref" data-case="CASE-PE" tabindex="0"><em>Pe v. Pe</em></span>; <span class="case-ref" data-case="CASE-QUIMIGUING" tabindex="0"><em>Quimiguing</em></span>), while unclean hands bar a lying married suitor (<span class="case-ref" data-case="CASE-GUEVARRA" tabindex="0"><em>Guevarra v. Banach</em></span>). <mark class="hl hl-med hl-prof"><em>Prof&rsquo;s Hypo:</em> If a man uses a marriage promise to induce intercourse and abandons the pregnant woman, file <span class="art-ref" data-art="21" tabindex="0">Art. 21</span> OR criminal <span class="art-ref" data-art="RA9262-5" tabindex="0">R.A. 9262 Sec. 5(i)</span> psychological violence (+ <span class="art-ref" data-art="RPC-100" tabindex="0">Art. 100 RPC</span> civil liability).</mark></li>
+    <li><strong>Breach of Promise to Marry &amp; <em>In Pari Delicto</em>:</strong> <mark class="hl hl-min hl-prof">Not actionable <em>per se</em> (<span class="case-ref" data-case="CASE-HERMOSISIMA" tabindex="0"><em>Hermosisima</em></span>); consensual adult intimacy is not actionable (<em>Constantino</em>).</mark> Actionable under <span class="art-ref" data-art="21" tabindex="0">Art. 21</span> ONLY with an independent wrong:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> wedding expenses (<span class="case-ref" data-case="CASE-DE-JESUS" tabindex="0"><em>De Jesus v. Syquia</em></span>);</li>
+        <li><span class="enum-num">(2)</span> 2-day walkout/public humiliation (<span class="case-ref" data-case="CASE-WASSMER" tabindex="0"><em>Wassmer v. Velez</em></span>);</li>
+        <li><span class="enum-num">(3)</span> fraudulent moral seduction (<span class="case-ref" data-case="CASE-BAKSH" tabindex="0"><em>Baksh v. CA</em></span>&mdash;<em>in pari delicto</em> inapplicable to deceived woman);</li>
+        <li><span class="enum-num">(4)</span> abduction &amp; coerced promise (<span class="case-ref" data-case="CASE-BUNAG" tabindex="0"><em>Bunag v. CA</em></span>).</li>
+      </ul>
+      Independent seduction without promise is actionable (<span class="case-ref" data-case="CASE-PE" tabindex="0"><em>Pe v. Pe</em></span>; <span class="case-ref" data-case="CASE-QUIMIGUING" tabindex="0"><em>Quimiguing</em></span>), while unclean hands bar a lying married suitor (<span class="case-ref" data-case="CASE-GUEVARRA" tabindex="0"><em>Guevarra v. Banach</em></span>). <mark class="hl hl-med hl-prof"><em>Prof&rsquo;s Hypo:</em> If a man uses a marriage promise to induce intercourse and abandons the pregnant woman, file <span class="art-ref" data-art="21" tabindex="0">Art. 21</span> OR criminal <span class="art-ref" data-art="RA9262-5" tabindex="0">R.A. 9262 Sec. 5(i)</span> psychological violence (+ <span class="art-ref" data-art="RPC-100" tabindex="0">Art. 100 RPC</span> civil liability).</mark>
+    </li>
     <li><strong>Marital Obligations:</strong> Inter-spousal tort damages generally barred because payment comes from common funds (<span class="case-ref" data-case="CASE-TY" tabindex="0"><em>Ty v. CA</em></span>); <em>Exception:</em> willful desertion + invalid foreign divorce (<span class="case-ref" data-case="CASE-TENCHAVEZ" tabindex="0"><em>Tenchavez v. Esca&ntilde;o</em></span>; <span class="art-ref" data-art="FC-68" tabindex="0">FC Art. 68</span>).</li>
     <li><strong>Property Trespass, Abortion &amp; Dismissal:</strong> Builder in good faith (<span class="art-ref" data-art="448,456" tabindex="0">Arts. 448, 456</span>) pays no damages unless negligent; builder in bad faith (<span class="art-ref" data-art="451" tabindex="0">Art. 451</span>) pays damages. <mark class="hl hl-med hl-prof">No crime of trespass to personal property under RPC (that is theft/robbery); trespass applies to real property</mark>, though utility cutoffs/route takeovers violate <span class="art-ref" data-art="21" tabindex="0">Art. 21</span>. In abortion (<span class="art-ref" data-art="RPC-257,RPC-258,RPC-259" tabindex="0">RPC 257&ndash;259</span>), husband must prove actual distress (<span class="case-ref" data-case="CASE-GELUZ" tabindex="0"><em>Geluz</em></span>). Oppressive dismissal violates <span class="art-ref" data-art="1701,21" tabindex="0">Arts. 1701 &amp; 21</span>.</li>
-    <li><strong>Malicious Prosecution vs. Abuse of Process (<span class="case-ref" data-case="CASE-DRILON" tabindex="0"><em>Drilon</em></span> vs. <span class="case-ref" data-case="CASE-GREGORIO" tabindex="0"><em>Gregorio</em></span>):</strong> Malicious prosecution (<span class="art-ref" data-art="2219" tabindex="0">Art. 2219(8)</span>) requires (1) prosecution ending in acquittal (bail/habeas discharge insufficient, though repeated unfounded preliminary-investigation dismissals count), (2) lack of probable cause, and (3) legal malice (prosecutor control does not shield private complainant; covers repeated DOJ/IBP/OCA harassment of ministerial officers). If malice/acquittal fails, sue for negligent abuse of process under <span class="art-ref" data-art="2176,26" tabindex="0">Art. 2176 + Art. 26</span> (<span class="case-ref" data-case="CASE-GREGORIO" tabindex="0"><em>Gregorio</em></span>).</li>
+    <li><strong>Malicious Prosecution vs. Abuse of Process (<span class="case-ref" data-case="CASE-DRILON" tabindex="0"><em>Drilon</em></span> vs. <span class="case-ref" data-case="CASE-GREGORIO" tabindex="0"><em>Gregorio</em></span>):</strong> Malicious prosecution (<span class="art-ref" data-art="2219" tabindex="0">Art. 2219(8)</span>) requires:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> prosecution ending in acquittal (bail/habeas discharge insufficient, though repeated unfounded preliminary-investigation dismissals count);</li>
+        <li><span class="enum-num">(2)</span> lack of probable cause; and</li>
+        <li><span class="enum-num">(3)</span> legal malice (prosecutor control does not shield private complainant; covers repeated DOJ/IBP/OCA harassment of ministerial officers).</li>
+      </ul>
+      If malice/acquittal fails, sue for negligent abuse of process under <span class="art-ref" data-art="2176,26" tabindex="0">Art. 2176 + Art. 26</span> (<span class="case-ref" data-case="CASE-GREGORIO" tabindex="0"><em>Gregorio</em></span>).
+    </li>
     <li><strong>Public Humiliation:</strong> Public slapping (<span class="case-ref" data-case="CASE-PATRICIO" tabindex="0"><em>Patricio v. Leviste</em></span>, intoxication no excuse; <span class="case-ref" data-case="CASE-FORD" tabindex="0"><em>Ford v. CA</em></span>; <span class="art-ref" data-art="RPC-359" tabindex="0">RPC 359</span>) and shopper harassment (<span class="case-ref" data-case="CASE-CALIFORNIA-CLOTHING" tabindex="0"><em>California Clothing</em></span>) are actionable; polite, discreet exclusion of an uninvited guest is NOT (<span class="case-ref" data-case="CASE-NIKKO" tabindex="0"><em>Nikko Hotel v. Reyes</em></span>).</li>
   </ul>
 </div>
@@ -2091,7 +2236,12 @@ details.quiz-card[open] summary {
       </tbody>
     </table>
   </div>
-  <p>Under <span class="art-ref" data-art="2199" tabindex="0">Article 2199</span>, actual damages are strictly <strong>compensatory, not punitive</strong>, covering (<span class="art-ref" data-art="2200" tabindex="0">Art. 2200</span>): (1) <strong><em>Damnum Emergens</em></strong> (actual direct loss) and (2) <strong><em>Lucrum Cessans</em></strong> (unrealized net profits). Liability scope differs by source (<span class="art-ref" data-art="2201,2202" tabindex="0">Arts. 2201&ndash;2202</span>):</p>
+  <p>Under <span class="art-ref" data-art="2199" tabindex="0">Article 2199</span>, actual damages are strictly <strong>compensatory, not punitive</strong>, covering (<span class="art-ref" data-art="2200" tabindex="0">Art. 2200</span>):</p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> <strong><em>Damnum Emergens</em></strong> (actual direct loss); and</li>
+    <li><span class="enum-num">(2)</span> <strong><em>Lucrum Cessans</em></strong> (unrealized net profits).</li>
+  </ul>
+  <p>Liability scope differs by source (<span class="art-ref" data-art="2201,2202" tabindex="0">Arts. 2201&ndash;2202</span>):</p>
   <ul>
     <li><strong>Contracts / Quasi-Contracts (Good Faith, <span class="art-ref" data-art="2201" data-para="1" tabindex="0">Art. 2201 par. 1</span>):</strong> Liable only for natural and probable consequences <em>foreseen or reasonably foreseeable</em> at constitution.</li>
     <li><strong>Contracts / Quasi-Contracts (Bad Faith / Fraud, <span class="art-ref" data-art="2201" data-para="2" tabindex="0">Art. 2201 par. 2</span>):</strong> Liable for <em>all damages reasonably attributable</em> to non-performance, regardless of foreseeability.</li>
@@ -2118,7 +2268,14 @@ details.quiz-card[open] summary {
   <h4 class="c-navy">7.2 Personal Injury, Death (<span class="art-ref" data-art="2206" tabindex="0">Art. 2206</span>) &amp; Lost Profits (<span class="art-ref" data-art="2200,2205" tabindex="0">Arts. 2200, 2205</span>)</h4>
   <ul>
     <li><strong>Personal Injury:</strong> Covers receipted medical/rehab expenses, causally linked reconstructive plastic surgery (cannot claim rhinoplasty for a foot injury), <strong>future medical/life-care expenses</strong> (preferred as lump sum, <span class="case-ref" data-case="CASE-RAMOS" tabindex="0"><em>Ramos v. CA</em></span>), and permanent impairment of earning capacity (<span class="art-ref" data-art="2205" tabindex="0">Art. 2205</span>; <span class="case-ref" data-case="CASE-BORROMEO" tabindex="0"><em>Borromeo v. Meralco</em></span>&mdash;amputated foot barred marine engineer license renewal).</li>
-    <li><strong>Death Claims (<span class="art-ref" data-art="2206" tabindex="0">Art. 2206</span>):</strong> (1) Medical/wake/funeral expenses with receipts (<mark class="hl hl-med hl-prof">post-funeral 40th-day commemorations excluded</mark>); (2) Civil indemnity (statutory &#8369;3,000 updated to &#8369;50,000/&#8369;70,000+ in addition to other actual damages); (3) Support to qualified dependents (&le;5 yrs); (4) <strong>Net Earning Capacity</strong> = Life Expectancy &times; [Gross Annual Income &minus; Necessary Living Expenses (fixed at <strong>50%</strong> if unproved)]. Informal earners (e.g., <em>sari-sari</em> store owners) may use testimonial proof.</li>
+    <li><strong>Death Claims (<span class="art-ref" data-art="2206" tabindex="0">Art. 2206</span>):</strong>
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> Medical/wake/funeral expenses with receipts (<mark class="hl hl-med hl-prof">post-funeral 40th-day commemorations excluded</mark>);</li>
+        <li><span class="enum-num">(2)</span> Civil indemnity (statutory &#8369;3,000 updated to &#8369;50,000/&#8369;70,000+ in addition to other actual damages);</li>
+        <li><span class="enum-num">(3)</span> Support to qualified dependents (&le;5 yrs);</li>
+        <li><span class="enum-num">(4)</span> <strong>Net Earning Capacity</strong> = Life Expectancy &times; [Gross Annual Income &minus; Necessary Living Expenses (fixed at <strong>50%</strong> if unproved)]. Informal earners (e.g., <em>sari-sari</em> store owners) may use testimonial proof.</li>
+      </ul>
+    </li>
     <li><strong>Non-Working Victims (<span class="case-ref" data-case="CASE-TEEHANKEE" tabindex="0"><em>Teehankee</em></span> vs. <em>Haumersen</em>):</strong> <mark class="hl hl-min hl-prof">Mere aspiration (e.g., college freshman wanting to be a pilot) is denied (<span class="case-ref" data-case="CASE-TEEHANKEE" tabindex="0"><em>People v. Teehankee, Jr.</em></span>); concrete foundational proof of unusual talent/trajectory allows recovery (<em>Haumersen v. Ford Motor Co.</em>).</mark> In the <strong>Rene Baterbonia Ateneo varsity recruit Socratic hypo</strong>, plaintiff&rsquo;s counsel proves trajectory via athletic awards, professor/coach testimonies, varsity scholarship, and Ateneo filtering&mdash;defeating defense claims of speculation.</li>
     <li><strong>Lost Profits (<span class="art-ref" data-art="2200" tabindex="0">Art. 2200</span>):</strong> Estimated via historical earnings or comparable operating units (e.g., 3 working trucks estimating 1 damaged truck), always based on <strong>net profits</strong>. Wrongful termination yields unrealized opportunity (<span class="case-ref" data-case="CASE-TALAMPAS" tabindex="0"><em>Talampas v. Moldex</em></span>&mdash;20% of balance), whereas a cancelled house sale where the owner keeps the house is not automatically a lost profit (<span class="case-ref" data-case="CASE-VELASCO" tabindex="0"><em>Velasco v. Meralco</em></span>).</li>
   </ul>
@@ -2132,7 +2289,14 @@ details.quiz-card[open] summary {
 <div class="cram-hide">
   <h4 class="c-navy">7.3 Attorney&rsquo;s Fees (<span class="art-ref" data-art="2208" tabindex="0">Art. 2208</span>), Interest (<span class="art-ref" data-art="2209-2213" tabindex="0">Arts. 2209&ndash;2213</span>), Mitigation (<span class="art-ref" data-art="2203" tabindex="0">Art. 2203</span>) &amp; Collateral Source (<span class="art-ref" data-art="2207" tabindex="0">Art. 2207</span>)</h4>
   <ul>
-    <li><strong>Attorney&rsquo;s Fees (<span class="art-ref" data-art="2208" tabindex="0">Art. 2208</span>):</strong> Distinguish ordinary client-paid fees from <em>extraordinary indemnity</em> paid by loser to winner. Absent stipulation, NOT recoverable except under <strong>11 statutory exceptions</strong> (Cluster 1: exemplary damages, forced 3rd-party litigation, malicious prosecution, clearly unfounded suit, gross/evident bad faith refusal; Cluster 2: legal support, laborers&rsquo; wages, workmen&rsquo;s compensation; Cluster 3: separate civil action <em>ex delicto</em>, double costs, just &amp; equitable). Must be pleaded, proved, justified in the <em>body</em> of the decision, and reasonable.</li>
+    <li><strong>Attorney&rsquo;s Fees (<span class="art-ref" data-art="2208" tabindex="0">Art. 2208</span>):</strong> Distinguish ordinary client-paid fees from <em>extraordinary indemnity</em> paid by loser to winner. Absent stipulation, NOT recoverable except under <strong>11 statutory exceptions</strong>:
+      <ul class="enum-list">
+        <li><span class="enum-num">C1.</span> Exemplary damages, forced 3rd-party litigation, malicious prosecution, clearly unfounded suit, gross/evident bad faith refusal;</li>
+        <li><span class="enum-num">C2.</span> Legal support, laborers&rsquo; wages, workmen&rsquo;s compensation;</li>
+        <li><span class="enum-num">C3.</span> Separate civil action <em>ex delicto</em>, double costs, just &amp; equitable.</li>
+      </ul>
+      Must be pleaded, proved, justified in the <em>body</em> of the decision, and reasonable.
+    </li>
     <li><strong>Interest (<span class="art-ref" data-art="1956,2209-2213" tabindex="0">Arts. 1956, 2209&ndash;2213</span>):</strong> Monetary interest (<span class="art-ref" data-art="1956" tabindex="0">Art. 1956</span>) requires writing; compensatory interest for delay (<span class="art-ref" data-art="2209" tabindex="0">Art. 2209</span>) requires no writing and defaults to <strong>6% per annum</strong>. Interest due earns legal interest from judicial demand (<span class="art-ref" data-art="2212" tabindex="0">Art. 2212</span>); unliquidated claims earn interest only once reasonably certain (<span class="art-ref" data-art="2213" tabindex="0">Art. 2213</span>).</li>
     <li><strong>Duty to Mitigate (<span class="art-ref" data-art="2203" tabindex="0">Art. 2203</span>):</strong> <mark class="hl hl-min hl-prof">Avoidable consequences are excluded</mark> (e.g., &#8369;50k broken windshield is recoverable, but &#8369;30k rain-ruined computer box from leaving the car uncovered outdoors is excluded). Equitable mitigation also applies under <span class="art-ref" data-art="2215" tabindex="0">Art. 2215</span>.</li>
     <li><strong>Collateral Source (<span class="art-ref" data-art="2207" tabindex="0">Art. 2207</span>) &amp; ECC:</strong> For insured property (&#8369;1M loss, &#8369;800k paid by insurer), insurer is subrogated for &#8369;800k and owner claims &#8369;200k deficiency&mdash;tortfeasor still pays full &#8369;1M. Life insurance is separate and NEVER deducted. ECC benefits vs. civil suit follow <strong>election of remedies</strong> (barred from double suit unless prior election was due to <em>mistake of fact</em>).</li>
@@ -2141,7 +2305,11 @@ details.quiz-card[open] summary {
 
 <div class="prof-alert">
   <div class="prof-alert-hdr">PROF&rsquo;S LITIGATION &amp; MEDIATION INSIGHT (INCLUDING FILM &amp; COURTROOM TIPS)</div>
-  <p>Mastering actual damages computation is indispensable because tort cases almost always pass through <strong>mediation</strong> before trial, where counsel who do not know statutory baselines risk getting <strong>lowballed</strong>. <em>Practice tips:</em> (1) When moving for a recess in court, formally lay the factual/legal foundation; (2) Watch <em>Erin Brockovich</em> (Netflix) for mass tort damages advocacy.</p>
+  <p>Mastering actual damages computation is indispensable because tort cases almost always pass through <strong>mediation</strong> before trial, where counsel who do not know statutory baselines risk getting <strong>lowballed</strong>. <em>Practice tips:</em></p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> When moving for a recess in court, formally lay the factual/legal foundation;</li>
+    <li><span class="enum-num">(2)</span> Watch <em>Erin Brockovich</em> (Netflix) for mass tort damages advocacy.</li>
+  </ul>
 </div>
 
 <figure class="img-figure">
@@ -2228,7 +2396,15 @@ details.quiz-card[open] summary {
     <li><strong>Concept, Purpose &amp; Death (<span class="art-ref" data-art="2217" tabindex="0">Art. 2217</span>):</strong> Covers physical suffering, mental anguish, fright, serious anxiety, besmirched reputation, wounded feelings, moral shock, and social humiliation. Restores spiritual <em>status quo ante</em> (not enrichment) and is <strong>purely personal / intransmissible upon plaintiff&rsquo;s death</strong>.</li>
     <li><strong>Proof &amp; Criminal Exceptions (<span class="art-ref" data-art="2216" tabindex="0">Art. 2216</span>):</strong> No proof of pecuniary value is needed, but claimant must normally allege and prove actual suffering caused by defendant. <em>Exceptions:</em> In <strong>murder/violent death</strong> and <strong>rape</strong>, moral damages are mandatory without separate proof of suffering. <mark class="hl hl-min hl-prof"><em>R.A. 9262 VAWC Socratic Rule:</em> Despite police practice, a <strong>psychological evaluation report is NOT legally required</strong> to prove VAWC psychological violence or moral damages&mdash;victim&rsquo;s testimony + corroboration suffice once causation is shown.</mark></li>
     <li><strong>Statutory Grounds (<span class="art-ref" data-art="2219,2220" tabindex="0">Arts. 2219 &amp; 2220</span>):</strong> <span class="art-ref" data-art="2219" tabindex="0">Art. 2219</span> (physical injuries from crime/quasi-delict, seduction/rape, adultery/concubinage, illegal arrest/search, libel/defamation, malicious prosecution, <span class="art-ref" data-art="309" tabindex="0">Art. 309</span> funeral disrespect, <span class="art-ref" data-art="21,26,27,32,33,34,35" tabindex="0">Arts. 21, 26&ndash;35</span>, and analogous cases) + <span class="art-ref" data-art="2220" tabindex="0">Art. 2220</span> (willful property injury; fraudulent/bad-faith breach of contract).</li>
-    <li><strong>Amount Factors &amp; Sentimental Value (<span class="art-ref" data-art="2218" tabindex="0">Art. 2218</span>):</strong> Sentimental value of property may be weighed. Tolentino&rsquo;s 4 factors: (1) Humiliation (<span class="case-ref" data-case="CASE-FORD" tabindex="0"><em>Ford</em></span>); (2) Pain &amp; Suffering (<span class="case-ref" data-case="CASE-DE-LEON" tabindex="0"><em>De Leon Brokerage</em></span>&mdash;bears NO relation to offender&rsquo;s wealth; <span class="case-ref" data-case="CASE-VALENZUELA-LI" tabindex="0"><em>Valenzuela</em></span> &#8369;1M); (3) Social/official standing (<span class="case-ref" data-case="CASE-YUCHENGCO" tabindex="0"><em>Yuchengco</em></span> &#8369;25M); (4) Age (Tolentino critiques denying anguish to a 3-year-old). Fixed benchmarks: &#8369;50k murder/quasi-delict death, &#8369;75k/&#8369;100k qualified rape (not unbending).</li>
+    <li><strong>Amount Factors &amp; Sentimental Value (<span class="art-ref" data-art="2218" tabindex="0">Art. 2218</span>):</strong> Sentimental value of property may be weighed. Tolentino&rsquo;s 4 factors:
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> Humiliation (<span class="case-ref" data-case="CASE-FORD" tabindex="0"><em>Ford</em></span>);</li>
+        <li><span class="enum-num">(2)</span> Pain &amp; Suffering (<span class="case-ref" data-case="CASE-DE-LEON" tabindex="0"><em>De Leon Brokerage</em></span>&mdash;bears NO relation to offender&rsquo;s wealth; <span class="case-ref" data-case="CASE-VALENZUELA-LI" tabindex="0"><em>Valenzuela</em></span> &#8369;1M);</li>
+        <li><span class="enum-num">(3)</span> Social/official standing (<span class="case-ref" data-case="CASE-YUCHENGCO" tabindex="0"><em>Yuchengco</em></span> &#8369;25M);</li>
+        <li><span class="enum-num">(4)</span> Age (Tolentino critiques denying anguish to a 3-year-old).</li>
+      </ul>
+      Fixed benchmarks: &#8369;50k murder/quasi-delict death, &#8369;75k/&#8369;100k qualified rape (not unbending).
+    </li>
     <li><strong>Who May Recover &amp; Corporate Exception:</strong> Generally only the injured party (except parents of abused female under Art. 2219(3), relatives under <span class="art-ref" data-art="309" tabindex="0">Art. 309</span>, and spouse/descendants/ascendants including <span class="art-ref" data-art="FC-216,FC-220" tabindex="0">FC 216/220</span> substitute parents for death under <span class="art-ref" data-art="2206" tabindex="0">Art. 2206(3)</span>&mdash;<strong>siblings are excluded</strong>). <mark class="hl hl-min hl-prof">Corporations cannot generally recover moral damages because they have no nervous system/feelings (<span class="case-ref" data-case="CASE-ABSCBN" tabindex="0"><em>ABS-CBN</em></span>), EXCEPT for libel/defamation under <span class="art-ref" data-art="2219" tabindex="0">Art. 2219(7)</span> (<span class="case-ref" data-case="CASE-FILIPINAS-BROADCASTING" tabindex="0"><em>Filipinas Broadcasting</em></span>; <span class="case-ref" data-case="CASE-MAMBULAO" tabindex="0"><em>Mambulao Lumber</em></span>).</mark></li>
   </ul>
 </div>
@@ -2324,7 +2500,15 @@ details.quiz-card[open] summary {
   <h4 class="c-navy">9.1 Temperate or Moderate Damages (<span class="art-ref" data-art="2224-2225" tabindex="0">Arts. 2224&ndash;2225</span>)</h4>
   <p>More than nominal but less than compensatory, temperate damages apply when <strong>some pecuniary loss has been suffered</strong>, its exact amount <strong>cannot be proved with certainty</strong>, and the award is <strong>reasonable</strong> (<span class="art-ref" data-art="2225" tabindex="0">Art. 2225</span>)&mdash;steering between unjust enrichment and unjust deprivation (e.g., burned <em>sari-sari</em> store lacking inventory logs).</p>
   <ul>
-    <li><strong>Authorizing Instances:</strong> (1) Theoretically provable loss lacking adequate receipts (<span class="case-ref" data-case="CASE-TUVERA" tabindex="0"><em>Republic v. Tuvera</em></span>); (2) Unreceipted estimates (<span class="case-ref" data-case="CASE-MURCIA" tabindex="0"><em>People v. Murcia</em></span>); (3) Wake and burial expenses lacking receipts or below &#8369;25,000 (<span class="case-ref" data-case="CASE-ABRAZALDO" tabindex="0"><em>People v. Abrazaldo</em></span>&mdash;<strong>&#8369;25,000 benchmark</strong>); (4) Injury to business credit/goodwill (<span class="case-ref" data-case="CASE-ARANETA-BOA" tabindex="0"><em>Araneta v. Bank of America</em></span>); (5) Loss of earning capacity when plainly established without income documents.</li>
+    <li><strong>Authorizing Instances:</strong>
+      <ul class="enum-list">
+        <li><span class="enum-num">(1)</span> Theoretically provable loss lacking adequate receipts (<span class="case-ref" data-case="CASE-TUVERA" tabindex="0"><em>Republic v. Tuvera</em></span>);</li>
+        <li><span class="enum-num">(2)</span> Unreceipted estimates (<span class="case-ref" data-case="CASE-MURCIA" tabindex="0"><em>People v. Murcia</em></span>);</li>
+        <li><span class="enum-num">(3)</span> Wake and burial expenses lacking receipts or below &#8369;25,000 (<span class="case-ref" data-case="CASE-ABRAZALDO" tabindex="0"><em>People v. Abrazaldo</em></span>&mdash;<strong>&#8369;25,000 benchmark</strong>);</li>
+        <li><span class="enum-num">(4)</span> Injury to business credit/goodwill (<span class="case-ref" data-case="CASE-ARANETA-BOA" tabindex="0"><em>Araneta v. Bank of America</em></span>);</li>
+        <li><span class="enum-num">(5)</span> Loss of earning capacity when plainly established without income documents.</li>
+      </ul>
+    </li>
     <li><strong>Coexistence Rule:</strong> <mark class="hl hl-min hl-prof">Generally awarded IN LIEU of actual damages (mutually exclusive with Nominal damages).</mark> <em>Chronic &amp; Continuing Injury Exception:</em> Actual and temperate damages <strong>MAY coexist</strong> without double recovery when actual covers <em>past receipted hospital bills</em> while temperate covers <em>uncertain future continuous therapy/care</em>.</li>
   </ul>
 
@@ -2339,7 +2523,11 @@ details.quiz-card[open] summary {
 
 <div class="prof-alert">
   <div class="prof-alert-hdr">PROF&rsquo;S SOCRATIC &amp; PRACTICE ALERTS &mdash; STUDY LEAVE, TROs &amp; GOVERNMENT CONTRACTS</div>
-  <p><strong>1. BJMP Paid Study Leave Rule:</strong> A 6-month paid study leave with a 2-year return-of-service contract requiring salary reimbursement upon early resignation operates as <strong>liquidated damages</strong> (pre-agreed breach sum), not merely a punitive fine. <strong>2. Commercial TRO Risk:</strong> In major BPO leases (e.g., TaskUs), even a 1-to-7-day TRO delaying handover can trigger millions in daily liquidated damages. <strong>3. Government Lawyers:</strong> Always enforce liquidated damages clauses against delayed contractors rather than accepting backdated inspection reports.</p>
+  <ul class="enum-list">
+    <li><span class="enum-num">1.</span> <strong>BJMP Paid Study Leave Rule:</strong> A 6-month paid study leave with a 2-year return-of-service contract requiring salary reimbursement upon early resignation operates as <strong>liquidated damages</strong> (pre-agreed breach sum), not merely a punitive fine.</li>
+    <li><span class="enum-num">2.</span> <strong>Commercial TRO Risk:</strong> In major BPO leases (e.g., TaskUs), even a 1-to-7-day TRO delaying handover can trigger millions in daily liquidated damages.</li>
+    <li><span class="enum-num">3.</span> <strong>Government Lawyers:</strong> Always enforce liquidated damages clauses against delayed contractors rather than accepting backdated inspection reports.</li>
+  </ul>
 </div>
 
 <div class="ui-elements">
