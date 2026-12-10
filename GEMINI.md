@@ -117,6 +117,8 @@ Insert before every major section (`<h3>`) to orient the reader across the whole
 #### 0.5. Mandatory Cram-Collapsible Lead-Ins (`.sub-context`), Flowing Sentences & Bar-Type ALAC Drills (v2.1)
 - **Never Drop Lists, Cards, Workflows, or Tables Cold:** Always precede every `.ui-elements`, `.ui-workflow`, `.table-scroll`, or top-level `<ul>`/`<ol>` (outside `.summary-capstone`) with a concise **1–2 sentence introductory lead-in** explaining what it governs, why it matters, or what distinction to watch for. Use `<p class="sub-context cram-hide">...</p>` for standalone lead-ins, or `<p class="sub-context">...</p>` when already inside `.cram-hide` or a card/table so Cram Mode stays compact.
 - **Complete, Flowing Sentences:** Write every `.ui-el-desc`, `.ui-elements-foot`, and body `<li>` inside `.cram-hide` as complete, natural sentences (no telegraphic `->`, `=>`, `w/`, `=`, or bare noun fragments). Keep `.summary-capstone` Quick Reviews tight and cram-ready.
+- **The "3-Fact Split Rule" (`.topic-sublist`):** Whenever a single narrative `<li>` inside `.cram-hide` contains **more than 2 sentences OR bundles 3+ distinct testable facts** (such as composition, appointment/removal, qualifications, disqualifications, procedure, or operational limits), break it down into a 1-sentence parent `<li>` anchor + an indented `<ul class="topic-sublist">` with short, bold-labeled sub-bullets (`<li><strong>Composition:</strong> ...</li>`). Do **not** over-nest short 1–2 sentence bullets (keep them flat). Keep `.ui-elements` (green numbered cards) strictly reserved for mandatory legal tests (cumulative elements, statutory requisites, exclusive grounds, or statutory exceptions); use `.topic-sublist` (or `.enum-list` for numbered steps, or a compact 2–3 column `.ui-table` for paired Qualifications vs. Disqualifications) for institutional profiles and multi-rule breakdowns.
+- **Strict Zero-Data-Change Rule (Retrofits / Reformatting):** When upgrading existing HTML notes, **never add** new legal facts, rules, cases, statutory sections, examples, or explanations not already in the file, and **never delete, omit, or summarize away** any existing fact, number, deadline, statutory pin, case name, `<mark>` highlight, or professor anecdote. Limit edits to structural cleanup (`.topic-sublist` splits, `.enum-list` splits, fixing telegraphic fragments, and strictly section-grounded lead-ins / Context Compass smoothing).
 - **Bar-Type Flagged Questions & ALAC Answers:** Format professor-flagged exam problems inside `.prof-alert` (outside `.cram-hide`) and Master Consolidation exam drills as Bar-type hypotheticals paired with collapsible `<details class="quiz-card">` **ALAC** answers (`.alac-subq`, `.alac-a`, `.alac-l`, `.alac-app`, `.alac-c`).
 
 #### 1. Uniform HTML Elements / Requisites Component (`.ui-elements` — MANDATORY & Outside `.cram-hide`)
@@ -307,7 +309,7 @@ Mermaid.js diagrams are **strictly prohibited**. Use `image-generator` (Nano Ban
   <p>Trailing doctrinal sentence or exception placed in its own paragraph.</p>
   ```
   *(Do not split bare statutory pinpoint citations such as `Sec. 60(a) and (b)` or `Rule 117, Sec. 3(a), (b)`.)*
-- **Mandatory Pre-Deploy Python QA Check:** Confirm `0` remaining genuine inline enumerations everywhere, `0` missing `<p class="sub-context ...">` lead-ins, `0` compass fields under 2 sentences or starting with headless verbs, `0` shorthand hits (`->`, `=>`, `w/`, `=`), balanced HTML tags, and `0` broken `data-art`/`data-case` popover keys.
+- **Mandatory Pre-Deploy Python QA Check (4-Point Guardrail):** Confirm after every edit that: (1) the exact count, order, and `src` paths of all `<figure class="img-figure">` blocks are 100% unchanged; (2) every `<option value="#...">` in `.nav-dropdown` resolves to an existing `id="..."`; (3) every `data-art` and `data-case` attribute resolves to an entry in the embedded `<script>` dictionaries (and all existing `<mark>`, `.art-ref`, `.case-ref` spans are preserved); and (4) all `<div>`, `<ul>`, `<ol>`, `<table>`, and `<figure>` tags are properly balanced, with `0` remaining genuine inline enumerations, `0` missing `<p class="sub-context ...">` lead-ins, `0` compass fields under 2 sentences or starting with headless verbs, and `0` shorthand hits (`->`, `=>`, `w/`, `=`).
 
 ---
 
@@ -958,6 +960,19 @@ blockquote {
 }
 .ui-el-desc .enum-list > li .enum-num {
   color: #166534;
+}
+.topic-sublist {
+  list-style: disc;
+  margin: 0.45rem 0 0.65rem 0.65rem;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 2.5px solid #CBD5E1;
+}
+.topic-sublist > li {
+  margin-bottom: 0.42rem;
+  line-height: 1.58;
+}
+.topic-sublist > li:last-child {
+  margin-bottom: 0.1rem;
 }
 
 /* Collapsible Bar-Type Quiz Cards & ALAC Answer Tags */

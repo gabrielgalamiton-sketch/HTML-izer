@@ -726,6 +726,21 @@ blockquote {
   color: #166534;
 }
 
+/* Indented 3-Fact Narrative Sub-List */
+.topic-sublist {
+  list-style: disc;
+  margin: 0.45rem 0 0.65rem 0.65rem;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 2.5px solid #CBD5E1;
+}
+.topic-sublist > li {
+  margin-bottom: 0.42rem;
+  line-height: 1.58;
+}
+.topic-sublist > li:last-child {
+  margin-bottom: 0.1rem;
+}
+
 @media (max-width: 720px) {
   .document-container {
     margin: 0.75rem;
@@ -1817,9 +1832,27 @@ li { margin-bottom: 0.38rem; }
     <h4>C. Service Contracts, Legal Retainerships &amp; Other Business Instruments</h4>
     <p class="sub-context">Drafting service agreements and legal retainerships requires separating fixed retainers from appearance fees while guarding against disguised employment relationships. The points below outline the key distinctions and protective clauses for these contracts.</p>
     <ul>
-      <li><strong>Service Contract vs. Piece of Work:</strong> Service contracts govern obligations <em>to do</em>; a contract for a piece of work emphasizes a particular output. Define <mark class="hl hl-med">scope, deliverables, deadlines, fees, client duties, acceptance/defect correction, change orders, confidentiality, and termination</mark>.</li>
-      <li><strong>Legal Retainership Agreement:</strong> <mark class="hl hl-prof">Separate the fixed monthly retainer (covering routine consultations and a set number of simple contracts) from graduated <strong>appearance fees</strong> tiered upward by court hierarchy from the MTC and RTC up to the CA and Supreme Court, and extend Attorney-Client Confidentiality under the CPRA to secretaries, paralegals, and law office staff.</mark></li>
-      <li><strong>Independent Contractor Clause vs. Labor Reality:</strong> <mark class="hl hl-min hl-prof">Calling someone an &ldquo;independent contractor&rdquo; does NOT settle legal status; the Four-Fold Test (especially the Control Test) and actual factual relationship govern under Labor Law</mark> (critiquing government COS templates lacking security of tenure).</li>
+      <li><strong>Service Contract vs. Piece of Work:</strong> Service and output-based contracts differ in their obligation and must define key operational terms:
+        <ul class="topic-sublist">
+          <li><strong>Service Contract:</strong> Governs obligations <em>to do</em>.</li>
+          <li><strong>Piece of Work:</strong> Emphasizes a particular output.</li>
+          <li><strong>Mandatory Terms to Define:</strong> Define <mark class="hl hl-med">scope, deliverables, deadlines, fees, client duties, acceptance/defect correction, change orders, confidentiality, and termination</mark>.</li>
+        </ul>
+      </li>
+      <li><strong>Legal Retainership Agreement:</strong> Retainership agreements must separate fixed retainers from graduated litigation fees and extend confidentiality across office personnel:
+        <ul class="topic-sublist">
+          <li><strong>Fixed Monthly Retainer:</strong> <mark class="hl hl-prof">Separate the fixed monthly retainer (covering routine consultations and a set number of simple contracts).</mark></li>
+          <li><strong>Graduated Appearance Fees:</strong> <mark class="hl hl-prof">Separate graduated <strong>appearance fees</strong> tiered upward by court hierarchy from the MTC and RTC up to the CA and Supreme Court.</mark></li>
+          <li><strong>CPRA Confidentiality Extension:</strong> <mark class="hl hl-prof">Extend Attorney-Client Confidentiality under the CPRA to secretaries, paralegals, and law office staff.</mark></li>
+        </ul>
+      </li>
+      <li><strong>Independent Contractor Clause vs. Labor Reality:</strong> Contract labels cannot settle legal status under Labor Law:
+        <ul class="topic-sublist">
+          <li><strong>Label Non-Conclusiveness:</strong> <mark class="hl hl-min hl-prof">Calling someone an &ldquo;independent contractor&rdquo; does NOT settle legal status.</mark></li>
+          <li><strong>Controlling Standard:</strong> <mark class="hl hl-min hl-prof">The Four-Fold Test (especially the Control Test) and actual factual relationship govern under Labor Law.</mark></li>
+          <li><strong>Government COS Templates:</strong> Critiquing government COS templates lacking security of tenure.</li>
+        </ul>
+      </li>
     </ul>
 
     <p class="sub-context">Beyond partnerships, leases, and retainers, commercial practice relies on specialized agreements for preliminary deals, loans, confidentiality, and dispute settlement. This table identifies the primary drafting concern and statutory anchor for each instrument.</p>
