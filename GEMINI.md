@@ -100,19 +100,24 @@ Every document opens its `<body>` with class `hl-mode-med` (`<body class="hl-mod
 ### CONTEXT & STATUTORY COMPASS, UNIFORM ELEMENTS CARD & EXECUTIVE UI CARDS
 
 #### 0. Contextual Breadcrumb & Statutory Compass Box (Outside `.cram-hide`)
-Insert before every major section (`<h3>`) to orient the reader across the whole subject:
+Insert before every major section (`<h3>`) to orient the reader across the whole subject. Write `STATUTORY ADDRESS`, `CHAIN-OF-LOGIC BRIDGE`, and `WHY THE LAW CARES` in **2–3 complete, grammatically sound sentences** each (never start with headless verb fragments like *"Governs..."* or *"Balances..."*). `CHAIN-OF-LOGIC BRIDGE` must explicitly name how the current topic grows out of the previous section and sets up the next; `WHY THE LAW CARES` must articulate both legal policy and the practical tension or mischief prevented:
 ```html
 <div class="context-compass">
   <div class="context-breadcrumb">
     [Prerequisite Stage / Chapter] → [Current Rule or Title] → <strong>[YOU ARE HERE: Present Topic]</strong> → [Next Stage / Remedy]
   </div>
   <div class="compass-grid">
-    <div><span class="compass-tag">STATUTORY ADDRESS</span> e.g., Rules of Criminal Procedure Rule 113 (Secs. 1–14) / Civil Code Arts. 1061–1077 / R.A. 11232 Secs. 22–28.</div>
-    <div><span class="compass-tag">CHAIN-OF-LOGIC BRIDGE</span> Explains how this section resolves the procedural or substantive issue left by the prior topic...</div>
-    <div><span class="compass-tag">WHY THE LAW CARES</span> Constitutional safeguard, procedural fairness, local autonomy, or commercial certainty.</div>
+    <div><span class="compass-tag">STATUTORY ADDRESS</span> This module is governed by R.A. No. 7160, Secs. 60–68. It must be read alongside R.A. No. 6770 and A.O. No. 18 (1987).</div>
+    <div><span class="compass-tag">CHAIN-OF-LOGIC BRIDGE</span> Building on the previous chapter on vacancies, this section governs how sitting officials are disciplined during their term. These rules prepare the reader for political Recall in the next chapter.</div>
+    <div><span class="compass-tag">WHY THE LAW CARES</span> Public office is a public trust requiring timely accountability. At the same time, strict timelines and bans prevent rival camps from weaponizing complaints for partisan harassment.</div>
   </div>
 </div>
 ```
+
+#### 0.5. Mandatory Cram-Collapsible Lead-Ins (`.sub-context`), Flowing Sentences & Bar-Type ALAC Drills (v2.1)
+- **Never Drop Lists, Cards, Workflows, or Tables Cold:** Always precede every `.ui-elements`, `.ui-workflow`, `.table-scroll`, or top-level `<ul>`/`<ol>` (outside `.summary-capstone`) with a concise **1–2 sentence introductory lead-in** explaining what it governs, why it matters, or what distinction to watch for. Use `<p class="sub-context cram-hide">...</p>` for standalone lead-ins, or `<p class="sub-context">...</p>` when already inside `.cram-hide` or a card/table so Cram Mode stays compact.
+- **Complete, Flowing Sentences:** Write every `.ui-el-desc`, `.ui-elements-foot`, and body `<li>` inside `.cram-hide` as complete, natural sentences (no telegraphic `->`, `=>`, `w/`, `=`, or bare noun fragments). Keep `.summary-capstone` Quick Reviews tight and cram-ready.
+- **Bar-Type Flagged Questions & ALAC Answers:** Format professor-flagged exam problems inside `.prof-alert` (outside `.cram-hide`) and Master Consolidation exam drills as Bar-type hypotheticals paired with collapsible `<details class="quiz-card">` **ALAC** answers (`.alac-subq`, `.alac-a`, `.alac-l`, `.alac-app`, `.alac-c`).
 
 #### 1. Uniform HTML Elements / Requisites Component (`.ui-elements` — MANDATORY & Outside `.cram-hide`)
 Whenever **any** statute, rule, crime, action, or doctrine specifies **elements, requisites, or mandatory conditions**, ALWAYS render them using this standardized `.ui-elements` layout so the reader recognizes elements instantaneously across all subjects:
@@ -292,7 +297,17 @@ Mermaid.js diagrams are **strictly prohibited**. Use `image-generator` (Nano Ban
   - Book/Doctrine Yellow (`#FEF9C3` / `#FDE047`): `.hl-min` (~15–20%), `.hl-med` (~35–45%, default), `.hl-max` (~60–75%).
   - Professor-Discussed Sky-Blue (`#DBEAFE` / `#60A5FA`): `.hl-prof` (visible across `MIN`/`MED`/`MAX`/`PROF ONLY`; hidden only in `HL: OFF`).
 - **Case Illustrations & Strict Exceptions:** `<blockquote>` (rust left border).
-- **Mandatory Enumeration New-Line SOP:** Whenever there is any numbered or lettered enumeration (requisites, elements, remedies, factors, tests, or steps such as `(1) ...; (2) ...; (3) ...` or `(a) ...; (b) ...`), **ALWAYS put each enumerated item on its own line** inside `.ui-elements`, `<ol>`, `<ol type="a">`, or `<ul>`—never compress multiple numbered or lettered items into one dense inline paragraph.
+- **ZERO INLINE ENUMERATION RULE (`.enum-list` — MANDATORY EVERYWHERE):** Whenever there is any enumeration of 2+ numbered or lettered items (`(1)... (2)...` or `(a)... (b)...`) inside body prose (`<p>`, `<li>`), `.ui-el-desc`, table cells (`<td>`), or `.summary-capstone`, **NEVER** compress multiple items inline in one dense block. Reserve `.ui-elements` cards for major statutory elements/requisites, and break every inline enumeration out into an indented `<ul class="enum-list">` (close `</p>` before `<ul>`, and place any trailing doctrinal sentence in a new `<p>` after `</ul>`):
+  ```html
+  <p><strong>Topic (<span class="art-ref" data-art="..." tabindex="0">Sec. ...</span>):</strong> Introductory sentence:</p>
+  <ul class="enum-list">
+    <li><span class="enum-num">(1)</span> <strong>Bold Key Phrase</strong> &mdash; complete explanation preserving marks and citations;</li>
+    <li><span class="enum-num">(2)</span> <strong>Bold Key Phrase</strong> &mdash; complete explanation.</li>
+  </ul>
+  <p>Trailing doctrinal sentence or exception placed in its own paragraph.</p>
+  ```
+  *(Do not split bare statutory pinpoint citations such as `Sec. 60(a) and (b)` or `Rule 117, Sec. 3(a), (b)`.)*
+- **Mandatory Pre-Deploy Python QA Check:** Confirm `0` remaining genuine inline enumerations everywhere, `0` missing `<p class="sub-context ...">` lead-ins, `0` compass fields under 2 sentences or starting with headless verbs, `0` shorthand hits (`->`, `=>`, `w/`, `=`), balanced HTML tags, and `0` broken `data-art`/`data-case` popover keys.
 
 ---
 
@@ -557,8 +572,9 @@ blockquote {
 .compass-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.32rem;
-  font-size: 0.88rem;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.58;
   color: #334155;
 }
 .compass-tag {
@@ -905,6 +921,93 @@ blockquote {
   font-size: 0.88rem;
   color: #1F2937;
 }
+
+/* Indented Scannable Enumeration Sub-List & Cram-Collapsible Lead-Ins */
+.sub-context {
+  margin: 0.35rem 0 0.75rem 0;
+  color: #334155;
+  line-height: 1.62;
+}
+.enum-list {
+  list-style: none;
+  margin: 0.4rem 0 0.5rem 0.65rem;
+  padding: 0.2rem 0 0.2rem 0.85rem;
+  border-left: 2.5px solid #93C5FD;
+}
+.enum-list > li {
+  margin: 0.24rem 0;
+  padding-left: 0;
+  line-height: 1.52;
+}
+.enum-list > li .enum-num {
+  display: inline-block;
+  font-weight: 800;
+  color: #1E3A8A;
+  margin-right: 0.32rem;
+  min-width: 1.45rem;
+}
+.ui-table td .enum-list {
+  margin: 0.3rem 0 0.2rem 0.25rem;
+  padding-left: 0.65rem;
+  font-size: 0.89rem;
+}
+.ui-el-desc .enum-list {
+  margin: 0.35rem 0 0.2rem 0.2rem;
+  padding-left: 0.75rem;
+  border-left-color: #86EFAC;
+}
+.ui-el-desc .enum-list > li .enum-num {
+  color: #166534;
+}
+
+/* Collapsible Bar-Type Quiz Cards & ALAC Answer Tags */
+details.quiz-card {
+  margin-top: 0.7rem;
+  background: #FFFFFF;
+  border: 1px solid #93C5FD;
+  border-radius: 6px;
+  padding: 0.5rem 0.85rem;
+}
+details.quiz-card summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #1E3A8A;
+  user-select: none;
+}
+details.quiz-card[open] summary {
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px dashed #CBD5E1;
+}
+.quiz-ans { font-size: 0.92rem; color: #1F2937; }
+.alac-subq { margin: 0.65rem 0; padding-top: 0.55rem; border-top: 1px dashed #CBD5E1; }
+.alac-subq:first-child { margin-top: 0.2rem; padding-top: 0; border-top: none; }
+.alac-subq-hdr { font-weight: 700; color: #1E3A8A; margin-bottom: 0.35rem; font-size: 0.94rem; }
+.alac-block { margin: 0.45rem 0; }
+.alac-basis {
+  background: #F0FDFA;
+  border: 1px solid #99F6E4;
+  border-left: 4px solid #0F766E;
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+  margin: 0.55rem 0;
+}
+.alac-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.08rem 0.44rem;
+  border-radius: 4px;
+  margin-right: 0.35rem;
+  vertical-align: middle;
+}
+.alac-a { background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }
+.alac-l { background: #0F766E; color: #FFFFFF; }
+.alac-app { background: #DBEAFE; color: #1E3A8A; border: 1px solid #93C5FD; }
+.alac-c { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
 
 @media (max-width: 720px) {
   .document-container {
