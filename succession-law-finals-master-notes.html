@@ -1616,6 +1616,60 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
   .gn-quiz-on .gn-card:not(.gn-revealed) .gn-back { display: block !important; }
 }
 
+.finals-priority-badge {
+  background: #FEF3C7;
+  color: #9A3412;
+  border: 1px solid #F59E0B;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-left: 6px;
+  letter-spacing: 0.03em;
+  display: inline-block;
+}
+.mod9-banner {
+  background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+  border: 1.5px solid #D97706;
+  border-left: 5px solid #B45309;
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+  margin: 1rem 0 1.25rem 0;
+  font-size: 0.92rem;
+  color: #78350F;
+}
+.img-slot {
+  border: 1.5px dashed #94A3B8;
+  background: #F8FAFC;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  margin: 0.85rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.84rem;
+  color: #475569;
+}
+.img-slot-tag {
+  background: #1E3A8A;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.img-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0;
+}
+.img-grid-2 .img-figure { margin: 0; }
+@media (max-width: 720px) {
+  .img-grid-2 { grid-template-columns: 1fr; }
+}
+
 </style>
 </head>
 <body class="hl-mode-med">
@@ -1674,6 +1728,15 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
       <option value="#summary-mod-7-partition">&nbsp;&nbsp;&nbsp;&nbsp;&#9733; Quick Review: Partition &amp; Distribution</option>
       <option value="#mod-8-recitation-lab">VIII. Comprehensive Estate Distribution &amp; Graded Recitation Lab (Nov 23 Ex. 1&ndash;9)</option>
       <option value="#summary-mod-8-recitation-lab">&nbsp;&nbsp;&nbsp;&nbsp;&#9733; Quick Review: Finals Computation &amp; Recitation Lab</option>
+      <option value="#mod-9-dec7-forecast">IX. &#9733; Dec 7 Last-Class Finals Forecast Lab (Problems 1A&ndash;12)</option>
+      <option value="#dec7-orientation">&nbsp;&nbsp;&#8627; Exam Orientation, Core Rules &amp; Representation Matrix</option>
+      <option value="#dec7-p1">&nbsp;&nbsp;&#8627; Problems 1A &amp; 1B: Legacy (Art. 1063) vs. Donation Inter Vivos</option>
+      <option value="#dec7-p2-4">&nbsp;&nbsp;&#8627; Problems 2&ndash;4: Collation, Impairment &amp; Inofficious Reduction</option>
+      <option value="#dec7-p5-6">&nbsp;&nbsp;&#8627; Problems 5&ndash;6: Sole Universal Heir vs. Preterition (Arts. 854 &amp; 996)</option>
+      <option value="#dec7-p7-8">&nbsp;&nbsp;&#8627; Problems 7&ndash;8: Predecease (Art. 1021) &amp; Earmarking Exception</option>
+      <option value="#dec7-p9-11">&nbsp;&nbsp;&#8627; Problems 9&ndash;11: Art. 992/902/990, 7-Scenario Drill &amp; Art. 985</option>
+      <option value="#dec7-p12">&nbsp;&nbsp;&#8627; Problem 12: Mariano Reyes City Bank Legacy (ISRAI Hierarchy)</option>
+      <option value="#summary-mod-9-dec7">&nbsp;&nbsp;&nbsp;&nbsp;&#9733; Quick Review: Dec 7 Last-Class Finals Forecast</option>
       <option value="#master-consolidation">Master Mnemonics, Golden Numbers &amp; Exam Logistics</option>
     </select>
     <select class="nav-ctrl-select" id="hlModeSelect" aria-label="Highlight Intensity Mode" onchange="const b=document.body; b.classList.remove('hl-mode-off','hl-mode-min','hl-mode-med','hl-mode-max','hl-mode-prof'); b.classList.add(this.value);">
@@ -1762,6 +1825,10 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
         <li><span class="enum-num">(5)</span> <strong>IC + SS:</strong> both expand <span class="c-rust">1/3 &rarr; <strong>1/2</strong></span> (<span class="art-ref" data-art="998" tabindex="0">Art. 998</span>);</li>
         <li><span class="enum-num">(6)</span> <strong>Solo Heir (LC, LP, IC, IP, or SS):</strong> expands <span class="c-rust">1/2 &rarr; <strong>100%</strong></span> (and <span class="art-ref" data-art="900" tabindex="0">Art. 900</span>&rsquo;s 1/3 <em>articulo mortis</em> cut applies ONLY in testacy, never intestacy!).</li>
       </ul>
+      <div class="prof-alert" style="margin-top:0.85rem;">
+        <div class="prof-alert-hdr">DEC 7 LAST-CLASS FINALS PRIORITY &mdash; PRETERITION VS. &ldquo;SOLE UNIVERSAL HEIR&rdquo;</div>
+        <p><strong>High-Probability Contrast (<a href="#dec7-p5-6" style="color:#9A3412; font-weight:700;">Module IX, Problems 5 &amp; 6 &rarr;</a>):</strong> In <strong>Problem 5</strong> (Juan&rsquo;s &#8369;12M estate), instituting friend Pedro as <em>&ldquo;sole universal heir&rdquo;</em> without naming compulsory heirs was construed as giving Pedro only the <strong>&#8369;1.5M disposable free portion</strong>&mdash;so there was <strong>no preterition</strong>. In <strong>Problem 6</strong> (Teresa&rsquo;s &#8369;6M estate), leaving a &#8369;1M diamond ring legacy to sister Clara and the <em>&ldquo;remainder&rdquo;</em> to husband Antonio while omitting legitimate children Anna &amp; Ben <strong>constituted preterition</strong> under <span class="art-ref" data-art="854" tabindex="0">Art. 854</span> (mere recognition without a share does not cure preterition).</p>
+      </div>
     </div>
     <section id="fractions-mastery" class="fm-root" aria-label="Succession Law: Master the Fractions">
       <div class="fm-hero">
@@ -2601,6 +2668,11 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 </figure>
 
 
+<div class="prof-alert">
+  <div class="prof-alert-hdr">DEC 7 LAST-CLASS FINALS PRIORITY &mdash; INTESTACY, IRON CURTAIN &amp; ART. 985 DRILLS</div>
+  <p><strong>Highest-Probability Finals Problems (<a href="#dec7-p9-11" style="color:#9A3412; font-weight:700;">Module IX, Problems 9&ndash;11 &rarr;</a>):</strong> (1) <strong>Problem 9 (4 Grandchildren D, E, F, G):</strong> Always include <em>&ldquo;ab intestato&rdquo;</em> when reciting <span class="art-ref" data-art="992" tabindex="0">Art. 992</span>; under <span class="art-ref" data-art="902" tabindex="0">Arts. 902</span> &amp; <span class="art-ref" data-art="990" tabindex="0">990</span>, F &amp; G represent illegitimate child C, while E is excluded. (2) <strong>Problem 10 (7-Scenario Rapid-Fire Drill):</strong> Covers <span class="art-ref" data-art="1001" tabindex="0">Art. 1001</span> (siblings + SS = 1/2 &ndash; 1/2), Scenario 6&rsquo;s codal 2:2:1 split vs. class recitation alert, and <span class="art-ref" data-art="1000" tabindex="0">Art. 1000</span>. (3) <strong>Problem 11 (Elena&rsquo;s &#8369;9M Estate):</strong> <span class="art-ref" data-art="985" tabindex="0">Art. 985</span> excludes mother Do&ntilde;a Rosa because legitimate grandchildren Marco &amp; Bea survive, while illegitimate grandchild Clara is barred by <span class="art-ref" data-art="992" tabindex="0">Art. 992</span>.</p>
+</div>
+
 <div class="summary-capstone" id="summary-mod-2-intestacy">
   <div class="summary-hdr">
     <h4>Quick Review &amp; Memory Aid &mdash; II. Intestate Succession &amp; <span class="art-ref" data-art="992" tabindex="0">Art. 992</span> (<span class="art-ref" data-art="960-1014" tabindex="0">Arts. 960&ndash;1014</span>)</h4>
@@ -2832,6 +2904,11 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
       </div>
     </div>
   </div>
+</div>
+
+<div class="prof-alert">
+  <div class="prof-alert-hdr">DEC 7 LAST-CLASS FINALS PRIORITY &mdash; PREDECEASE, EARMARKING &amp; ISRAI HIERARCHY</div>
+  <p><strong>Highest-Probability Finals Problems (<a href="#dec7-p7-8" style="color:#9A3412; font-weight:700;">Problems 7&ndash;8</a> &amp; <a href="#dec7-p12" style="color:#9A3412; font-weight:700;">Problem 12 &rarr;</a>):</strong> (1) <strong>Problem 7:</strong> Voluntary heir F cannot be represented (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>), while predeceased compulsory heir B leaves A taking the entire &frac12; legitime <em>in his own right</em> (<span class="art-ref" data-art="1021" tabindex="0">Art. 1021</span>). (2) <strong>Problem 8:</strong> Separate PNB vs. PBC bank deposits are <strong>earmarked</strong> (<span class="art-ref" data-art="1016" tabindex="0">Arts. 1016</span>&ndash;<span class="art-ref" data-art="1017" tabindex="0">1017</span>), so sister S takes by intestacy. (3) <strong>Problem 12 (<em>Mariano Reyes</em> &#8369;30k City Bank Legacy):</strong> Aliquot shares (&ldquo;1/3 each&rdquo;) in one bank account are <strong>not</strong> earmarking (<span class="art-ref" data-art="1017" tabindex="0">Art. 1017</span>), so <strong>accretion to B &amp; C prevails over intestacy</strong>.</p>
 </div>
 
 <div class="summary-capstone" id="summary-mod-3-accretion">
@@ -3564,6 +3641,11 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
   </table>
 </div>
 
+<div class="prof-alert">
+  <div class="prof-alert-hdr">DEC 7 LAST-CLASS FINALS PRIORITY &mdash; ART. 1063 LEGACY VS. DONATION INTER VIVOS</div>
+  <p><strong>Highest-Probability Finals Problems (<a href="#dec7-p1" style="color:#9A3412; font-weight:700;">Problems 1A&ndash;1B</a> &amp; <a href="#dec7-p2-4" style="color:#9A3412; font-weight:700;">Problems 2&ndash;4 &rarr;</a>):</strong> Contrast <strong>Problem 1A</strong> (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span> non-collationable &#8369;10k legacy &rarr; A = &#8369;55k, B = &#8369;45k) with <strong>Problem 1B</strong> (collationable &#8369;10k donation <em>inter vivos</em> &rarr; THE = &#8369;110k, A = &#8369;45k cash + &#8369;10k advance, B = &#8369;55k). Also drill <strong>Problems 2&ndash;4</strong>: watch temporal cues (<em>&ldquo;during his lifetime&rdquo;</em> vs. <em>&ldquo;in his will&rdquo;</em>), large &#8369;60k advance leaving A &#8369;0 from remainder, and Problem 4&rsquo;s <em>&ldquo;estate minus legacy = &#8369;20k&rdquo;</em> trap (&#8369;80k legacy reduced by &#8369;5k &rarr; A = &#8369;75k, B = &#8369;25k).</p>
+</div>
+
 <div class="summary-capstone" id="summary-mod-6-collation">
   <div class="summary-hdr">
     <h4>Quick Review &amp; Memory Aid &mdash; VI. Collation &amp; Reduction (<span class="art-ref" data-art="905,911-912,1061-1077" tabindex="0">Arts. 905, 911&ndash;912, 1061&ndash;1077</span>)</h4>
@@ -4091,6 +4173,503 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
   </div>
 </div>
 
+<!-- ==================== MODULE IX: DEC 7 LAST-CLASS FINALS FORECAST ==================== -->
+<div class="context-compass">
+  <div class="context-breadcrumb">
+    [Module VIII: Nov 23 Graded Recitation (Ex. 1&ndash;9)] &rarr; <strong>[YOU ARE HERE: Module IX &mdash; &#9733; Dec 7 Last-Class Finals Forecast Lab (Problems 1A&ndash;12)]</strong> &rarr; [Master Finals Consolidation]
+  </div>
+  <div class="compass-grid">
+    <div><span class="compass-tag">STATUTORY ADDRESS</span> This module synthesizes Civil Code <span class="art-ref" data-art="854" tabindex="0">Art. 854</span> (Preterition), <span class="art-ref" data-art="856" tabindex="0">Art. 856</span>, <span class="art-ref" data-art="886" tabindex="0">Arts. 886</span>&ndash;<span class="art-ref" data-art="911" tabindex="0">911</span> (Legitimes &amp; Reduction), <span class="art-ref" data-art="970" tabindex="0">Arts. 970</span>&ndash;<span class="art-ref" data-art="1001" tabindex="0">1001</span> (Representation, Iron Curtain &amp; Intestate Concurrence), <span class="art-ref" data-art="1015" tabindex="0">Arts. 1015</span>&ndash;<span class="art-ref" data-art="1021" tabindex="0">1021</span> (Accretion), and <span class="art-ref" data-art="1061" tabindex="0">Arts. 1061</span>&ndash;<span class="art-ref" data-art="1063" tabindex="0">1063</span> (Collation). It focuses on the exact twelve problem sets drilled during the final December 7 class meeting.</div>
+    <div><span class="compass-tag">CHAIN-OF-LOGIC BRIDGE</span> Building directly on Modules I&ndash;VIII, this final-class module stress-tests how collation, preterition, representation, earmarking, and intestate concurrence interact in real Bar-style computations. Mastering these twelve problems bridges your doctrinal preparation into the December 14 comprehensive Final Examination.</div>
+    <div><span class="compass-tag">WHY THE LAW CARES</span> Estate distribution errors rarely stem from arithmetic alone; they happen when examinees confuse lifetime donations with testamentary legacies, overlook the <em>ab intestato</em> boundary of the Iron Curtain Rule, or misroute a vacant share. Explicit statutory grounding ensures full legal credit even under strict no-calculator exam pressure.</div>
+  </div>
+</div>
+
+<h3 class="c-navy" id="mod-9-dec7-forecast">IX. &#9733; December 7 Last-Class Finals Forecast &amp; Master Problems (Problems 1A&ndash;12)</h3>
+
+<div class="mod9-banner" role="note">
+  <strong>HIGHEST FINALS PROBABILITY (DEC 7 LAST CLASS):</strong> These 12 problems (13 scenarios) were drilled on the final regular class day and carry the <strong>highest probability of appearing in the December 14 Final Examination</strong> (20 items, ~80% post-midterm / ~20% midterm, <strong>no calculators</strong>). Explicitly state the <strong>correct legal basis</strong> for every step&mdash;your professor emphasized that proper legal reasoning earns credit even if arithmetic slips.
+</div>
+
+<div class="rec-toolbar"><span><strong>Finals Forecast Active-Recall Drill:</strong> Hide all 13 Dec 7 resolutions, solve without a calculator, and click to reveal.</span><button type="button" class="rec-toggle-btn" id="rec9ToggleBtn" aria-pressed="false">Practice Mode: Hide All 13 Answers</button></div>
+
+<h4 class="c-navy" id="dec7-orientation">A. Final Exam Orientation, Core Rules &amp; Representation Matrix</h4>
+
+<div class="cram-hide">
+  <p class="sub-context">Before diving into the twelve worked problems, your professor reviewed the high-yield exam triad, the multiple senses of collation, disinheritance boundaries, legitime precision, and the structural divide between testate and intestate representation.</p>
+  <ul>
+    <li><strong>High-Yield Triad (Estate Distribution, Preterition &amp; <em>Reserva Troncal</em>):</strong> The second half of Succession centers on <strong>actual estate distribution</strong>, which alongside <strong>preterition</strong> and <em><strong>reserva troncal</strong></em> accounts for the bulk of Bar Examination questions. <em>Practice Note:</em> In actual Philippine practice, <em>reserva troncal</em> rarely arises because very few Filipinos execute wills; most estates are settled via a <strong>Deed of Extrajudicial Settlement</strong> or, for a sole heir, a <strong>Deed of Self-Adjudication</strong>.</li>
+    <li><strong>Senses of Collation (<span class="art-ref" data-art="1061" tabindex="0">Arts. 1061</span>&ndash;<span class="art-ref" data-art="1063" tabindex="0">1063</span>):</strong> Civil law authors use collation in two or three distinct senses: (1) <strong>Addition (Computation)</strong>&mdash;fictitiously adding collationable donations <em>inter vivos</em> to the net estate at death to form the Total Hereditary Estate (THE); (2) <strong>Imputation (Charging)</strong>&mdash;crediting the donation against the donee&rsquo;s legitime or the free portion; and (3) <strong>Reduction / Return / Equalization</strong>&mdash;reducing inofficious donations or equalizing co-heirs&rsquo; shares.</li>
+    <li><strong>Disinheritance (<span class="art-ref" data-art="915" tabindex="0">Arts. 915</span>&ndash;<span class="art-ref" data-art="921" tabindex="0">921</span>):</strong> There can be <strong>no valid disinheritance</strong> unless the cause is among the <strong>exclusive grounds</strong> in the Civil Code and complies strictly with all formal and substantive requisites.</li>
+    <li><strong>Legitime Precision &amp; Scope (<span class="art-ref" data-art="886" tabindex="0">Arts. 886</span>, <span class="art-ref" data-art="888" tabindex="0">888</span>):</strong> Always specify the exact surviving class when stating a legitime fraction&mdash;never say merely &ldquo;legitimate children get &frac12;,&rdquo; say &ldquo;legitimate children <strong>surviving alone</strong> get &frac12;&rdquo;&mdash;because concurring with a spouse or illegitimate children alters the free portion. <em>Note:</em> Legacies and devises were not formally lectured and carry lower weight than legitime and distribution.</li>
+    <li><strong>Right of Representation (<span class="art-ref" data-art="970" tabindex="0">Arts. 970</span>&ndash;<span class="art-ref" data-art="977" tabindex="0">977</span>, <span class="art-ref" data-art="856" tabindex="0">856</span>):</strong> A <strong>repudiating heir can never be represented</strong> (<span class="art-ref" data-art="977" tabindex="0">Art. 977</span>). In testate succession, representation covers <strong>only the legitime</strong> of a compulsory heir, and there is <strong>no right to represent a voluntary or instituted heir</strong> (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>).</li>
+  </ul>
+  <p class="sub-context">The comparison table below summarizes the professor&rsquo;s side-by-side distinction between representation in testate and intestate succession.</p>
+  <div class="table-scroll">
+    <table class="ui-table">
+      <thead><tr><th>Aspect</th><th>Testate Succession</th><th>Intestate Succession</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Grounds Triggering Representation</strong></td><td><mark class="hl hl-min hl-prof">Predecease, Incapacity, and Disinheritance</mark></td><td><mark class="hl hl-min hl-prof">Predecease and Incapacity only</mark></td></tr>
+        <tr><td><strong>Effect of Repudiation</strong></td><td>No representation (<span class="art-ref" data-art="977" tabindex="0">Art. 977</span>)</td><td>No representation (<span class="art-ref" data-art="977" tabindex="0">Art. 977</span>)</td></tr>
+        <tr><td><strong>Scope of Representation</strong></td><td>Covers <strong>only the legitime</strong> of the represented compulsory heir</td><td>Covers the <strong>entire intestate share</strong> of the represented heir</td></tr>
+        <tr><td><strong>Applicability to Voluntary Heirs</strong></td><td><strong>None</strong> &mdash; a voluntary/instituted heir cannot be represented (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>)</td><td>Not applicable (no voluntary heirs in intestacy)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="img-grid-2">
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/01_sec1_high_yield_and_practice.jpg" alt="High-yield Succession triad: Estate Distribution, Preterition, and Reserva Troncal, plus Extrajudicial Settlement practice note" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 33 &mdash; High-Yield Triad &amp; Practice Reality:</strong> Estate distribution, preterition, and <em>reserva troncal</em> anchor the Bar; in practice, most estates settle extrajudicially. <a href="images/succession-law-finals-master-notes/1207/01_sec1_high_yield_and_practice.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/02_sec1_collation_three_operations.jpg" alt="Three operations of collation: Addition to form THE, Imputation against legitime/FP, and Reduction/Equalization" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 34 &mdash; Three Operations of Collation:</strong> (1) Addition to compute THE, (2) Imputation against legitime or FP, and (3) Reduction/Equalization. <a href="images/succession-law-finals-master-notes/1207/02_sec1_collation_three_operations.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/03_sec1_disinheritance_exclusive_grounds.jpg" alt="Disinheritance requires an exclusive Civil Code ground and strict formal and substantive compliance" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 35 &mdash; Disinheritance Exclusive Grounds:</strong> No valid disinheritance without an exclusive Civil Code cause and strict formal compliance. <a href="images/succession-law-finals-master-notes/1207/03_sec1_disinheritance_exclusive_grounds.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/04_sec1_representation_testate_vs_intestate.jpg" alt="Testate vs. Intestate Representation: grounds, scope, and no representation for voluntary heirs or repudiating heirs" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 36 &mdash; Testate vs. Intestate Representation:</strong> Testate covers only legitime (PID); intestate covers full share (PI); never for repudiation or voluntary heirs. <a href="images/succession-law-finals-master-notes/1207/04_sec1_representation_testate_vs_intestate.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+</div>
+
+<h4 class="c-navy" id="dec7-p1">B. Problems 1A &amp; 1B: Legacy in a Will (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span>) vs. Donation <em>Inter Vivos</em></h4>
+
+<div class="cram-hide">
+  <p class="sub-context">Problems 1A and 1B isolate the single most fundamental distinction in estate computation: whether a &#8369;10,000 benefit to one of two legitimate children was given by will (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span>) or by donation during the decedent&rsquo;s lifetime (<span class="art-ref" data-art="908" tabindex="0">Arts. 908</span>, <span class="art-ref" data-art="909" tabindex="0">909</span>, <span class="art-ref" data-art="1061" tabindex="0">1061</span>).</p>
+  <div class="table-scroll">
+    <table class="ui-table">
+      <thead><tr><th>Feature</th><th>Problem 1A: Legacy in a Will (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span>)</th><th>Problem 1B: Donation <em>Inter Vivos</em> (<span class="art-ref" data-art="909" tabindex="0">Arts. 909</span>, <span class="art-ref" data-art="1061" tabindex="0">1061</span>)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Timing of Transfer</strong></td><td>Takes effect upon testator&rsquo;s death (<em>mortis causa</em>)</td><td>Delivered during testator&rsquo;s lifetime (<em>inter vivos</em>)</td></tr>
+        <tr><td><strong>Subject to Collation?</strong></td><td><mark class="hl hl-min hl-prof">No, unless testator provides otherwise</mark></td><td><mark class="hl hl-min hl-prof">Yes &mdash; treated as advance inheritance / legitime</mark></td></tr>
+        <tr><td><strong>Total Hereditary Estate (THE)</strong></td><td>Remains &#8369;100,000 (legacy is inside the estate)</td><td>&#8369;110,000 (&#8369;100,000 net estate + &#8369;10,000 donation)</td></tr>
+        <tr><td><strong>Where Charged</strong></td><td>Charged against the <strong>free portion</strong> (legitime unimpaired)</td><td>Imputed against the donee&rsquo;s <strong>legitime</strong> (<span class="art-ref" data-art="909" tabindex="0">Art. 909</span>)</td></tr>
+        <tr><td><strong>Final Distribution of Actual &#8369;100k Estate</strong></td><td><strong>A = &#8369;55,000</strong>; <strong>B = &#8369;45,000</strong></td><td><strong>A = &#8369;45,000</strong> (+ &#8369;10k advance = &#8369;55k); <strong>B = &#8369;55,000</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/05_sec2_legitime_and_free_portion.jpg" alt="Concept of Legitime (Art. 886) and Free Portion, emphasizing 'legitimate children surviving alone' precision" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 37 &mdash; Legitime &amp; Free Portion Precision:</strong> Always qualify the surviving class (e.g., &ldquo;legitimate children <em>surviving alone</em>&rdquo; = &frac12;) because concurring heirs alter the free portion. <a href="images/succession-law-finals-master-notes/1207/05_sec2_legitime_and_free_portion.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 1A &mdash; Non-Collationable Legacy to a Compulsory Heir (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Testator <em>T</em> has two legitimate children, <em>A</em> and <em>B</em>. In <em>T</em>&rsquo;s will, he gave <em>A</em> a legacy of &#8369;10,000. There was no other provision in the will. <em>T</em> dies leaving a net estate of &#8369;100,000.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">How should the estate be divided?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <p class="sub-context">Under <span class="art-ref" data-art="1063" tabindex="0">Article 1063</span>, property left by will is not subject to collation unless the testator provides otherwise, so <em>A</em>&rsquo;s legacy comes out of the whole free portion first.</p>
+    <ol>
+      <li><strong>Legitime &amp; Free Portion (&#8369;100,000 Estate):</strong> Legitimate children surviving alone get &frac12; as legitime = &#8369;50,000 (<strong>A = &#8369;25,000; B = &#8369;25,000</strong>). The remaining &frac12; is the free portion = <strong>&#8369;50,000</strong>.</li>
+      <li><strong>Satisfy the Legacy (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span>):</strong> The &#8369;10,000 legacy does not impair <em>B</em>&rsquo;s &#8369;25,000 legitime. Charge <strong>&#8369;10,000 to the free portion</strong> and award it to <strong>A</strong>.</li>
+      <li><strong>Distribute Undisposed Free Portion:</strong> Remaining free portion = &#8369;50,000 &minus; &#8369;10,000 = <strong>&#8369;40,000</strong>, which passes by intestacy equally to <em>A</em> and <em>B</em> (<strong>&#8369;20,000 each</strong>).</li>
+      <li><strong>Final Distribution (Total = &#8369;100,000):</strong> <mark class="hl hl-min hl-prof"><strong>A = &#8369;55,000</strong> (&#8369;25k legitime + &#8369;10k legacy + &#8369;20k intestate FP); <strong>B = &#8369;45,000</strong> (&#8369;25k legitime + &#8369;20k intestate FP).</mark></li>
+    </ol>
+    <p><strong>Socratic Pitfall Flagged (Mr. Galamiton &rarr; Mr. Baga):</strong> Deducting the &#8369;10,000 legacy from <em>A</em>&rsquo;s half of the free portion (giving &#8369;50k each) erroneously collates the legacy and nullifies the testator&rsquo;s intent to favor <em>A</em>.</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/06_sec2_problem1a_legacy_art1063.jpg" alt="Problem 1A: Art. 1063 non-collationable ₱10,000 legacy to A taken from free portion, yielding A=₱55,000 and B=₱45,000" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 38 &mdash; Problem 1A (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span> Legacy):</strong> A&rsquo;s &#8369;10,000 legacy is charged to the whole &#8369;50,000 free portion first; remaining &#8369;40,000 splits equally (<strong>A=&#8369;55k, B=&#8369;45k</strong>). <a href="images/succession-law-finals-master-notes/1207/06_sec2_problem1a_legacy_art1063.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 1B &mdash; Collationable Donation <em>Inter Vivos</em> (<span class="art-ref" data-art="908" tabindex="0">Arts. 908</span>, <span class="art-ref" data-art="909" tabindex="0">909</span>, <span class="art-ref" data-art="1061" tabindex="0">1061</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Same facts as Problem 1A (<em>T</em> has two legitimate children, <em>A</em> and <em>B</em>; net estate at death = &#8369;100,000, no debts), except that the &#8369;10,000 was given to <em>A</em> as a <strong>donation <em>inter vivos</em></strong> prior to <em>T</em>&rsquo;s death, and there is no will.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">How should the remaining &#8369;100,000 estate be divided?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Collation (Addition):</strong> &#8369;100,000 net estate + &#8369;10,000 donation <em>inter vivos</em> = <strong>THE = &#8369;110,000</strong>.</li>
+      <li><strong>Compute Shares on THE:</strong> Legitime (&frac12;) = &#8369;55,000 (A = &#8369;27,500; B = &#8369;27,500); Free Portion (&frac12;) = &#8369;55,000 intestate (A = &#8369;27,500; B = &#8369;27,500). Theoretical total = <strong>&#8369;55,000 each</strong>.</li>
+      <li><strong>Imputation (<span class="art-ref" data-art="909" tabindex="0">Art. 909</span>):</strong> Deduct the &#8369;10,000 advance inheritance from <em>A</em>&rsquo;s legitime (leaving &#8369;17,500 legitime balance + &#8369;27,500 FP = &#8369;45,000).</li>
+      <li><strong>Final Distribution of Actual &#8369;100,000 Estate:</strong> <mark class="hl hl-min hl-prof"><strong>A = &#8369;45,000</strong> (plus &#8369;10k advance = &#8369;55k total); <strong>B = &#8369;55,000</strong>.</mark></li>
+    </ol>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/07_sec2_problem1b_donation_inter_vivos.jpg" alt="Problem 1B: Collationable ₱10,000 donation inter vivos to A forms THE=₱110,000, yielding A=₱45,000 cash + ₱10,000 advance and B=₱55,000" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 39 &mdash; Problem 1B (Donation <em>Inter Vivos</em>):</strong> Adding A&rsquo;s &#8369;10k lifetime gift yields THE = &#8369;110,000; deducting A&rsquo;s advance leaves <strong>A=&#8369;45,000</strong> cash and <strong>B=&#8369;55,000</strong>. <a href="images/succession-law-finals-master-notes/1207/07_sec2_problem1b_donation_inter_vivos.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<h4 class="c-navy" id="dec7-p2-4">C. Problems 2&ndash;4: Collation, Impairment of Legitime &amp; Reduction of Inofficious Legacy</h4>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/08_sec3_impairment_5step_method.jpg" alt="Five-step method for testing impairment of legitime and spotting temporal cues" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 40 &mdash; 5-Step Impairment Test:</strong> Spot temporal cues (<em>&ldquo;during his lifetime&rdquo;</em> vs. <em>&ldquo;in his will&rdquo;</em>), compute THE, impute advances, and test for reduction. <a href="images/succession-law-finals-master-notes/1207/08_sec3_impairment_5step_method.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 2 &mdash; Collation of Lifetime Gift to Test Legitime Impairment (<span class="art-ref" data-art="908" tabindex="0">Arts. 908</span>&ndash;<span class="art-ref" data-art="909" tabindex="0">909</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof"><em>T</em> has two legitimate children, <em>X</em> and <em>Y</em>. <strong>During his lifetime</strong>, <em>T</em> gave child <em>X</em> &#8369;10,000. Later, <strong>in his will</strong>, <em>T</em> distributed his remaining estate of &#8369;90,000 as follows: &#8369;15,000 to <em>X</em>; &#8369;25,000 to <em>Y</em>; and &#8369;50,000 to his friend <em>F</em>. When <em>T</em> died, <em>X</em> complained, claiming he was not given his full legitime.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">Is <em>X</em> right?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Collate Lifetime Gift:</strong> &#8369;90,000 remaining estate + &#8369;10,000 donation <em>inter vivos</em> = <strong>THE = &#8369;100,000</strong>.</li>
+      <li><strong>Compute Legitimes &amp; FP:</strong> Legitime of <em>X</em> and <em>Y</em> (&frac12;) = &#8369;50,000 (<strong>X = &#8369;25,000; Y = &#8369;25,000</strong>). Free Portion = <strong>&#8369;50,000</strong> (friend <em>F</em> is a voluntary heir).</li>
+      <li><strong>Evaluate <em>X</em>&rsquo;s Total Share:</strong> &#8369;10,000 advance legitime + &#8369;15,000 under the will = <strong>&#8369;25,000</strong>. <em>Y</em> gets &#8369;25,000, and <em>F</em>&rsquo;s &#8369;50,000 fits inside the free portion.</li>
+      <li><strong>Conclusion:</strong> <mark class="hl hl-min hl-prof"><strong>No, <em>X</em> is not right.</strong> His &#8369;25,000 legitime was <strong>not impaired</strong>.</mark></li>
+    </ol>
+    <p><strong>Socratic Pitfall Flagged (Ms. Tadina):</strong> Watch temporal cues&mdash;<em>&ldquo;during his lifetime&rdquo;</em> signals a collationable donation <em>inter vivos</em>, while <em>&ldquo;in his will&rdquo;</em> signals testamentary dispositions. Also answer only the exact question posed.</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/09_sec3_problem2_collation_no_impairment.jpg" alt="Problem 2: X's ₱10,000 lifetime gift plus ₱15,000 in the will equals X's full ₱25,000 legitime; no impairment" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 41 &mdash; Problem 2 (No Impairment):</strong> Collating X&rsquo;s &#8369;10k lifetime gift (THE = &#8369;100k) shows &#8369;10k advance + &#8369;15k will = X&rsquo;s full &#8369;25k legitime. <a href="images/succession-law-finals-master-notes/1207/09_sec3_problem2_collation_no_impairment.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 3 &mdash; Large Donation <em>Inter Vivos</em> to One Compulsory Heir (<span class="art-ref" data-art="909" tabindex="0">Arts. 909</span>, <span class="art-ref" data-art="911" tabindex="0">911</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof"><em>X</em> has three legitimate children: <em>A</em>, <em>B</em>, and <em>C</em>. During his lifetime, <em>X</em> gave <em>A</em> a donation of &#8369;60,000. When <em>X</em> died, he left an estate of &#8369;30,000.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">Divide <em>X</em>&rsquo;s estate and determine whether the donation to <em>A</em> is inofficious.</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Collation:</strong> &#8369;30,000 remaining estate + &#8369;60,000 donation = <strong>THE = &#8369;90,000</strong>.</li>
+      <li><strong>Legitimes &amp; FP:</strong> Legitime (&frac12;) = &#8369;45,000 &divide; 3 = <strong>&#8369;15,000 each</strong> (<em>A</em>, <em>B</em>, <em>C</em>). Free Portion = <strong>&#8369;45,000</strong>.</li>
+      <li><strong>Impute <em>A</em>&rsquo;s &#8369;60,000 Donation:</strong> First &#8369;15,000 satisfies <em>A</em>&rsquo;s legitime in advance; excess &#8369;45,000 exhausts the entire &#8369;45,000 free portion with &#8369;0 excess.</li>
+      <li><strong>Inofficiousness &amp; Final Distribution (&#8369;30,000 Remaining Estate):</strong> <mark class="hl hl-min hl-prof">The donation is <strong>NOT inofficious</strong>. <strong>A = &#8369;0</strong> from the remaining estate; <strong>B = &#8369;15,000</strong>; <strong>C = &#8369;15,000</strong>.</mark></li>
+    </ol>
+    <p><strong>Socratic Pitfall Flagged (Mr. Ventura):</strong> Do not divide the remaining &#8369;30,000 among all three children; <em>A</em> already received his legitime plus the entire free portion in advance.</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/10_sec3_problem3_large_donation_not_inofficious.jpg" alt="Problem 3: A's ₱60,000 donation covers A's ₱15,000 legitime and the entire ₱45,000 free portion; remaining ₱30,000 goes to B and C (₱15,000 each)" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 42 &mdash; Problem 3 (Large Advance Not Inofficious):</strong> A&rsquo;s &#8369;60k gift covers A&rsquo;s &#8369;15k legitime + entire &#8369;45k FP; remaining &#8369;30k goes solely to <strong>B (&#8369;15k)</strong> and <strong>C (&#8369;15k)</strong>. <a href="images/succession-law-finals-master-notes/1207/10_sec3_problem3_large_donation_not_inofficious.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 4 &mdash; Excessive Testamentary Legacy (&ldquo;Minus Legacy = &#8369;20k&rdquo; Trap) (<span class="art-ref" data-art="907" tabindex="0">Arts. 907</span>, <span class="art-ref" data-art="911" tabindex="0">911</span>, <span class="art-ref" data-art="1063" tabindex="0">1063</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof"><em>T</em> has two legitimate children, <em>A</em> and <em>B</em>. In his will, <em>T</em> gave <em>A</em> a legacy of &#8369;80,000. When <em>T</em> died, his estate <strong>minus <em>A</em>&rsquo;s legacy</strong> would only be &#8369;20,000.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">Should <em>A</em>&rsquo;s legacy be reduced?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Determine THE:</strong> Because the &#8369;80,000 is a <strong>legacy</strong> (not a lifetime donation), it stays inside the estate at death: <strong>THE = &#8369;80,000 + &#8369;20,000 = &#8369;100,000</strong>.</li>
+      <li><strong>Legitimes &amp; FP:</strong> Legitime (&frac12;) = &#8369;50,000 (<strong>A = &#8369;25,000; B = &#8369;25,000</strong>). Free Portion = <strong>&#8369;50,000</strong>.</li>
+      <li><strong>Impairment &amp; Reduction:</strong> Awarding the full &#8369;80,000 legacy leaves only &#8369;20,000 for <em>B</em>, impairing <em>B</em>&rsquo;s &#8369;25,000 legitime by <strong>&#8369;5,000</strong>. <mark class="hl hl-min hl-prof"><strong>Yes, <em>A</em>&rsquo;s legacy must be reduced by &#8369;5,000</strong> (to the &#8369;50,000 FP, plus <em>A</em>&rsquo;s &#8369;25,000 legitime): <strong>A = &#8369;75,000; B = &#8369;25,000</strong>.</mark></li>
+    </ol>
+    <p><strong>Socratic Pitfalls Flagged (Mr. Ventura &amp; Ms. Morabe):</strong> (1) Never mistake a legacy for a lifetime donation; (2) Never write &ldquo;&#8369;25,000 will go to A and B <em>equally</em>&rdquo; (which means &#8369;12,500 each)&mdash;always write &ldquo;<strong>&#8369;25,000 each</strong>&rdquo;; (3) <em>B</em> does not share in the free portion because the &#8369;80k legacy showed intent to give the whole FP to <em>A</em>.</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/11_sec3_problem4_excessive_legacy_reduced.jpg" alt="Problem 4: Estate minus ₱80,000 legacy = ₱20,000 means THE = ₱100,000; legacy is reduced by ₱5,000 so A = ₱75,000 and B = ₱25,000" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 43 &mdash; Problem 4 (Excessive Legacy Reduced):</strong> Reconstitute THE (&#8369;80k + &#8369;20k = &#8369;100k); reduce A&rsquo;s legacy by &#8369;5k to protect B&rsquo;s &#8369;25k legitime (<strong>A=&#8369;75k, B=&#8369;25k</strong>). <a href="images/succession-law-finals-master-notes/1207/11_sec3_problem4_excessive_legacy_reduced.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<h4 class="c-navy" id="dec7-p5-6">D. Problems 5&ndash;6: &ldquo;Sole Universal Heir&rdquo; vs. Preterition (<span class="art-ref" data-art="854" tabindex="0">Arts. 854</span> &amp; <span class="art-ref" data-art="996" tabindex="0">996</span>)</h4>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/12_sec4_concurrence_bar_favorite_formula.jpg" alt="Bar-favorite concurrence formula: Legitimate Children + Surviving Spouse + Illegitimate Child" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 44 &mdash; Bar-Favorite Concurrence Formula:</strong> 2+ LCs (&frac12;) + Surviving Spouse (equal to 1 LC) + Illegitimate Child (&frac12; of 1 LC), remainder = Free Portion. <a href="images/succession-law-finals-master-notes/1207/12_sec4_concurrence_bar_favorite_formula.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 5 &mdash; Concurrence of 2 LC + SS + 1 IC with &ldquo;Sole Universal Heir&rdquo; (<span class="art-ref" data-art="888" tabindex="0">Arts. 888</span>, <span class="art-ref" data-art="892" tabindex="0">892</span>, <span class="art-ref" data-art="895" tabindex="0">895</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Juan died leaving a valid will and a net hereditary estate of <strong>&#8369;12,000,000</strong>. In his will, he instituted his best friend, Pedro, as his <strong>&ldquo;sole universal heir.&rdquo;</strong> Juan is survived by his legitimate spouse, two legitimate children, and one recognized illegitimate child.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">How should Juan&rsquo;s estate be distributed?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Two Legitimate Children (&frac12; of &#8369;12M, <span class="art-ref" data-art="888" tabindex="0">Art. 888</span>):</strong> &#8369;6,000,000 total &rarr; <strong>&#8369;3,000,000 each</strong>.</li>
+      <li><strong>Surviving Spouse (equal to 1 LC, <span class="art-ref" data-art="892" tabindex="0">Art. 892</span>):</strong> <strong>&#8369;3,000,000</strong> (from FP).</li>
+      <li><strong>One Recognized Illegitimate Child (&frac12; of 1 LC, <span class="art-ref" data-art="895" tabindex="0">Art. 895</span>):</strong> <strong>&#8369;1,500,000</strong> (from FP).</li>
+      <li><strong>Total Compulsory Legitimes:</strong> &#8369;6,000,000 + &#8369;3,000,000 + &#8369;1,500,000 = <strong>&#8369;10,500,000</strong>.</li>
+      <li><strong>Disposable Free Portion &amp; Pedro&rsquo;s Share:</strong> <mark class="hl hl-min hl-prof">&#8369;12,000,000 &minus; &#8369;10,500,000 = <strong>&#8369;1,500,000</strong>, which goes to Pedro as instituted sole universal heir.</mark></li>
+    </ol>
+  </div></details>
+</div>
+
+<div class="prof-alert">
+  <div class="prof-alert-hdr">PROF&rsquo;S TAKE / CLASS ALERT &mdash; WHY PROBLEM 5 HAD NO PRETERITION (CONTRAST WITH PROBLEM 6)</div>
+  <p><strong>Will Phrasing Distinction (Mr. Macalino&rsquo;s Recitation):</strong> Juan did <strong>not</strong> write <em>&ldquo;all my estate amounting to &#8369;12,000,000 shall go to Pedro.&rdquo;</em> Instituting Pedro as <strong>&ldquo;sole universal heir&rdquo;</strong> was construed in this problem to mean only the <strong>disposable free portion (&#8369;1.5M)</strong>, leaving compulsory legitimes intact. Contrast this directly with <strong>Problem 6</strong> below, where disposing of a specific legacy and the <em>&ldquo;remainder&rdquo;</em> while omitting legitimate children <strong>did</strong> constitute preterition.</p>
+</div>
+
+<div class="img-grid-2">
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/13_sec4_problem5_juan_12m_sole_universal_heir.jpg" alt="Problem 5: Juan's ₱12M estate split among 2 LCs (₱3M each), Spouse (₱3M), IC (₱1.5M), and Pedro as sole universal heir (₱1.5M FP)" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 45 &mdash; Problem 5 (Juan&rsquo;s &#8369;12M Estate):</strong> 2 LCs = &#8369;3M each, SS = &#8369;3M, IC = &#8369;1.5M; Pedro takes the &#8369;1.5M FP (no preterition). <a href="images/succession-law-finals-master-notes/1207/13_sec4_problem5_juan_12m_sole_universal_heir.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/14_sec5_preterition_art854_requisites_effects.jpg" alt="Art. 854 Preterition requisites and effects: total omission in direct line annuls institution of heir while preserving non-inofficious legacies" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 46 &mdash; <span class="art-ref" data-art="854" tabindex="0">Art. 854</span> Preterition Requisites &amp; Effects:</strong> Total omission of direct-line compulsory heir annuls institution; non-inofficious legacies survive. <a href="images/succession-law-finals-master-notes/1207/14_sec5_preterition_art854_requisites_effects.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+</div>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 6 &mdash; Preterition, Diamond Ring Legacy &amp; <span class="art-ref" data-art="996" tabindex="0">Art. 996</span> Intestacy (<span class="art-ref" data-art="854" tabindex="0">Art. 854</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Teresa died leaving a net estate of <strong>&#8369;6,000,000</strong>. In her will, she gave a specific legacy of a <strong>diamond ring worth &#8369;1,000,000</strong> to her sister, Clara, and for the remainder of her estate, she instituted her husband, Antonio. Teresa was survived by Antonio (husband), Anna (legitimate daughter), and Ben (legitimate son), whom she completely forgot to mention in her will.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">How should Teresa&rsquo;s estate be distributed?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Identify Preterition (<span class="art-ref" data-art="854" tabindex="0">Art. 854</span>):</strong> Anna and Ben are compulsory heirs <strong>in the direct line</strong> totally omitted from the will (note: a spouse is not in the direct line). Thus, <strong>preterition exists</strong>: Antonio&rsquo;s institution to the remainder is <strong>annulled</strong>, while Clara&rsquo;s &#8369;1M legacy (personal property = legacy, not devise) remains valid if <strong>not inofficious</strong>.</li>
+      <li><strong>Test Inofficiousness Against Legitimes:</strong> 2 LCs (&frac12;) = &#8369;3,000,000 (Anna &#8369;1.5M; Ben &#8369;1.5M); Spouse Antonio = &#8369;1,500,000. Total legitimes = &#8369;4,500,000; <strong>Free Portion = &#8369;1,500,000</strong>. Because the free portion is &#8369;1.5M, Clara&rsquo;s &#8369;1M diamond ring <strong>does not impair the &#8369;4.5M legitimes</strong> and is valid.</li>
+      <li><strong>Intestate Distribution of Remainder (<span class="art-ref" data-art="996" tabindex="0">Art. 996</span>):</strong> Remaining &#8369;5,000,000 passes by intestacy equally among Antonio, Anna, and Ben (1/3 each): <mark class="hl hl-min hl-prof"><strong>Clara = &#8369;1,000,000</strong> (diamond ring legacy); <strong>Antonio = &#8369;1,666,666.67</strong>; <strong>Anna = &#8369;1,666,666.67</strong>; <strong>Ben = &#8369;1,666,666.67</strong>.</mark></li>
+    </ol>
+    <p><strong>Socratic Pitfalls Flagged (Mr. Tumbawan):</strong> (1) Even if Teresa wrote <em>&ldquo;I recognize Anna and Ben as my legitimate children&rdquo;</em> without giving them any share, <strong>preterition still exists</strong>; (2) Frame non-inofficiousness around the <strong>free portion (&#8369;1.5M)</strong> not impairing the &#8369;4.5M legitimes, not merely by pointing to &ldquo;&#8369;500k left over.&rdquo;</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/15_sec5_problem6_teresa_6m_diamond_ring_art996.jpg" alt="Problem 6: Teresa's ₱6M estate — Clara keeps ₱1M diamond ring legacy inside ₱1.5M FP; Antonio, Anna, and Ben split ₱5M equally under Art. 996" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 47 &mdash; Problem 6 (Teresa&rsquo;s &#8369;6M Preterition):</strong> Clara&rsquo;s &#8369;1M ring fits inside &#8369;1.5M FP; remaining &#8369;5M splits equally among Antonio, Anna, and Ben (<strong>&#8369;1,666,666.67 each</strong>). <a href="images/succession-law-finals-master-notes/1207/15_sec5_problem6_teresa_6m_diamond_ring_art996.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<h4 class="c-navy" id="dec7-p7-8">E. Problems 7&ndash;8: Predecease (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span> vs. <span class="art-ref" data-art="1021" tabindex="0">Art. 1021</span>) &amp; Earmarking Exception (<span class="art-ref" data-art="1016" tabindex="0">Arts. 1016</span>&ndash;<span class="art-ref" data-art="1017" tabindex="0">1017</span>)</h4>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/16_sec6_accretion_own_right_earmarking.jpg" alt="Right of Accretion (Art. 1015), Own Right in Legitime (Art. 1021), and Earmarking Exception (Arts. 1016-1017)" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 48 &mdash; Accretion, Own Right &amp; Earmarking:</strong> No accretion in the legitime (<span class="art-ref" data-art="1021" tabindex="0">Art. 1021</span>); earmarking separate properties blocks accretion (<span class="art-ref" data-art="1016" tabindex="0">Arts. 1016</span>&ndash;<span class="art-ref" data-art="1017" tabindex="0">1017</span>). <a href="images/succession-law-finals-master-notes/1207/16_sec6_accretion_own_right_earmarking.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 7 &mdash; Predecease of Voluntary Heir vs. Compulsory Heir (<span class="art-ref" data-art="856" tabindex="0">Arts. 856</span>, <span class="art-ref" data-art="1021" tabindex="0">1021</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Testator <em>T</em> (<em>P</em>) has two legitimate children, <em>A</em> and <em>B</em>. In his will, he distributed his &#8369;100,000 estate: <strong>&frac14; to <em>A</em></strong> (&#8369;25,000), <strong>&frac14; to <em>B</em></strong> (&#8369;25,000), and <strong>&frac12; to his friend <em>F</em></strong> (&#8369;50,000). <em>F</em> has a child, <em>F-1</em>.</mark></p>
+  <p><strong>Questions:</strong> <mark class="hl-prof">(1) If <em>F</em> predeceases <em>T</em>, can <em>F-1</em> represent <em>F</em>? (2) If <em>B</em> predeceases <em>T</em> without descendants, how does <em>A</em> take the full legitime? (3) Under the original will (all surviving), is there any impairment?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Can <em>F-1</em> represent <em>F</em>?</strong> <mark class="hl hl-min hl-prof"><strong>No.</strong> <em>F</em> is a voluntary heir; there is <strong>no right of representation</strong> for voluntary heirs (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>).</mark></li>
+      <li><strong>How does <em>A</em> take the full legitime if <em>B</em> predeceases without descendants?</strong> <mark class="hl hl-min hl-prof"><strong>In his own right</strong> (<span class="art-ref" data-art="1021" tabindex="0">Art. 1021</span>)&mdash;there is <strong>no accretion in the legitime</strong>; <em>A</em> becomes the sole surviving legitimate child entitled to the full &frac12; legitime (&#8369;50,000).</mark> (<em>Mr. Rimando initially misanswered accretion, then representation.</em>)</li>
+      <li><strong>Any impairment if all survive?</strong> <strong>None.</strong> <em>A</em> and <em>B</em>&rsquo;s total legitime is &#8369;50,000 (&frac14; each); <em>F</em>&rsquo;s &#8369;50,000 fits wholly in the free portion.</li>
+    </ol>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/17_sec6_problem7_voluntary_vs_compulsory_predecease.jpg" alt="Problem 7: Voluntary heir F cannot be represented (Art. 856); B predeceases without issue so A takes full ₱50,000 legitime in his own right (Art. 1021)" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 49 &mdash; Problem 7 (Voluntary vs. Compulsory Predecease):</strong> F-1 cannot represent F (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>); upon B&rsquo;s predecease, A takes the full &#8369;50k legitime <strong>in his own right</strong> (<span class="art-ref" data-art="1021" tabindex="0">Art. 1021</span>). <a href="images/succession-law-finals-master-notes/1207/17_sec6_problem7_voluntary_vs_compulsory_predecease.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 8 &mdash; Earmarking Exception to Accretion (<span class="art-ref" data-art="1016" tabindex="0">Arts. 1016</span>&ndash;<span class="art-ref" data-art="1017" tabindex="0">1017</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Testator <em>T</em> bequeathed <strong>&#8369;10,000 deposited at PNB (Bank 1)</strong> to friend <em>F</em>, and <strong>&#8369;10,000 deposited at PBC (Bank 2)</strong> to friend <em>F-1</em>. No substitute was appointed. <em>T</em>&rsquo;s sister, <em>S</em>, was given nothing in the will. If <em>F</em> repudiates his legacy, who receives the &#8369;10,000 at PNB?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ul>
+      <li><strong>No Accretion to <em>F-1</em>:</strong> Because <em>T</em> <strong>earmarked</strong> separate bank deposits (PNB vs. PBC), <em>F</em> and <em>F-1</em> were not called to the <em>same</em> undivided legacy (<span class="art-ref" data-art="1016" tabindex="0">Arts. 1016</span>&ndash;<span class="art-ref" data-art="1017" tabindex="0">1017</span>).</li>
+      <li><strong>Ruling:</strong> <mark class="hl hl-min hl-prof">The vacated &#8369;10,000 PNB deposit goes to <strong>sister <em>S</em></strong> in her own right by <strong>intestacy</strong>, not to <em>F-1</em> by accretion.</mark> (<em>Mr. Rimando initially argued accretion to F-1.</em>)</li>
+    </ul>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/18_sec6_problem8_earmarking_pnb_vs_pbc.jpg" alt="Problem 8: Separate PNB and PBC bank deposits are earmarked, so F's repudiation passes to sister S by intestacy rather than F-1 by accretion" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 50 &mdash; Problem 8 (PNB vs. PBC Earmarking):</strong> Separate bank deposits are earmarked (<span class="art-ref" data-art="1016" tabindex="0">Arts. 1016</span>&ndash;<span class="art-ref" data-art="1017" tabindex="0">1017</span>); F&rsquo;s vacated &#8369;10k passes by intestacy to <strong>sister S</strong>. <a href="images/succession-law-finals-master-notes/1207/18_sec6_problem8_earmarking_pnb_vs_pbc.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<h4 class="c-navy" id="dec7-p9-11">F. Problems 9&ndash;11: Iron Curtain (<span class="art-ref" data-art="992" tabindex="0">Art. 992</span> / <span class="art-ref" data-art="902" tabindex="0">902</span> / <span class="art-ref" data-art="990" tabindex="0">990</span>), 7-Scenario Drill &amp; <span class="art-ref" data-art="985" tabindex="0">Art. 985</span></h4>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/19_sec7_iron_curtain_art992_vs_arts990_902.jpg" alt="Iron Curtain Rule (Art. 992 ab intestato) vs. representation of an illegitimate child by legitimate or illegitimate descendants (Arts. 990 & 902)" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 51 &mdash; Iron Curtain (<span class="art-ref" data-art="992" tabindex="0">Art. 992</span>) vs. <span class="art-ref" data-art="990" tabindex="0">Arts. 990</span> &amp; <span class="art-ref" data-art="902" tabindex="0">902</span>:</strong> Always include <em>ab intestato</em> for <span class="art-ref" data-art="992" tabindex="0">Art. 992</span>; rights of an IC pass to descendants whether legitimate or illegitimate. <a href="images/succession-law-finals-master-notes/1207/19_sec7_iron_curtain_art992_vs_arts990_902.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 9 &mdash; Four Grandchildren Across Legitimate &amp; Illegitimate Lines (<span class="art-ref" data-art="902" tabindex="0">Arts. 902</span>, <span class="art-ref" data-art="990" tabindex="0">990</span>, <span class="art-ref" data-art="992" tabindex="0">992</span>) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof"><em>A</em> has a legitimate child (<em>B</em>) and an illegitimate child (<em>C</em>). <em>B</em> has a legitimate child (<em>D</em>) and an illegitimate child (<em>E</em>). <em>C</em> has a legitimate child (<em>F</em>) and an illegitimate child (<em>G</em>). Both <em>B</em> and <em>C</em> predecease <em>A</em>, leaving the four grandchildren (<em>D</em>, <em>E</em>, <em>F</em>, and <em>G</em>) surviving.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">Will <em>D</em>, <em>E</em>, <em>F</em>, and <em>G</em> inherit <em>ab intestato</em> from <em>A</em>?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <p class="sub-context">Always include the qualifying phrase <strong><em>ab intestato</em></strong> when reciting <span class="art-ref" data-art="992" tabindex="0">Article 992</span>&mdash;it bars intestate succession, not testamentary dispositions from the free portion.</p>
+    <div class="table-scroll">
+      <table class="ui-table">
+        <thead><tr><th>Grandchild</th><th>Parentage / Status</th><th>Inherits <em>Ab Intestato</em> from <em>A</em>?</th><th>Legal Basis &amp; Rationale</th></tr></thead>
+        <tbody>
+          <tr><td><strong>D</strong></td><td>Legitimate child of <strong>B</strong> (LC of <em>A</em>)</td><td><mark class="hl hl-min hl-prof">Yes (represents <em>B</em>)</mark></td><td>A legitimate child (<em>B</em>) is represented by his legitimate child (<em>D</em>).</td></tr>
+          <tr><td><strong>E</strong></td><td>Illegitimate child of <strong>B</strong> (LC of <em>A</em>)</td><td><mark class="hl hl-min hl-prof">No (Excluded)</mark></td><td><strong>Iron Curtain Rule (<span class="art-ref" data-art="992" tabindex="0">Art. 992</span>):</strong> Illegitimate child cannot inherit <em>ab intestato</em> from legitimate relatives of his parent (<em>B</em>).</td></tr>
+          <tr><td><strong>F</strong></td><td>Legitimate child of <strong>C</strong> (IC of <em>A</em>)</td><td><mark class="hl hl-min hl-prof">Yes (represents <em>C</em>)</mark></td><td><strong><span class="art-ref" data-art="902" tabindex="0">Arts. 902</span> &amp; <span class="art-ref" data-art="990" tabindex="0">990</span>:</strong> Rights of an illegitimate child pass to his descendants, whether legitimate or illegitimate.</td></tr>
+          <tr><td><strong>G</strong></td><td>Illegitimate child of <strong>C</strong> (IC of <em>A</em>)</td><td><mark class="hl hl-min hl-prof">Yes (represents <em>C</em>)</mark></td><td><strong><span class="art-ref" data-art="902" tabindex="0">Arts. 902</span> &amp; <span class="art-ref" data-art="990" tabindex="0">990</span>:</strong> Rights of an illegitimate child pass to his descendants, whether legitimate or illegitimate.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Socratic Pitfall Flagged (Ms. Magno):</strong> Do not exclude <em>G</em> along with <em>E</em>, and never omit the Latin phrase <em><strong>ab intestato</strong></em>.</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/20_sec7_problem9_four_grandchildren_d_e_f_g.jpg" alt="Problem 9: Four grandchildren D, E, F, G — D, F, and G inherit by representation; only E is excluded by Art. 992" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 52 &mdash; Problem 9 (Four Grandchildren D, E, F, G):</strong> <strong>D, F, and G</strong> inherit <em>ab intestato</em> by representation; <strong>only E</strong> is excluded by <span class="art-ref" data-art="992" tabindex="0">Art. 992</span>. <a href="images/succession-law-finals-master-notes/1207/20_sec7_problem9_four_grandchildren_d_e_f_g.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 10 &mdash; Rapid-Fire Intestate Concurrence Matrix (7 Scenarios on &#8369;1M Estate) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts (Family Tree Setup):</strong> <mark class="hl-prof"><em>A</em> (legitimate parent) has three legitimate children: <em>B</em>, <em>C</em>, and <em>D</em>. <em>D</em> has a wife (<em>W</em>), a legitimate child (<em>E</em>), and an illegitimate child (<em>F</em>). <strong><em>D</em> dies intestate</strong>, leaving a net estate of <strong>&#8369;1,000,000</strong>. Determine each survivor&rsquo;s share under seven independent survival combinations.</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution (All 7 Scenarios) &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <div class="table-scroll">
+      <table class="ui-table">
+        <thead><tr><th>Scenario</th><th>Surviving Relatives of <em>D</em></th><th>Intestate Distribution of &#8369;1,000,000</th><th>Statutory Basis</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1</strong></td><td><strong>W</strong> alone (Surviving Spouse)</td><td><strong>W = &#8369;1,000,000</strong> (entire estate)</td><td><span class="art-ref" data-art="995" tabindex="0">Art. 995</span></td></tr>
+          <tr><td><strong>2</strong></td><td><strong>B, C</strong> (Siblings) + <strong>W</strong> (SS)</td><td><mark class="hl hl-min hl-prof"><strong>W = &#8369;500,000</strong> (&frac12;); <strong>B = &#8369;250,000</strong>; <strong>C = &#8369;250,000</strong></mark></td><td><strong><span class="art-ref" data-art="1001" tabindex="0">Art. 1001</span></strong> (cited in class)</td></tr>
+          <tr><td><strong>3</strong></td><td><strong>E</strong> (1 LC) + <strong>W</strong> (SS)</td><td><strong>E = &#8369;500,000</strong> (&frac12;); <strong>W = &#8369;500,000</strong> (&frac12;)</td><td><span class="art-ref" data-art="996" tabindex="0">Art. 996</span></td></tr>
+          <tr><td><strong>4</strong></td><td><strong>A</strong> (Legitimate Parent) + <strong>W</strong> (SS)</td><td><strong>A = &#8369;500,000</strong> (&frac12;); <strong>W = &#8369;500,000</strong> (&frac12;)</td><td><span class="art-ref" data-art="997" tabindex="0">Art. 997</span></td></tr>
+          <tr><td><strong>5</strong></td><td><strong>F</strong> (1 IC) + <strong>W</strong> (SS)</td><td><strong>F = &#8369;500,000</strong> (&frac12;); <strong>W = &#8369;500,000</strong> (&frac12;)</td><td><span class="art-ref" data-art="998" tabindex="0">Art. 998</span></td></tr>
+          <tr><td><strong>6</strong></td><td><strong>E</strong> (1 LC) + <strong>F</strong> (1 IC) + <strong>W</strong> (SS)</td><td><mark class="hl hl-min hl-prof"><strong>Codal / Bar Rule (2:2:1):</strong> <strong>E = &#8369;400,000</strong> (2/5); <strong>W = &#8369;400,000</strong> (2/5); <strong>F = &#8369;200,000</strong> (1/5)</mark> <em>(See Class Alert below!)</em></td><td><span class="art-ref" data-art="999" tabindex="0">Arts. 999</span> &amp; <span class="art-ref" data-art="983" tabindex="0">983</span> NCC; Art. 176 FC</td></tr>
+          <tr><td><strong>7</strong></td><td><strong>A</strong> (LP) + <strong>W</strong> (SS) + <strong>F</strong> (1 IC)</td><td><mark class="hl hl-min hl-prof"><strong>Statutory Rule:</strong> <strong>A = &#8369;500,000</strong> (&frac12;); <strong>W = &#8369;250,000</strong> (&frac14;); <strong>F = &#8369;250,000</strong> (&frac14;)</mark> <em>(Unresolved in class)</em></td><td><span class="art-ref" data-art="1000" tabindex="0">Art. 1000</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div></details>
+</div>
+
+<div class="prof-alert">
+  <div class="prof-alert-hdr">PROF&rsquo;S TAKE / CLASS ALERT &mdash; PROBLEM 10 SCENARIO 6 (CODAL 2:2:1 VS. RAPID-FIRE RECITATION)</div>
+  <p><strong>Exam Precision Alert:</strong> In Scenario 6 (1 LC <em>E</em> + 1 IC <em>F</em> + SS <em>W</em> on a &#8369;1,000,000 <strong>intestate</strong> estate), during rapid-fire recitation the student answered <strong>E = &#8369;500,000; F = &#8369;250,000; W = &#8369;250,000</strong> (which mirrors the <em>testate legitime</em> fractions under <span class="art-ref" data-art="892" tabindex="0">Arts. 892</span> &amp; <span class="art-ref" data-art="895" tabindex="0">895</span>), and the Professor briefly said &ldquo;Okay&rdquo; while moving rapidly to Scenario 7. Under the Civil Code (<span class="art-ref" data-art="999" tabindex="0">Arts. 999</span> &amp; <span class="art-ref" data-art="983" tabindex="0">983</span>; Art. 176 FC), in <strong>intestacy</strong> the spouse equals 1 LC and the IC takes &frac12; of 1 LC (<strong>2:2:1 ratio</strong>), giving <strong>E = &#8369;400,000; W = &#8369;400,000; F = &#8369;200,000</strong>. Always state the codal 2:2:1 basis on the exam!</p>
+</div>
+
+<div class="img-grid-2">
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/21_sec8_problem10_s1_spouse_alone.jpg" alt="Problem 10 Scenario 1: Surviving spouse W alone inherits 100% (₱1,000,000) under Art. 995" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 53 &mdash; Prob. 10 Sc. 1 (W Alone):</strong> <span class="art-ref" data-art="995" tabindex="0">Art. 995</span> &rarr; W takes <strong>&#8369;1,000,000</strong> (100%). <a href="images/succession-law-finals-master-notes/1207/21_sec8_problem10_s1_spouse_alone.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/22_sec8_problem10_s2_siblings_spouse_art1001.jpg" alt="Problem 10 Scenario 2: Siblings B and C concur with spouse W under Art. 1001 (W=₱500,000, B=₱250,000, C=₱250,000)" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 54 &mdash; Prob. 10 Sc. 2 (B, C + W):</strong> <span class="art-ref" data-art="1001" tabindex="0">Art. 1001</span> &rarr; W = &#8369;500k; B &amp; C = &#8369;250k each. <a href="images/succession-law-finals-master-notes/1207/22_sec8_problem10_s2_siblings_spouse_art1001.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/23_sec8_problem10_s3_lc_and_spouse.jpg" alt="Problem 10 Scenario 3: 1 LC (E) + Spouse (W) split 50-50 (₱500,000 each) under Art. 996" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 55 &mdash; Prob. 10 Sc. 3 (E + W):</strong> <span class="art-ref" data-art="996" tabindex="0">Art. 996</span> &rarr; E = &#8369;500k; W = &#8369;500k. <a href="images/succession-law-finals-master-notes/1207/23_sec8_problem10_s3_lc_and_spouse.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/24_sec8_problem10_s4_parent_and_spouse.jpg" alt="Problem 10 Scenario 4: Legitimate Parent (A) + Spouse (W) split 50-50 (₱500,000 each) under Art. 997" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 56 &mdash; Prob. 10 Sc. 4 (A + W):</strong> <span class="art-ref" data-art="997" tabindex="0">Art. 997</span> &rarr; A = &#8369;500k; W = &#8369;500k. <a href="images/succession-law-finals-master-notes/1207/24_sec8_problem10_s4_parent_and_spouse.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/25_sec8_problem10_s5_ic_and_spouse.jpg" alt="Problem 10 Scenario 5: 1 IC (F) + Spouse (W) split 50-50 (₱500,000 each) under Art. 998" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 57 &mdash; Prob. 10 Sc. 5 (F + W):</strong> <span class="art-ref" data-art="998" tabindex="0">Art. 998</span> &rarr; F = &#8369;500k; W = &#8369;500k. <a href="images/succession-law-finals-master-notes/1207/25_sec8_problem10_s5_ic_and_spouse.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/26_sec8_problem10_s6_lc_ic_spouse_class_recitation.jpg" alt="Problem 10 Scenario 6: 1 LC + 1 IC + Spouse — Codal 2:2:1 intestate split (₱400k/₱400k/₱200k) vs. rapid-fire class recitation (₱500k/₱250k/₱250k)" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 58 &mdash; Prob. 10 Sc. 6 (E + F + W):</strong> <em>Exam Rule:</em> <span class="art-ref" data-art="999" tabindex="0">Arts. 999</span>/<span class="art-ref" data-art="983" tabindex="0">983</span> mandate <strong>2:2:1 (&#8369;400k/&#8369;400k/&#8369;200k)</strong>; rapid-fire class answer used testate &frac12;&ndash;&frac14;&ndash;&frac14;. <a href="images/succession-law-finals-master-notes/1207/26_sec8_problem10_s6_lc_ic_spouse_class_recitation.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+  <figure class="img-figure">
+    <img src="images/succession-law-finals-master-notes/1207/27_sec8_problem10_s7_parent_spouse_ic_unresolved.jpg" alt="Problem 10 Scenario 7: Legitimate Parent (A) + Spouse (W) + 1 IC (F) under Art. 1000 = ₱500k / ₱250k / ₱250k" loading="lazy" decoding="async" />
+    <figcaption><strong>Figure 59 &mdash; Prob. 10 Sc. 7 (A + W + F):</strong> <span class="art-ref" data-art="1000" tabindex="0">Art. 1000</span> &rarr; A = &#8369;500k (&frac12;); W = &#8369;250k (&frac14;); F = &#8369;250k (&frac14;). <a href="images/succession-law-finals-master-notes/1207/27_sec8_problem10_s7_parent_spouse_ic_unresolved.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+  </figure>
+</div>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 11 &mdash; Exclusion of Ascendants (<span class="art-ref" data-art="985" tabindex="0">Art. 985</span>), Iron Curtain &amp; <em>Per Stirpes</em> Representation <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Elena died intestate leaving an estate of <strong>&#8369;9,000,000</strong>. She had two legitimate children, Carlos and Sophia, both of whom predeceased her. Carlos left behind a legitimate son, <strong>Marco</strong>, and an illegitimate daughter, <strong>Clara</strong>. Sophia left behind a legitimate daughter, <strong>Bea</strong>. Elena is also survived by her legitimate mother, <strong>Do&ntilde;a Rosa</strong>.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">Who will inherit from Elena, and how much will each receive?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Do&ntilde;a Rosa (Legitimate Mother):</strong> <mark class="hl hl-min hl-prof"><strong>Excluded (&#8369;0)</strong> under <span class="art-ref" data-art="985" tabindex="0">Art. 985</span></mark> because Elena left legitimate <strong>descendants</strong> (Marco and Bea), even though both children predeceased her.</li>
+      <li><strong>Clara (Illegitimate Daughter of Carlos):</strong> <strong>Excluded (&#8369;0)</strong> under the Iron Curtain Rule (<span class="art-ref" data-art="992" tabindex="0">Art. 992</span>).</li>
+      <li><strong>Marco &amp; Bea (Legitimate Grandchildren):</strong> <mark class="hl hl-min hl-prof">Inherit <strong>&#8369;4,500,000 each</strong> by <strong>right of representation</strong> (<span class="art-ref" data-art="970" tabindex="0">Arts. 970</span>&ndash;<span class="art-ref" data-art="974" tabindex="0">974</span>), stepping directly into the shoes of Carlos and Sophia (<em>per stirpes</em>).</mark></li>
+    </ol>
+    <p><strong>Socratic Pitfall Flagged (Mr. Boado):</strong> Do not say Do&ntilde;a Rosa is excluded &ldquo;because Elena has legitimate children&rdquo; (both are dead)&mdash;say &ldquo;because Elena left <strong>legitimate descendants</strong>&rdquo;&mdash;and explicitly articulate stepping into the predeceased parents&rsquo; shoes.</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/28_sec9_problem11_elena_9m_art985_iron_curtain.jpg" alt="Problem 11: Elena's ₱9M estate — Art. 985 excludes mother Doña Rosa; Art. 992 excludes Clara; Marco and Bea take ₱4.5M each per stirpes" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 60 &mdash; Problem 11 (Elena&rsquo;s &#8369;9M Estate):</strong> Do&ntilde;a Rosa excluded (<span class="art-ref" data-art="985" tabindex="0">Art. 985</span>); Clara excluded (<span class="art-ref" data-art="992" tabindex="0">Art. 992</span>); <strong>Marco &amp; Bea</strong> take <strong>&#8369;4.5M each</strong> by representation. <a href="images/succession-law-finals-master-notes/1207/28_sec9_problem11_elena_9m_art985_iron_curtain.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<h4 class="c-navy" id="dec7-p12">G. Problem 12: <em>Mariano Reyes</em> Bank Account Legacy (ISRAI Hierarchy &amp; <span class="art-ref" data-art="1017" tabindex="0">Art. 1017</span>)</h4>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/29_sec10_vacancy_israi_hierarchy.jpg" alt="ISRAI Vacancy Hierarchy: Institution, Substitution, Representation, Accretion, Intestacy as last resort" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 61 &mdash; ISRAI Vacancy Hierarchy:</strong> Substitution &rarr; Representation (compulsory heirs only) &rarr; Accretion &rarr; Intestacy (always the last resort). <a href="images/succession-law-finals-master-notes/1207/29_sec10_vacancy_israi_hierarchy.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="prof-block">
+  <div class="prof-block-hdr"><span class="prof-badge">DEC 7 LAST CLASS</span> Problem 12 &mdash; <em>Mariano Reyes</em> &#8369;30,000 City Bank Legacy (Accretion vs. Representation vs. Intestacy) <span class="finals-priority-badge">&#9733; HIGHEST FINALS PROBABILITY</span></div>
+  <p><strong>Facts:</strong> <mark class="hl-prof">Mariano Reyes provided in his will: <em>&ldquo;I bequeath to my nephews A, B, and C whatever credit balance there may be in my current account in City Bank at the time of my death, in proportion of one-third for each of them.&rdquo;</em> Nephew <em>A</em> died before the testator, leaving <em>X</em>, his only son. When Mariano Reyes died, the account held <strong>&#8369;30,000</strong>. (Assume legitimes of Mariano&rsquo;s children are already satisfied.) The <strong>&#8369;10,000</strong> (1/3 share) is claimed by: (1) <em>X</em>, as <em>A</em>&rsquo;s heir; (2) <em>B</em> and <em>C</em>, by accretion; and (3) Mariano&rsquo;s children, as intestate heirs.</mark></p>
+  <p><strong>Question:</strong> <mark class="hl-prof">As judge, to whom should the &#8369;10,000 be adjudicated, and why?</mark></p>
+  <details class="rec-ans-details rec9-ans-details" open><summary>Settled Classroom Resolution &mdash; Click to Hide / Reveal</summary><div class="rec-ans-body">
+    <ol>
+      <li><strong>Substitution:</strong> None was designated in the will.</li>
+      <li><strong><em>X</em>&rsquo;s Claim (Representation):</strong> <strong>Denied.</strong> Nephew <em>A</em> is a <strong>voluntary legatee</strong> who predeceased the testator and cannot be represented (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>).</li>
+      <li><strong><em>B</em> &amp; <em>C</em> (Accretion) vs. Children (Intestacy):</strong> <em>A</em>, <em>B</em>, and <em>C</em> were called to the <strong>same legacy</strong> (one City Bank account). Saying <em>&ldquo;one-third for each&rdquo;</em> designates an aliquot proportion, <strong>not physical earmarking</strong> (<span class="art-ref" data-art="1017" tabindex="0">Art. 1017</span>; contrast Problem 8&rsquo;s PNB vs. PBC). Between accretion and intestacy, <strong>accretion prevails</strong> because <strong>intestacy is always the last resort</strong>.</li>
+      <li><strong>Ruling:</strong> <mark class="hl hl-min hl-prof">Adjudicate <em>A</em>&rsquo;s &#8369;10,000 share to <strong>B and C in equal shares (&#8369;5,000 each)</strong> by <strong>right of accretion</strong> (totaling &#8369;15,000 each).</mark></li>
+    </ol>
+    <p><strong>Socratic Pitfall Flagged (Ms. Espiritu):</strong> Never flip-flop toward intestacy when a valid will can still operate&mdash;accretion preserves the testator&rsquo;s intent and always beats intestacy.</p>
+  </div></details>
+</div>
+
+<figure class="img-figure">
+  <img src="images/succession-law-finals-master-notes/1207/30_sec10_problem12_mariano_reyes_city_bank.jpg" alt="Problem 12: Mariano Reyes ₱30,000 City Bank legacy — aliquot '1/3 each' is not earmarking (Art. 1017), so B and C take ₱5,000 each by accretion" loading="lazy" decoding="async" />
+  <figcaption><strong>Figure 62 &mdash; Problem 12 (<em>Mariano Reyes</em> City Bank Legacy):</strong> Aliquot &ldquo;1/3 each&rdquo; &ne; earmarking (<span class="art-ref" data-art="1017" tabindex="0">Art. 1017</span>); <strong>B &amp; C take &#8369;5k each</strong> by accretion (&#8369;15k total each). <a href="images/succession-law-finals-master-notes/1207/30_sec10_problem12_mariano_reyes_city_bank.jpg" target="_blank" rel="noopener">Open full-size</a></figcaption>
+</figure>
+
+<div class="summary-capstone" id="summary-mod-9-dec7">
+  <div class="summary-hdr">
+    <h4>Quick Review &amp; Memory Aid &mdash; IX. &#9733; Dec 7 Last-Class Finals Forecast (Problems 1A&ndash;12)</h4>
+    <span class="summary-pill">Cram-Ready Recap</span>
+  </div>
+  <div class="summary-body">
+    <div class="summary-subhdr">1. Problem &amp; Statutory Anchor Map</div>
+    <ul>
+      <li><strong>Problems 1A &amp; 1B:</strong> <span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span> non-collationable legacy vs. <span class="art-ref" data-art="908" tabindex="0">Arts. 908</span>/<span class="art-ref" data-art="909" tabindex="0">909</span>/<span class="art-ref" data-art="1061" tabindex="0">1061</span> collationable donation <em>inter vivos</em>.</li>
+      <li><strong>Problems 2&ndash;4:</strong> Temporal cues, impairment testing, and reduction of inofficious dispositions (<span class="art-ref" data-art="907" tabindex="0">Arts. 907</span>, <span class="art-ref" data-art="911" tabindex="0">911</span>).</li>
+      <li><strong>Problems 5&ndash;6:</strong> Concurrence of 2 LC + SS + 1 IC with &ldquo;sole universal heir&rdquo; (<span class="art-ref" data-art="888" tabindex="0">888</span>, <span class="art-ref" data-art="892" tabindex="0">892</span>, <span class="art-ref" data-art="895" tabindex="0">895</span>) vs. Preterition &amp; <span class="art-ref" data-art="996" tabindex="0">Art. 996</span> (<span class="art-ref" data-art="854" tabindex="0">Art. 854</span>).</li>
+      <li><strong>Problems 7&ndash;8 &amp; 12:</strong> Vacancy routing&mdash;<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>, <span class="art-ref" data-art="1021" tabindex="0">Art. 1021</span> (own right), <span class="art-ref" data-art="1015" tabindex="0">Arts. 1015</span>&ndash;<span class="art-ref" data-art="1017" tabindex="0">1017</span> (earmarking vs. aliquot).</li>
+      <li><strong>Problems 9&ndash;11:</strong> <span class="art-ref" data-art="992" tabindex="0">Art. 992</span> vs. <span class="art-ref" data-art="902" tabindex="0">Arts. 902</span>/<span class="art-ref" data-art="990" tabindex="0">990</span>, 7-scenario intestate concurrence (<span class="art-ref" data-art="995" tabindex="0">Arts. 995</span>&ndash;<span class="art-ref" data-art="1001" tabindex="0">1001</span>), and <span class="art-ref" data-art="985" tabindex="0">Art. 985</span>.</li>
+    </ul>
+
+    <div class="summary-subhdr">2. Substantial Doctrinal Digest (Core Operative Rules)</div>
+    <ul>
+      <li><strong>Legacy vs. Donation <em>Inter Vivos</em>:</strong> A testamentary legacy is not collationable unless the will says so (<span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span>) and is taken first from the free portion; a lifetime donation is collationable, added to form THE, and imputed to the donee&rsquo;s legitime (<span class="art-ref" data-art="909" tabindex="0">Art. 909</span>).</li>
+      <li><strong>Preterition vs. &ldquo;Sole Universal Heir&rdquo;:</strong> Total omission (including mere recognition without property) of a compulsory heir in the direct line annuls the entire institution of heirs while preserving non-inofficious legacies (<span class="art-ref" data-art="854" tabindex="0">Art. 854</span>); a spouse cannot be preterited.</li>
+      <li><strong>Vacancy &amp; Accretion:</strong> No representation of voluntary heirs (<span class="art-ref" data-art="856" tabindex="0">Art. 856</span>); no accretion in the legitime (<span class="art-ref" data-art="1021" tabindex="0">Art. 1021</span> &mdash; own right). Separate bank accounts = earmarking (no accretion); aliquot fractions of one fund = no earmarking (accretion beats intestacy).</li>
+    </ul>
+
+    <div class="summary-subhdr">3. Master 12-Problem Quick-Recall Table</div>
+    <div class="table-scroll">
+      <table class="ui-table">
+        <thead><tr><th>Problem</th><th>Trigger Fact</th><th>Final Answer / Distribution</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1A / 1B</strong></td><td>&#8369;10k legacy vs. &#8369;10k donation (&#8369;100k estate, A &amp; B)</td><td><strong>1A:</strong> A=&#8369;55k, B=&#8369;45k (<span class="art-ref" data-art="1063" tabindex="0">1063</span>) &middot; <strong>1B:</strong> A=&#8369;45k (+&#8369;10k adv.), B=&#8369;55k</td></tr>
+          <tr><td><strong>2</strong></td><td>&#8369;10k gift + &#8369;15k will to X; &#8369;25k Y; &#8369;50k F</td><td><strong>No impairment</strong> (THE=&#8369;100k; X got &#8369;10k + &#8369;15k = &#8369;25k legitime)</td></tr>
+          <tr><td><strong>3</strong></td><td>&#8369;60k gift to A; &#8369;30k estate left (A, B, C)</td><td><strong>Not inofficious</strong>; A=&#8369;0 from remainder; B=&#8369;15k, C=&#8369;15k</td></tr>
+          <tr><td><strong>4</strong></td><td>&#8369;80k legacy to A; estate minus legacy = &#8369;20k</td><td><strong>Reduce by &#8369;5k</strong> (THE=&#8369;100k); A=&#8369;75k, B=&#8369;25k</td></tr>
+          <tr><td><strong>5</strong></td><td>&#8369;12M will: Pedro &ldquo;sole universal heir&rdquo; + 2 LC + SS + 1 IC</td><td><strong>No preterition</strong>; LCs=&#8369;3M ea, SS=&#8369;3M, IC=&#8369;1.5M, Pedro=&#8369;1.5M</td></tr>
+          <tr><td><strong>6</strong></td><td>Teresa &#8369;6M: &#8369;1M ring to Clara, remainder to Antonio; omit Anna &amp; Ben</td><td><strong>Preterition</strong> (<span class="art-ref" data-art="854" tabindex="0">854</span>); Clara=&#8369;1M; Antonio/Anna/Ben=&#8369;1,666,666.67 ea (<span class="art-ref" data-art="996" tabindex="0">996</span>)</td></tr>
+          <tr><td><strong>7 / 8</strong></td><td>Voluntary F predeceases / B predeceases; PNB vs. PBC</td><td><strong>7:</strong> F-1=&#8369;0 (<span class="art-ref" data-art="856" tabindex="0">856</span>); A takes &#8369;50k <em>own right</em> (<span class="art-ref" data-art="1021" tabindex="0">1021</span>) &middot; <strong>8:</strong> S takes &#8369;10k</td></tr>
+          <tr><td><strong>9</strong></td><td>Predeceased B (LC D, IC E) &amp; C (LC F, IC G)</td><td><strong>D, F, G inherit</strong> (<span class="art-ref" data-art="902" tabindex="0">902</span>, <span class="art-ref" data-art="990" tabindex="0">990</span>); <strong>only E excluded</strong> (<span class="art-ref" data-art="992" tabindex="0">992</span>)</td></tr>
+          <tr><td><strong>10</strong></td><td>7 intestate scenarios on D&rsquo;s &#8369;1M estate</td><td>Sc. 2 (<span class="art-ref" data-art="1001" tabindex="0">1001</span>): W &#8369;500k, B/C &#8369;250k ea; Sc. 6: 2:2:1 (&#8369;400k/&#8369;400k/&#8369;200k); Sc. 7 (<span class="art-ref" data-art="1000" tabindex="0">1000</span>): &#8369;500k/&#8369;250k/&#8369;250k</td></tr>
+          <tr><td><strong>11</strong></td><td>Elena &#8369;9M: Mother Do&ntilde;a Rosa + Marco, Clara, Bea</td><td>Rosa=&#8369;0 (<span class="art-ref" data-art="985" tabindex="0">985</span>); Clara=&#8369;0 (<span class="art-ref" data-art="992" tabindex="0">992</span>); Marco=&#8369;4.5M, Bea=&#8369;4.5M</td></tr>
+          <tr><td><strong>12</strong></td><td><em>Mariano Reyes</em> &#8369;30k City Bank (&ldquo;1/3 each&rdquo; A, B, C; A predeceases)</td><td><strong>B &amp; C take &#8369;5k each</strong> by accretion (&#8369;15k ea); accretion beats intestacy</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="summary-subhdr">4. Expanded Mnemonics &amp; Memory Hooks</div>
+    <div class="table-scroll">
+      <table class="ui-table">
+        <thead><tr><th>Hook</th><th>Source</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td><strong>&ldquo;During Lifetime = Collate; In Will = <span class="art-ref" data-art="1063" tabindex="0">Art. 1063</span> FP&rdquo;</strong></td><td><span class="tag-mem-lec">Lecture</span></td><td>Scan every stem for temporal words before computing THE.</td></tr>
+          <tr><td><strong>&ldquo;ISRAI &amp; Aliquot &ne; Earmark&rdquo;</strong></td><td><span class="tag-mem-lec">Lecture</span></td><td>Institution &rarr; Substitution &rarr; Representation &rarr; Accretion &rarr; Intestacy (last resort!).</td></tr>
+          <tr><td><strong>&ldquo;Always Say <em>Ab Intestato</em>&rdquo;</strong></td><td><span class="tag-mem-lec">Lecture</span></td><td>Never omit <em>ab intestato</em> when stating <span class="art-ref" data-art="992" tabindex="0">Art. 992</span> Iron Curtain Rule.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="summary-trap-box">
+      <div class="summary-subhdr" style="margin-top:0; border-bottom-color:#FED7AA; color:#C2410C;">5. Top Finals Traps &amp; Exact Bar-Ready Phrasing</div>
+      <ul>
+        <li>
+          <strong>Trap 1 (&ldquo;Equally&rdquo; vs. &ldquo;Each&rdquo; in Legitime Splits):</strong> Writing &ldquo;&#8369;25,000 goes to A and B equally&rdquo; instead of &ldquo;&#8369;25,000 each.&rdquo; <strong>Why It Fails:</strong> Grammatically splits &#8369;25,000 in half (&#8369;12,500 each).
+          <div class="bar-phrase"><strong>Bar-Ready Phrasing:</strong> &ldquo;Under <span class="art-ref" data-art="888" tabindex="0">Article 888</span>, the collective legitime of the legitimate children is one-half (&#8369;50,000), divided equally at &#8369;25,000 each.&rdquo;</div>
+        </li>
+        <li>
+          <strong>Trap 2 (Intestate 1 LC + 1 IC + SS Ratio):</strong> Using testate legitime fractions (1/2 &ndash; 1/4 &ndash; 1/4) in intestacy. <strong>Why It Fails:</strong> Under <span class="art-ref" data-art="999" tabindex="0">Arts. 999</span> and <span class="art-ref" data-art="983" tabindex="0">983</span>, intestacy applies the 2:2:1 ratio (2/5, 2/5, 1/5).
+          <div class="bar-phrase"><strong>Bar-Ready Phrasing:</strong> &ldquo;Under <span class="art-ref" data-art="999" tabindex="0">Articles 999</span> and <span class="art-ref" data-art="983" tabindex="0">983</span> in relation to Art. 176 of the Family Code, the surviving spouse takes the same share as one legitimate child and the illegitimate child takes one-half thereof, yielding a 2:2:1 distribution.&rdquo;</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
 <!-- ==================== MASTER FINALS CONSOLIDATION ==================== -->
 <h2 class="c-navy" id="master-consolidation">MASTER FINALS CONSOLIDATION: GOLDEN NUMBERS, MNEMONICS &amp; LOGISTICS</h2>
 
@@ -4143,11 +4722,13 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
 </div>
 
 <div class="prof-alert">
-  <div class="prof-alert-hdr">ADMINISTRATIVE MATTERS, MANDATORY CASES &amp; FINALS LOGISTICS (DEC 7 &amp; DEC 14)</div>
-  <p class="sub-context">Keep the following schedule, exam coverage, and assigned Supreme Court cases in mind as you prepare for the final two sessions of the semester.</p>
+  <div class="prof-alert-hdr">POST-DEC 7 FINAL EXAM LOGISTICS &amp; DELIVERABLES (DEC 14 FINALS &amp; DEC 18 DIGESTS)</div>
+  <p class="sub-context">Updated with every administrative announcement from the December 7 last class session:</p>
   <ul>
-    <li><strong>Next Regular Class (Last Meeting) &mdash; December 7:</strong> Second-round graded recitation &amp; distribution drills. Specifically flagged: <em>Mr. Galamiton, Ms. Ladina, Ms. Arobino/Oropino, Mr. Ventura, Mr. Boado, Mr. Casaclang, Mr. Escala, Ms. Alzate,</em> and all students absent on Nov 23.</li>
-    <li><strong>Final Examination &mdash; December 14 (Comprehensive, 60% Passing):</strong> Integrates midterm doctrines (<span class="art-ref" data-art="854" tabindex="0">preterition</span>, <span class="art-ref" data-art="891" tabindex="0"><em>reserva troncal</em></span>, legitimes, disinheritance) into collation, partition, and distribution problems. <strong>Advance Case Digests</strong> must be submitted on Dec 14 (no late submissions!).</li>
+    <li><strong>Final Examination &mdash; Monday, December 14 (5:30 PM &ndash; 8:00 PM; Extended Not Later Than 9:30 PM):</strong> Standard 2.5-hour window, extended until 9:30 PM while waiting for Mr. Boado (who takes his makeup quiz 4:00&ndash;6:00 PM with Ma&rsquo;am Agnes, then Finals 6:00&ndash;8:30 PM).</li>
+    <li><strong>Exam Format &amp; Weighting:</strong> <strong>20 items</strong> (estate distribution/computation problems, potentially with conceptual or fill-in-the-blank items); <strong>~80% post-midterm</strong> (collation, disinheritance, legitime matrices, preterition, representation, accretion, testate/intestate distribution) and <strong>~20% midterm</strong> (including <em>reserva troncal</em>). <em>Legacies &amp; Devises</em> remain optional reading.</li>
+    <li><strong>Rules &amp; Digital Exam Logistics:</strong> <strong>Calculators are strictly prohibited</strong> (estates use round numbers); bring your own <strong>scratch paper</strong>. The exam file will be uploaded on <strong>Sunday</strong>&mdash;download it before arriving at school, verify your laptop, and prepare backup connectivity (tethering to the Professor when sending answers is allowed).</li>
+    <li><strong>Remaining Deliverables &amp; Attendance:</strong> Remaining Case Digests are due <strong>Friday, December 18</strong> (leave submissions with <strong>Ma&rsquo;am Alice</strong> since no regular classes remain); upload all pending online submissions to Google Classroom. Check on <em>Ms. Alzate</em>.</li>
     <li><strong>Three Mandatory Un-Digested Cases to Read for Finals:</strong>
       <ul class="enum-list">
         <li><span class="enum-num">(1)</span> <span class="case-ref" data-case="CASE-DE-ROMA" tabindex="0"><em>De Roma v. CA</em></span> (G.R. No. L-46903);</li>
@@ -4155,7 +4736,7 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
         <li><span class="enum-num">(3)</span> <span class="case-ref" data-case="CASE-VIADO-NON" tabindex="0"><em>Viado-Non v. CA</em></span> (G.R. No. 137287 / 137286).</li>
       </ul>
     </li>
-    <li><strong>Exam Writing Rule:</strong> Never write bare peso numbers or &ldquo;I believe&rdquo;&mdash;cite the codal basis and show full step-by-step computation + verification check!</li>
+    <li><strong>Exam Writing Rule:</strong> Explicitly state the <strong>correct legal basis</strong> for every step and show your full computation&mdash;proper legal reasoning earns credit even if arithmetic slips.</li>
   </ul>
 </div>
 
@@ -4722,14 +5303,23 @@ details.rec-ans-details:not([open]) > summary::after { content: "Click to Reveal
       }));
     }
 
-    // 3. Module VIII Graded Recitation Practice Mode
+    // 3. Module VIII & IX Graded Recitation Practice Mode
     const recBtn = document.getElementById('recToggleBtn');
     if (recBtn) {
       recBtn.addEventListener('click', () => {
         const hiding = recBtn.getAttribute('aria-pressed') !== 'true';
-        document.querySelectorAll('details.rec-ans-details').forEach(d => { d.open = !hiding; });
+        document.querySelectorAll('details.rec-ans-details:not(.rec9-ans-details)').forEach(d => { d.open = !hiding; });
         recBtn.setAttribute('aria-pressed', String(hiding));
         recBtn.textContent = hiding ? 'Practice Mode: Reveal All 9 Answers' : 'Practice Mode: Hide All 9 Answers';
+      });
+    }
+    const rec9Btn = document.getElementById('rec9ToggleBtn');
+    if (rec9Btn) {
+      rec9Btn.addEventListener('click', () => {
+        const hiding = rec9Btn.getAttribute('aria-pressed') !== 'true';
+        document.querySelectorAll('details.rec9-ans-details').forEach(d => { d.open = !hiding; });
+        rec9Btn.setAttribute('aria-pressed', String(hiding));
+        rec9Btn.textContent = hiding ? 'Practice Mode: Reveal All 13 Answers' : 'Practice Mode: Hide All 13 Answers';
       });
     }
 
